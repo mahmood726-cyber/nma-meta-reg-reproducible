@@ -1,0 +1,15 @@
+# Reviewer run: Tables 1-2 into results/ and the planted-defect test, from the archived preview checks,
+# reference and conditional companions (validate.R repeats both on fresh fits).
+source("R/run_conditional.R")
+source("R/gate_io.R")
+source("R/tables.R")
+source("R/plant.R")
+check_versions()
+inputs <- read_corpus("data/corpus.json")
+ref <- read_gate_json("results/reference.json")
+before <- read.csv("results/checks-original.csv", stringsAsFactors = FALSE)
+after <- read.csv("results/checks-fixed.csv", stringsAsFactors = FALSE)
+write_tables(before, after, inputs, ref, out_dir = "results")
+app <- read_gate_json("results/app-fixed.json")
+cond <- read_gate_json("results/conditional-fixed.json")
+run_plants(app, ref, cond, inputs)

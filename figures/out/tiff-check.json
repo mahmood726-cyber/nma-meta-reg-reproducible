@@ -1,0 +1,35 @@
+[
+  {
+    "name": "fig1A.tif",
+    "width": 1344,
+    "height": 2118,
+    "dpi": [
+      300.0,
+      300.0
+    ],
+    "compression": "tiff_lzw",
+    "mode": "RGB"
+  },
+  {
+    "name": "fig1B.tif",
+    "width": 2442,
+    "height": 5508,
+    "dpi": [
+      300.0,
+      300.0
+    ],
+    "compression": "tiff_lzw",
+    "mode": "RGB"
+  },
+  {
+    "name": "fig1C.tif",
+    "width": 2316,
+    "height": 1179,
+    "dpi": [
+      300.0,
+      300.0
+    ],
+    "compression": "tiff_lzw",
+    "mode": "RGB"
+  }
+]

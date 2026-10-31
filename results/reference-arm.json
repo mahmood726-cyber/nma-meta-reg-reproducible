@@ -1,0 +1,1276 @@
+{
+  "records": {
+    "baker2009|REML|Budesonide": {
+      "id": "baker2009",
+      "method": "REML",
+      "ref": "Budesonide",
+      "class": "REFUSE",
+      "stage": "netmetareg",
+      "message": "Model matrix not of full rank. Cannot fit model.",
+      "warnings": []
+    },
+    "hasselblad1998|REML|grp_counseling": {
+      "id": "hasselblad1998",
+      "method": "REML",
+      "ref": "grp_counseling",
+      "treatments": ["grp_counseling", "ind_counseling", "no_contact", "self_help"],
+      "covariate_name": "year",
+      "model_covariate_name": "covariate",
+      "class": "FIT",
+      "perTreatment": {
+        "ind_counseling": {
+          "d0": {
+            "est": 282.49846598941679,
+            "se": 191.74233019835285,
+            "lo": -93.309595511141481,
+            "hi": 658.306527489975
+          },
+          "gamma": {
+            "est": -0.14224363387487773,
+            "se": 0.096497118749659466,
+            "lo": -0.33137451123609502,
+            "hi": 0.046887243486339547
+          },
+          "dbar": {
+            "est": -0.073983612023027945,
+            "se": 0.35872346269525207,
+            "lo": -0.7770686793152195,
+            "hi": 0.62910145526916361
+          }
+        },
+        "no_contact": {
+          "d0": {
+            "est": 205.43962238494012,
+            "se": 201.92445250578774,
+            "lo": -190.32503212437243,
+            "hi": 601.20427689425264
+          },
+          "gamma": {
+            "est": -0.10378590832413934,
+            "se": 0.10163859434440244,
+            "lo": -0.30299389267844445,
+            "hi": 0.095422076030165809
+          },
+          "dbar": {
+            "est": -0.73507626666741999,
+            "se": 0.38481141707335564,
+            "lo": -1.4892927849710187,
+            "hi": 0.019140251636178607
+          }
+        },
+        "self_help": {
+          "d0": {
+            "est": 145.60775713065331,
+            "se": 293.13606054299595,
+            "lo": -428.92836410357143,
+            "hi": 720.14387836487811
+          },
+          "gamma": {
+            "est": -0.073536023778338455,
+            "se": 0.14747122923034858,
+            "lo": -0.36257432182567206,
+            "hi": 0.21550227426899515
+          },
+          "dbar": {
+            "est": -0.47438241362289091,
+            "se": 0.4554008350024375,
+            "lo": -1.3669516487571358,
+            "hi": 0.418186821511354
+          }
+        }
+      },
+      "tau2": 0.430157265181703,
+      "k": 26,
+      "QE": 133.13922488929728,
+      "QEdf": 20,
+      "xbar": 1986.5384615384614,
+      "covariate_shift": 0,
+      "logLik": -25.834571210770637,
+      "used_rows": [
+        {
+          "studlab": "1",
+          "treat1": "ind_counseling",
+          "treat2": "no_contact"
+        },
+        {
+          "studlab": "10",
+          "treat1": "ind_counseling",
+          "treat2": "no_contact"
+        },
+        {
+          "studlab": "11",
+          "treat1": "no_contact",
+          "treat2": "self_help"
+        },
+        {
+          "studlab": "12",
+          "treat1": "no_contact",
+          "treat2": "self_help"
+        },
+        {
+          "studlab": "13",
+          "treat1": "ind_counseling",
+          "treat2": "no_contact"
+        },
+        {
+          "studlab": "14",
+          "treat1": "ind_counseling",
+          "treat2": "grp_counseling"
+        },
+        {
+          "studlab": "15",
+          "treat1": "ind_counseling",
+          "treat2": "grp_counseling"
+        },
+        {
+          "studlab": "16",
+          "treat1": "self_help",
+          "treat2": "grp_counseling"
+        },
+        {
+          "studlab": "17",
+          "treat1": "ind_counseling",
+          "treat2": "no_contact"
+        },
+        {
+          "studlab": "18",
+          "treat1": "ind_counseling",
+          "treat2": "no_contact"
+        },
+        {
+          "studlab": "19",
+          "treat1": "no_contact",
+          "treat2": "grp_counseling"
+        },
+        {
+          "studlab": "2",
+          "treat1": "ind_counseling",
+          "treat2": "grp_counseling"
+        },
+        {
+          "studlab": "2",
+          "treat1": "no_contact",
+          "treat2": "grp_counseling"
+        },
+        {
+          "studlab": "20",
+          "treat1": "no_contact",
+          "treat2": "self_help"
+        },
+        {
+          "studlab": "21",
+          "treat1": "ind_counseling",
+          "treat2": "no_contact"
+        },
+        {
+          "studlab": "22",
+          "treat1": "ind_counseling",
+          "treat2": "no_contact"
+        },
+        {
+          "studlab": "23",
+          "treat1": "ind_counseling",
+          "treat2": "no_contact"
+        },
+        {
+          "studlab": "24",
+          "treat1": "ind_counseling",
+          "treat2": "no_contact"
+        },
+        {
+          "studlab": "3",
+          "treat1": "ind_counseling",
+          "treat2": "no_contact"
+        },
+        {
+          "studlab": "4",
+          "treat1": "ind_counseling",
+          "treat2": "no_contact"
+        },
+        {
+          "studlab": "5",
+          "treat1": "ind_counseling",
+          "treat2": "no_contact"
+        },
+        {
+          "studlab": "6",
+          "treat1": "ind_counseling",
+          "treat2": "self_help"
+        },
+        {
+          "studlab": "7",
+          "treat1": "ind_counseling",
+          "treat2": "no_contact"
+        },
+        {
+          "studlab": "8",
+          "treat1": "ind_counseling",
+          "treat2": "no_contact"
+        },
+        {
+          "studlab": "9",
+          "treat1": "ind_counseling",
+          "treat2": "grp_counseling"
+        },
+        {
+          "studlab": "9",
+          "treat1": "self_help",
+          "treat2": "grp_counseling"
+        }
+      ],
+      "treatment_map": [
+        {
+          "original": "grp_counseling",
+          "abbreviated": "grp_counseling",
+          "internal": "grp_counseling",
+          "column": "grp_counseling"
+        },
+        {
+          "original": "ind_counseling",
+          "abbreviated": "ind_counseling",
+          "internal": "ind_counseling",
+          "column": "ind_counseling"
+        },
+        {
+          "original": "no_contact",
+          "abbreviated": "no_contact",
+          "internal": "no_contact",
+          "column": "no_contact"
+        },
+        {
+          "original": "self_help",
+          "abbreviated": "self_help",
+          "internal": "self_help",
+          "column": "self_help"
+        }
+      ],
+      "warnings": []
+    },
+    "linde2015.ae|REML|Hypericum": {
+      "id": "linde2015.ae",
+      "method": "REML",
+      "ref": "Hypericum",
+      "treatments": ["Hypericum", "Low-dose SARI", "NaSSa", "Placebo", "SNRI", "SSRI", "TCA", "rMAO-A"],
+      "covariate_name": "year",
+      "model_covariate_name": "covariate",
+      "class": "FIT",
+      "perTreatment": {
+        "Low-dose SARI": {
+          "d0": {
+            "est": -458.06411992211531,
+            "se": 336.9809418436455,
+            "lo": -1118.5346294120468,
+            "hi": 202.40638956781618
+          },
+          "gamma": {
+            "est": 0.23102109957614356,
+            "se": 0.16957363409721579,
+            "lo": -0.10133711598197262,
+            "hi": 0.56337931513425976
+          },
+          "dbar": {
+            "est": 3.1970078935096353,
+            "se": 1.9909810015249991,
+            "lo": -0.70524316338284843,
+            "hi": 7.0992589504021186
+          }
+        },
+        "NaSSa": {
+          "d0": {
+            "est": 82.584201522704262,
+            "se": 151.99231391866559,
+            "lo": -215.31525968478618,
+            "hi": 380.48366273019474
+          },
+          "gamma": {
+            "est": -0.041260061696404643,
+            "se": 0.076022884137210645,
+            "lo": -0.19026217660619885,
+            "hi": 0.10774205321338956
+          },
+          "dbar": {
+            "est": 0.20357643372567225,
+            "se": 0.46337665067277439,
+            "lo": -0.70462511286976315,
+            "hi": 1.1117779803211076
+          }
+        },
+        "Placebo": {
+          "d0": {
+            "est": 100.77650200383937,
+            "se": 74.830032903812295,
+            "lo": -45.887667449579908,
+            "hi": 247.44067145725865
+          },
+          "gamma": {
+            "est": -0.050317577530152473,
+            "se": 0.037406994994531102,
+            "lo": -0.12363394048930348,
+            "hi": 0.022998785428998546
+          },
+          "dbar": {
+            "est": 0.3114682770887498,
+            "se": 0.2195618748644913,
+            "lo": -0.11886509002374324,
+            "hi": 0.74180164420124284
+          }
+        },
+        "SNRI": {
+          "d0": {
+            "est": 188.92138947408714,
+            "se": 107.77943219553951,
+            "lo": -22.322415903347036,
+            "hi": 400.16519485152128
+          },
+          "gamma": {
+            "est": -0.094028887981251238,
+            "se": 0.053809160603782713,
+            "lo": -0.19949290480299686,
+            "hi": 0.011435128840494399
+          },
+          "dbar": {
+            "est": 1.181520704283173,
+            "se": 0.43932724080089508,
+            "lo": 0.32045513488606303,
+            "hi": 2.0425862736802829
+          }
+        },
+        "SSRI": {
+          "d0": {
+            "est": 111.32382972243262,
+            "se": 79.909531036347801,
+            "lo": -45.295973130294684,
+            "hi": 267.94363257515994
+          },
+          "gamma": {
+            "est": -0.055409349855146874,
+            "se": 0.039927102815365705,
+            "lo": -0.13366503338029143,
+            "hi": 0.022846333669997686
+          },
+          "dbar": {
+            "est": 0.69246638545864414,
+            "se": 0.24224187735672614,
+            "lo": 0.21768103029209218,
+            "hi": 1.1672517406251961
+          }
+        },
+        "TCA": {
+          "d0": {
+            "est": 114.17953023396311,
+            "se": 104.77969891306047,
+            "lo": -91.184905946586014,
+            "hi": 319.54396641451223
+          },
+          "gamma": {
+            "est": -0.056668217037360982,
+            "se": 0.05242152980058986,
+            "lo": -0.15941252746101026,
+            "hi": 0.046076093386288278
+          },
+          "dbar": {
+            "est": 1.0346887025579292,
+            "se": 0.22756167976556499,
+            "lo": 0.58867600595598479,
+            "hi": 1.4807013991598736
+          }
+        },
+        "rMAO-A": {
+          "d0": {
+            "est": 153.26127712445106,
+            "se": 183.41507711673901,
+            "lo": -206.22566824599397,
+            "hi": 512.74822249489603
+          },
+          "gamma": {
+            "est": -0.076603707877972022,
+            "se": 0.092131837844267886,
+            "lo": -0.25717879188222137,
+            "hi": 0.10397137612627735
+          },
+          "dbar": {
+            "est": 0.31285485704682969,
+            "se": 0.82135000360568422,
+            "lo": -1.2969615687221545,
+            "hi": 1.9226712828158139
+          }
+        }
+      },
+      "tau2": 0.087242632404850959,
+      "k": 42,
+      "QE": 49.255871622372005,
+      "QEdf": 28,
+      "xbar": 1996.6190476190477,
+      "covariate_shift": 0,
+      "logLik": -19.885282203306488,
+      "used_rows": [
+        {
+          "studlab": "100",
+          "treat1": "SSRI",
+          "treat2": "TCA"
+        },
+        {
+          "studlab": "105",
+          "treat1": "SSRI",
+          "treat2": "TCA"
+        },
+        {
+          "studlab": "11",
+          "treat1": "Placebo",
+          "treat2": "TCA"
+        },
+        {
+          "studlab": "11",
+          "treat1": "SSRI",
+          "treat2": "TCA"
+        },
+        {
+          "studlab": "114",
+          "treat1": "Low-dose SARI",
+          "treat2": "NaSSa"
+        },
+        {
+          "studlab": "116",
+          "treat1": "NaSSa",
+          "treat2": "SSRI"
+        },
+        {
+          "studlab": "121",
+          "treat1": "Low-dose SARI",
+          "treat2": "NaSSa"
+        },
+        {
+          "studlab": "123",
+          "treat1": "NaSSa",
+          "treat2": "SSRI"
+        },
+        {
+          "studlab": "131",
+          "treat1": "SNRI",
+          "treat2": "SSRI"
+        },
+        {
+          "studlab": "14",
+          "treat1": "SSRI",
+          "treat2": "TCA"
+        },
+        {
+          "studlab": "17",
+          "treat1": "Placebo",
+          "treat2": "TCA"
+        },
+        {
+          "studlab": "18",
+          "treat1": "Placebo",
+          "treat2": "TCA"
+        },
+        {
+          "studlab": "20",
+          "treat1": "SSRI",
+          "treat2": "TCA"
+        },
+        {
+          "studlab": "21",
+          "treat1": "TCA",
+          "treat2": "rMAO-A"
+        },
+        {
+          "studlab": "23",
+          "treat1": "SSRI",
+          "treat2": "TCA"
+        },
+        {
+          "studlab": "26",
+          "treat1": "Placebo",
+          "treat2": "SSRI"
+        },
+        {
+          "studlab": "29",
+          "treat1": "SSRI",
+          "treat2": "TCA"
+        },
+        {
+          "studlab": "33",
+          "treat1": "TCA",
+          "treat2": "rMAO-A"
+        },
+        {
+          "studlab": "34",
+          "treat1": "SSRI",
+          "treat2": "TCA"
+        },
+        {
+          "studlab": "37",
+          "treat1": "SSRI",
+          "treat2": "TCA"
+        },
+        {
+          "studlab": "41",
+          "treat1": "SNRI",
+          "treat2": "SSRI"
+        },
+        {
+          "studlab": "46",
+          "treat1": "SSRI",
+          "treat2": "Hypericum"
+        },
+        {
+          "studlab": "48",
+          "treat1": "Placebo",
+          "treat2": "SSRI"
+        },
+        {
+          "studlab": "50",
+          "treat1": "Placebo",
+          "treat2": "Hypericum"
+        },
+        {
+          "studlab": "50",
+          "treat1": "SSRI",
+          "treat2": "Hypericum"
+        },
+        {
+          "studlab": "55",
+          "treat1": "Placebo",
+          "treat2": "Hypericum"
+        },
+        {
+          "studlab": "55",
+          "treat1": "TCA",
+          "treat2": "Hypericum"
+        },
+        {
+          "studlab": "57",
+          "treat1": "SSRI",
+          "treat2": "TCA"
+        },
+        {
+          "studlab": "61",
+          "treat1": "Placebo",
+          "treat2": "Hypericum"
+        },
+        {
+          "studlab": "61",
+          "treat1": "SSRI",
+          "treat2": "Hypericum"
+        },
+        {
+          "studlab": "64",
+          "treat1": "SSRI",
+          "treat2": "Hypericum"
+        },
+        {
+          "studlab": "65",
+          "treat1": "Placebo",
+          "treat2": "Hypericum"
+        },
+        {
+          "studlab": "67",
+          "treat1": "SSRI",
+          "treat2": "Hypericum"
+        },
+        {
+          "studlab": "70",
+          "treat1": "SSRI",
+          "treat2": "Hypericum"
+        },
+        {
+          "studlab": "71",
+          "treat1": "Placebo",
+          "treat2": "Hypericum"
+        },
+        {
+          "studlab": "72",
+          "treat1": "TCA",
+          "treat2": "Hypericum"
+        },
+        {
+          "studlab": "73",
+          "treat1": "Placebo",
+          "treat2": "Hypericum"
+        },
+        {
+          "studlab": "74",
+          "treat1": "Placebo",
+          "treat2": "Hypericum"
+        },
+        {
+          "studlab": "76",
+          "treat1": "SNRI",
+          "treat2": "SSRI"
+        },
+        {
+          "studlab": "94",
+          "treat1": "SSRI",
+          "treat2": "TCA"
+        },
+        {
+          "studlab": "95",
+          "treat1": "SSRI",
+          "treat2": "TCA"
+        },
+        {
+          "studlab": "96",
+          "treat1": "SSRI",
+          "treat2": "TCA"
+        }
+      ],
+      "treatment_map": [
+        {
+          "original": "Hypericum",
+          "abbreviated": "Hypericum",
+          "internal": "Hypericum",
+          "column": "Hypericum"
+        },
+        {
+          "original": "Low-dose SARI",
+          "abbreviated": "Low-dose SARI",
+          "internal": "Low-dose_SARI",
+          "column": "Low.dose_SARI"
+        },
+        {
+          "original": "NaSSa",
+          "abbreviated": "NaSSa",
+          "internal": "NaSSa",
+          "column": "NaSSa"
+        },
+        {
+          "original": "Placebo",
+          "abbreviated": "Placebo",
+          "internal": "Placebo",
+          "column": "Placebo"
+        },
+        {
+          "original": "SNRI",
+          "abbreviated": "SNRI",
+          "internal": "SNRI",
+          "column": "SNRI"
+        },
+        {
+          "original": "SSRI",
+          "abbreviated": "SSRI",
+          "internal": "SSRI",
+          "column": "SSRI"
+        },
+        {
+          "original": "TCA",
+          "abbreviated": "TCA",
+          "internal": "TCA",
+          "column": "TCA"
+        },
+        {
+          "original": "rMAO-A",
+          "abbreviated": "rMAO-A",
+          "internal": "rMAO-A",
+          "column": "rMAO.A"
+        }
+      ],
+      "warnings": []
+    },
+    "linde2015.loss.ae|REML|Hypericum": {
+      "id": "linde2015.loss.ae",
+      "method": "REML",
+      "ref": "Hypericum",
+      "class": "REFUSE",
+      "stage": "netmeta",
+      "message": "Study '55' has a wrong number of comparisons.\n  Please provide data for all treatment comparisons (two-arm: 1; three-arm: 3; four-arm: 6, ...).",
+      "warnings": []
+    },
+    "linde2015.loss|REML|Hypericum": {
+      "id": "linde2015.loss",
+      "method": "REML",
+      "ref": "Hypericum",
+      "treatments": ["Hypericum", "Low-dose SARI", "NRI", "NaSSa", "Placebo", "SNRI", "SSRI", "TCA", "rMAO-A"],
+      "covariate_name": "year",
+      "model_covariate_name": "covariate",
+      "class": "REDUCED",
+      "message": "Fit omits one or more of the expected 2p coefficients.",
+      "expected_coefficients": ["Low.dose_SARI", "NRI", "NaSSa", "Placebo", "SNRI", "SSRI", "TCA", "rMAO.A", "Low.dose_SARI:covariate", "NRI:covariate", "NaSSa:covariate", "Placebo:covariate", "SNRI:covariate", "SSRI:covariate", "TCA:covariate", "rMAO.A:covariate"],
+      "coefficients": ["Low.dose_SARI", "NRI", "NaSSa", "Placebo", "SNRI", "SSRI", "rMAO.A", "TCA", "Low.dose_SARI:covariate", "NaSSa:covariate", "Placebo:covariate", "SNRI:covariate", "SSRI:covariate", "rMAO.A:covariate", "TCA:covariate"],
+      "missing_coefficients": ["NRI:covariate"],
+      "treatment_map": [
+        {
+          "original": "Hypericum",
+          "abbreviated": "Hypericum",
+          "internal": "Hypericum",
+          "column": "Hypericum"
+        },
+        {
+          "original": "Low-dose SARI",
+          "abbreviated": "Low-dose SARI",
+          "internal": "Low-dose_SARI",
+          "column": "Low.dose_SARI"
+        },
+        {
+          "original": "NRI",
+          "abbreviated": "NRI",
+          "internal": "NRI",
+          "column": "NRI"
+        },
+        {
+          "original": "NaSSa",
+          "abbreviated": "NaSSa",
+          "internal": "NaSSa",
+          "column": "NaSSa"
+        },
+        {
+          "original": "Placebo",
+          "abbreviated": "Placebo",
+          "internal": "Placebo",
+          "column": "Placebo"
+        },
+        {
+          "original": "SNRI",
+          "abbreviated": "SNRI",
+          "internal": "SNRI",
+          "column": "SNRI"
+        },
+        {
+          "original": "SSRI",
+          "abbreviated": "SSRI",
+          "internal": "SSRI",
+          "column": "SSRI"
+        },
+        {
+          "original": "TCA",
+          "abbreviated": "TCA",
+          "internal": "TCA",
+          "column": "TCA"
+        },
+        {
+          "original": "rMAO-A",
+          "abbreviated": "rMAO-A",
+          "internal": "rMAO-A",
+          "column": "rMAO.A"
+        }
+      ],
+      "warnings": []
+    },
+    "linde2015.remi|REML|Hypericum": {
+      "id": "linde2015.remi",
+      "method": "REML",
+      "ref": "Hypericum",
+      "treatments": ["Hypericum", "Low-dose SARI", "NRI", "NaSSa", "Placebo", "SNRI", "SSRI", "TCA", "rMAO-A"],
+      "covariate_name": "year",
+      "model_covariate_name": "covariate",
+      "class": "REDUCED",
+      "message": "Fit omits one or more of the expected 2p coefficients.",
+      "expected_coefficients": ["Low.dose_SARI", "NRI", "NaSSa", "Placebo", "SNRI", "SSRI", "TCA", "rMAO.A", "Low.dose_SARI:covariate", "NRI:covariate", "NaSSa:covariate", "Placebo:covariate", "SNRI:covariate", "SSRI:covariate", "TCA:covariate", "rMAO.A:covariate"],
+      "coefficients": ["Low.dose_SARI", "NRI", "NaSSa", "Placebo", "SNRI", "SSRI", "rMAO.A", "TCA", "Low.dose_SARI:covariate", "NaSSa:covariate", "Placebo:covariate", "SNRI:covariate", "SSRI:covariate", "rMAO.A:covariate", "TCA:covariate"],
+      "missing_coefficients": ["NRI:covariate"],
+      "treatment_map": [
+        {
+          "original": "Hypericum",
+          "abbreviated": "Hypericum",
+          "internal": "Hypericum",
+          "column": "Hypericum"
+        },
+        {
+          "original": "Low-dose SARI",
+          "abbreviated": "Low-dose SARI",
+          "internal": "Low-dose_SARI",
+          "column": "Low.dose_SARI"
+        },
+        {
+          "original": "NRI",
+          "abbreviated": "NRI",
+          "internal": "NRI",
+          "column": "NRI"
+        },
+        {
+          "original": "NaSSa",
+          "abbreviated": "NaSSa",
+          "internal": "NaSSa",
+          "column": "NaSSa"
+        },
+        {
+          "original": "Placebo",
+          "abbreviated": "Placebo",
+          "internal": "Placebo",
+          "column": "Placebo"
+        },
+        {
+          "original": "SNRI",
+          "abbreviated": "SNRI",
+          "internal": "SNRI",
+          "column": "SNRI"
+        },
+        {
+          "original": "SSRI",
+          "abbreviated": "SSRI",
+          "internal": "SSRI",
+          "column": "SSRI"
+        },
+        {
+          "original": "TCA",
+          "abbreviated": "TCA",
+          "internal": "TCA",
+          "column": "TCA"
+        },
+        {
+          "original": "rMAO-A",
+          "abbreviated": "rMAO-A",
+          "internal": "rMAO-A",
+          "column": "rMAO.A"
+        }
+      ],
+      "warnings": []
+    },
+    "linde2015.resp|REML|Hypericum": {
+      "id": "linde2015.resp",
+      "method": "REML",
+      "ref": "Hypericum",
+      "treatments": ["Hypericum", "Low-dose SARI", "NRI", "NaSSa", "Placebo", "SNRI", "SSRI", "TCA", "rMAO-A"],
+      "covariate_name": "year",
+      "model_covariate_name": "covariate",
+      "class": "REDUCED",
+      "message": "Fit omits one or more of the expected 2p coefficients.",
+      "expected_coefficients": ["Low.dose_SARI", "NRI", "NaSSa", "Placebo", "SNRI", "SSRI", "TCA", "rMAO.A", "Low.dose_SARI:covariate", "NRI:covariate", "NaSSa:covariate", "Placebo:covariate", "SNRI:covariate", "SSRI:covariate", "TCA:covariate", "rMAO.A:covariate"],
+      "coefficients": ["Low.dose_SARI", "NRI", "NaSSa", "Placebo", "SNRI", "SSRI", "rMAO.A", "TCA", "Low.dose_SARI:covariate", "NaSSa:covariate", "Placebo:covariate", "SNRI:covariate", "SSRI:covariate", "rMAO.A:covariate", "TCA:covariate"],
+      "missing_coefficients": ["NRI:covariate"],
+      "treatment_map": [
+        {
+          "original": "Hypericum",
+          "abbreviated": "Hypericum",
+          "internal": "Hypericum",
+          "column": "Hypericum"
+        },
+        {
+          "original": "Low-dose SARI",
+          "abbreviated": "Low-dose SARI",
+          "internal": "Low-dose_SARI",
+          "column": "Low.dose_SARI"
+        },
+        {
+          "original": "NRI",
+          "abbreviated": "NRI",
+          "internal": "NRI",
+          "column": "NRI"
+        },
+        {
+          "original": "NaSSa",
+          "abbreviated": "NaSSa",
+          "internal": "NaSSa",
+          "column": "NaSSa"
+        },
+        {
+          "original": "Placebo",
+          "abbreviated": "Placebo",
+          "internal": "Placebo",
+          "column": "Placebo"
+        },
+        {
+          "original": "SNRI",
+          "abbreviated": "SNRI",
+          "internal": "SNRI",
+          "column": "SNRI"
+        },
+        {
+          "original": "SSRI",
+          "abbreviated": "SSRI",
+          "internal": "SSRI",
+          "column": "SSRI"
+        },
+        {
+          "original": "TCA",
+          "abbreviated": "TCA",
+          "internal": "TCA",
+          "column": "TCA"
+        },
+        {
+          "original": "rMAO-A",
+          "abbreviated": "rMAO-A",
+          "internal": "rMAO-A",
+          "column": "rMAO.A"
+        }
+      ],
+      "warnings": []
+    },
+    "linde2016.metadat|REML|Face-to-face CBT": {
+      "id": "linde2016.metadat",
+      "method": "REML",
+      "ref": "Face-to-face CBT",
+      "treatments": ["Face-to-face CBT", "Face-to-face CBT + SSRI", "Face-to-face PST", "Face-to-face PST + SSRI", "Face-to-face interpsy", "Face-to-face interpsy + SSRI", "Face-to-face psychodyn", "Hypericum", "Ind drug", "Low-dose SARI", "NRI", "NaSSa", "No contact CBT", "Other face-to-face", "Placebo", "Remote CBT", "SNRI", "SSRI", "Self-help CBT", "TCA", "UC", "rMAO-A"],
+      "covariate_name": "year",
+      "model_covariate_name": "covariate",
+      "class": "REDUCED",
+      "message": "Fit omits one or more of the expected 2p coefficients.",
+      "expected_coefficients": ["Face.to.face_CBT_._SSRI", "Face.to.face_PST", "Face.to.face_PST_._SSRI", "Face.to.face_interpsy", "Face.to.face_interpsy_._SSRI", "Face.to.face_psychodyn", "Hypericum", "Ind_drug", "Low.dose_SARI", "NRI", "NaSSa", "No_contact_CBT", "Other_face.to.face", "Placebo", "Remote_CBT", "SNRI", "SSRI", "Self.help_CBT", "TCA", "UC", "rMAO.A", "Face.to.face_CBT_._SSRI:covariate", "Face.to.face_PST:covariate", "Face.to.face_PST_._SSRI:covariate", "Face.to.face_interpsy:covariate", "Face.to.face_interpsy_._SSRI:covariate", "Face.to.face_psychodyn:covariate", "Hypericum:covariate", "Ind_drug:covariate", "Low.dose_SARI:covariate", "NRI:covariate", "NaSSa:covariate", "No_contact_CBT:covariate", "Other_face.to.face:covariate", "Placebo:covariate", "Remote_CBT:covariate", "SNRI:covariate", "SSRI:covariate", "Self.help_CBT:covariate", "TCA:covariate", "UC:covariate", "rMAO.A:covariate"],
+      "coefficients": ["Face.to.face_CBT", "Face.to.face_CBT_._SSRI", "Face.to.face_PST", "Face.to.face_PST_._SSRI", "Face.to.face_interpsy", "Face.to.face_interpsy_._SSRI", "Face.to.face_psychodyn", "Hypericum", "Ind_drug", "Low.dose_SARI", "NRI", "NaSSa", "No_contact_CBT", "Other_face.to.face", "Placebo", "Remote_CBT", "SNRI", "SSRI", "Self.help_CBT", "UC", "rMAO.A", "Face.to.face_CBT:covariate", "Face.to.face_PST:covariate", "Face.to.face_interpsy:covariate", "Hypericum:covariate", "Low.dose_SARI:covariate", "NaSSa:covariate", "No_contact_CBT:covariate", "Other_face.to.face:covariate", "Placebo:covariate", "Remote_CBT:covariate", "SNRI:covariate", "SSRI:covariate", "Self.help_CBT:covariate", "UC:covariate", "rMAO.A:covariate"],
+      "missing_coefficients": ["TCA", "Face.to.face_CBT_._SSRI:covariate", "Face.to.face_PST_._SSRI:covariate", "Face.to.face_interpsy_._SSRI:covariate", "Face.to.face_psychodyn:covariate", "Ind_drug:covariate", "NRI:covariate", "TCA:covariate"],
+      "treatment_map": [
+        {
+          "original": "Face-to-face CBT",
+          "abbreviated": "Face-to-face CBT",
+          "internal": "Face-to-face_CBT",
+          "column": "Face.to.face_CBT"
+        },
+        {
+          "original": "Face-to-face CBT + SSRI",
+          "abbreviated": "Face-to-face CBT + SSRI",
+          "internal": "Face-to-face_CBT_+_SSRI",
+          "column": "Face.to.face_CBT_._SSRI"
+        },
+        {
+          "original": "Face-to-face PST",
+          "abbreviated": "Face-to-face PST",
+          "internal": "Face-to-face_PST",
+          "column": "Face.to.face_PST"
+        },
+        {
+          "original": "Face-to-face PST + SSRI",
+          "abbreviated": "Face-to-face PST + SSRI",
+          "internal": "Face-to-face_PST_+_SSRI",
+          "column": "Face.to.face_PST_._SSRI"
+        },
+        {
+          "original": "Face-to-face interpsy",
+          "abbreviated": "Face-to-face interpsy",
+          "internal": "Face-to-face_interpsy",
+          "column": "Face.to.face_interpsy"
+        },
+        {
+          "original": "Face-to-face interpsy + SSRI",
+          "abbreviated": "Face-to-face interpsy + SSRI",
+          "internal": "Face-to-face_interpsy_+_SSRI",
+          "column": "Face.to.face_interpsy_._SSRI"
+        },
+        {
+          "original": "Face-to-face psychodyn",
+          "abbreviated": "Face-to-face psychodyn",
+          "internal": "Face-to-face_psychodyn",
+          "column": "Face.to.face_psychodyn"
+        },
+        {
+          "original": "Hypericum",
+          "abbreviated": "Hypericum",
+          "internal": "Hypericum",
+          "column": "Hypericum"
+        },
+        {
+          "original": "Ind drug",
+          "abbreviated": "Ind drug",
+          "internal": "Ind_drug",
+          "column": "Ind_drug"
+        },
+        {
+          "original": "Low-dose SARI",
+          "abbreviated": "Low-dose SARI",
+          "internal": "Low-dose_SARI",
+          "column": "Low.dose_SARI"
+        },
+        {
+          "original": "NRI",
+          "abbreviated": "NRI",
+          "internal": "NRI",
+          "column": "NRI"
+        },
+        {
+          "original": "NaSSa",
+          "abbreviated": "NaSSa",
+          "internal": "NaSSa",
+          "column": "NaSSa"
+        },
+        {
+          "original": "No contact CBT",
+          "abbreviated": "No contact CBT",
+          "internal": "No_contact_CBT",
+          "column": "No_contact_CBT"
+        },
+        {
+          "original": "Other face-to-face",
+          "abbreviated": "Other face-to-face",
+          "internal": "Other_face-to-face",
+          "column": "Other_face.to.face"
+        },
+        {
+          "original": "Placebo",
+          "abbreviated": "Placebo",
+          "internal": "Placebo",
+          "column": "Placebo"
+        },
+        {
+          "original": "Remote CBT",
+          "abbreviated": "Remote CBT",
+          "internal": "Remote_CBT",
+          "column": "Remote_CBT"
+        },
+        {
+          "original": "SNRI",
+          "abbreviated": "SNRI",
+          "internal": "SNRI",
+          "column": "SNRI"
+        },
+        {
+          "original": "SSRI",
+          "abbreviated": "SSRI",
+          "internal": "SSRI",
+          "column": "SSRI"
+        },
+        {
+          "original": "Self-help CBT",
+          "abbreviated": "Self-help CBT",
+          "internal": "Self-help_CBT",
+          "column": "Self.help_CBT"
+        },
+        {
+          "original": "TCA",
+          "abbreviated": "TCA",
+          "internal": "TCA",
+          "column": "TCA"
+        },
+        {
+          "original": "UC",
+          "abbreviated": "UC",
+          "internal": "UC",
+          "column": "UC"
+        },
+        {
+          "original": "rMAO-A",
+          "abbreviated": "rMAO-A",
+          "internal": "rMAO-A",
+          "column": "rMAO.A"
+        }
+      ],
+      "warnings": []
+    },
+    "smokingcessation.rob|REML|A": {
+      "id": "smokingcessation.rob",
+      "method": "REML",
+      "ref": "A",
+      "treatments": ["A", "B", "C", "D"],
+      "covariate_name": "rob",
+      "model_covariate_name": "covariate",
+      "class": "FIT",
+      "perTreatment": {
+        "B": {
+          "d0": {
+            "est": 1.1139944326269711,
+            "se": 1.258088522608438,
+            "lo": -1.3518137610487724,
+            "hi": 3.5798026263027145
+          },
+          "gamma": {
+            "est": -0.44187060373541454,
+            "se": 0.74127003663948055,
+            "lo": -1.8947331783674823,
+            "hi": 1.0109919708966533
+          },
+          "dbar": {
+            "est": 0.45118852702384926,
+            "se": 0.37063501831974094,
+            "lo": -0.27524276029218597,
+            "hi": 1.1776198143398844
+          }
+        },
+        "C": {
+          "d0": {
+            "est": 1.0951070716287548,
+            "se": 0.62802306703506849,
+            "lo": -0.1357955212203632,
+            "hi": 2.3260096644778727
+          },
+          "gamma": {
+            "est": -0.26126806849498418,
+            "se": 0.41606457676242575,
+            "lo": -1.0767396541922392,
+            "hi": 0.55420351720227079
+          },
+          "dbar": {
+            "est": 0.70320496888627848,
+            "se": 0.20803228838121249,
+            "lo": 0.29546917603765177,
+            "hi": 1.1109407617349052
+          }
+        },
+        "D": {
+          "d0": {
+            "est": 1.1711013881912782,
+            "se": 1.239726127791033,
+            "lo": -1.2587171729724467,
+            "hi": 3.6009199493550028
+          },
+          "gamma": {
+            "est": -0.22087440940248448,
+            "se": 0.79178084631056633,
+            "lo": -1.7727363518198378,
+            "hi": 1.3309875330148691
+          },
+          "dbar": {
+            "est": 0.83978977408755151,
+            "se": 0.39589042315528183,
+            "lo": 0.063858802878877463,
+            "hi": 1.6157207452962257
+          }
+        }
+      },
+      "tau2": 0.51312990051028995,
+      "k": 26,
+      "QE": 182.36916294768432,
+      "QEdf": 20,
+      "xbar": 1.5,
+      "covariate_shift": 0,
+      "logLik": -26.974107575370461,
+      "used_rows": [
+        {
+          "studlab": "1",
+          "treat1": "C",
+          "treat2": "A"
+        },
+        {
+          "studlab": "1",
+          "treat1": "D",
+          "treat2": "A"
+        },
+        {
+          "studlab": "10",
+          "treat1": "B",
+          "treat2": "A"
+        },
+        {
+          "studlab": "11",
+          "treat1": "B",
+          "treat2": "A"
+        },
+        {
+          "studlab": "12",
+          "treat1": "C",
+          "treat2": "A"
+        },
+        {
+          "studlab": "13",
+          "treat1": "C",
+          "treat2": "A"
+        },
+        {
+          "studlab": "14",
+          "treat1": "C",
+          "treat2": "A"
+        },
+        {
+          "studlab": "15",
+          "treat1": "D",
+          "treat2": "A"
+        },
+        {
+          "studlab": "16",
+          "treat1": "B",
+          "treat2": "A"
+        },
+        {
+          "studlab": "17",
+          "treat1": "C",
+          "treat2": "A"
+        },
+        {
+          "studlab": "18",
+          "treat1": "C",
+          "treat2": "A"
+        },
+        {
+          "studlab": "19",
+          "treat1": "C",
+          "treat2": "A"
+        },
+        {
+          "studlab": "2",
+          "treat1": "B",
+          "treat2": "D"
+        },
+        {
+          "studlab": "2",
+          "treat1": "C",
+          "treat2": "D"
+        },
+        {
+          "studlab": "20",
+          "treat1": "C",
+          "treat2": "A"
+        },
+        {
+          "studlab": "21",
+          "treat1": "B",
+          "treat2": "C"
+        },
+        {
+          "studlab": "22",
+          "treat1": "B",
+          "treat2": "D"
+        },
+        {
+          "studlab": "23",
+          "treat1": "C",
+          "treat2": "D"
+        },
+        {
+          "studlab": "24",
+          "treat1": "C",
+          "treat2": "D"
+        },
+        {
+          "studlab": "3",
+          "treat1": "C",
+          "treat2": "A"
+        },
+        {
+          "studlab": "4",
+          "treat1": "C",
+          "treat2": "A"
+        },
+        {
+          "studlab": "5",
+          "treat1": "C",
+          "treat2": "A"
+        },
+        {
+          "studlab": "6",
+          "treat1": "C",
+          "treat2": "A"
+        },
+        {
+          "studlab": "7",
+          "treat1": "C",
+          "treat2": "A"
+        },
+        {
+          "studlab": "8",
+          "treat1": "C",
+          "treat2": "A"
+        },
+        {
+          "studlab": "9",
+          "treat1": "C",
+          "treat2": "A"
+        }
+      ],
+      "treatment_map": [
+        {
+          "original": "A",
+          "abbreviated": "A",
+          "internal": "A",
+          "column": "A"
+        },
+        {
+          "original": "B",
+          "abbreviated": "B",
+          "internal": "B",
+          "column": "B"
+        },
+        {
+          "original": "C",
+          "abbreviated": "C",
+          "internal": "C",
+          "column": "C"
+        },
+        {
+          "original": "D",
+          "abbreviated": "D",
+          "internal": "D",
+          "column": "D"
+        }
+      ],
+      "warnings": []
+    }
+  },
+  "informative_only": true
+}

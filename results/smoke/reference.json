@@ -1,0 +1,1175 @@
+{
+  "records": {
+    "example.builtin|FE|A": {
+      "id": "example.builtin",
+      "method": "FE",
+      "ref": "A",
+      "treatments": ["A", "B", "C"],
+      "covariate_name": "covariate",
+      "model_covariate_name": "covariate",
+      "class": "FIT",
+      "perTreatment": {
+        "B": {
+          "d0": {
+            "est": -0.37758598924032488,
+            "se": 0.28839416897892473,
+            "lo": -0.94282817379037565,
+            "hi": 0.18765619530972594
+          },
+          "gamma": {
+            "est": 0.0009635749956534885,
+            "se": 0.0049462168259787609,
+            "lo": -0.0087308318429909007,
+            "hi": 0.010657981834297878
+          },
+          "dbar": {
+            "est": -0.32169863949242256,
+            "se": 0.043869251905132335,
+            "lo": -0.40768079325519707,
+            "hi": -0.23571648572964804
+          }
+        },
+        "C": {
+          "d0": {
+            "est": -0.41065349821249647,
+            "se": 0.48885128292807545,
+            "lo": -1.3687844065477244,
+            "hi": 0.54747741012273132
+          },
+          "gamma": {
+            "est": -0.0012447662914400145,
+            "se": 0.0080772311196997976,
+            "lo": -0.017075848380857749,
+            "hi": 0.014586315797977719
+          },
+          "dbar": {
+            "est": -0.48284994311601731,
+            "se": 0.060184668502344732,
+            "lo": -0.60080972580209513,
+            "hi": -0.36489016042993949
+          }
+        }
+      },
+      "tau2": 0,
+      "k": 10,
+      "QE": 1.106219510672831,
+      "QEdf": 6,
+      "xbar": 58,
+      "logLik": 11.866891603804561,
+      "used_rows": [
+        {
+          "studlab": "S01",
+          "treat1": "B",
+          "treat2": "A"
+        },
+        {
+          "studlab": "S02",
+          "treat1": "B",
+          "treat2": "A"
+        },
+        {
+          "studlab": "S03",
+          "treat1": "B",
+          "treat2": "A"
+        },
+        {
+          "studlab": "S04",
+          "treat1": "B",
+          "treat2": "A"
+        },
+        {
+          "studlab": "S05",
+          "treat1": "C",
+          "treat2": "A"
+        },
+        {
+          "studlab": "S06",
+          "treat1": "C",
+          "treat2": "A"
+        },
+        {
+          "studlab": "S07",
+          "treat1": "C",
+          "treat2": "A"
+        },
+        {
+          "studlab": "S08",
+          "treat1": "B",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S09",
+          "treat1": "B",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S10",
+          "treat1": "B",
+          "treat2": "A"
+        }
+      ],
+      "treatment_map": [
+        {
+          "original": "A",
+          "abbreviated": "A",
+          "internal": "A",
+          "column": "A"
+        },
+        {
+          "original": "B",
+          "abbreviated": "B",
+          "internal": "B",
+          "column": "B"
+        },
+        {
+          "original": "C",
+          "abbreviated": "C",
+          "internal": "C",
+          "column": "C"
+        }
+      ],
+      "warnings": []
+    },
+    "example.builtin|FE|B": {
+      "id": "example.builtin",
+      "method": "FE",
+      "ref": "B",
+      "treatments": ["A", "B", "C"],
+      "covariate_name": "covariate",
+      "model_covariate_name": "covariate",
+      "class": "FIT",
+      "perTreatment": {
+        "A": {
+          "d0": {
+            "est": 0.37758598924031933,
+            "se": 0.28839416897892695,
+            "lo": -0.18765619530973582,
+            "hi": 0.94282817379037454
+          },
+          "gamma": {
+            "est": -0.00096357499565350065,
+            "se": 0.0049462168259788017,
+            "lo": -0.01065798183429797,
+            "hi": 0.0087308318429909684
+          },
+          "dbar": {
+            "est": 0.32169863949241628,
+            "se": 0.043869251905132002,
+            "lo": 0.23571648572964243,
+            "hi": 0.40768079325519013
+          }
+        },
+        "C": {
+          "d0": {
+            "est": -0.033067508972167925,
+            "se": 0.55664172280216773,
+            "lo": -1.1240652379567446,
+            "hi": 1.0579302200124088
+          },
+          "gamma": {
+            "est": -0.0022083412870936483,
+            "se": 0.0093585548977668138,
+            "lo": -0.020550771834057527,
+            "hi": 0.016134089259870227
+          },
+          "dbar": {
+            "est": -0.16115130362359953,
+            "se": 0.064119574981294475,
+            "lo": -0.28682336129095221,
+            "hi": -0.03547924595624688
+          }
+        }
+      },
+      "tau2": 0,
+      "k": 10,
+      "QE": 1.1062195106728305,
+      "QEdf": 6,
+      "xbar": 58,
+      "logLik": 11.866891603804561,
+      "used_rows": [
+        {
+          "studlab": "S01",
+          "treat1": "A",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S02",
+          "treat1": "A",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S03",
+          "treat1": "A",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S04",
+          "treat1": "A",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S05",
+          "treat1": "A",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S06",
+          "treat1": "A",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S07",
+          "treat1": "A",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S08",
+          "treat1": "C",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S09",
+          "treat1": "C",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S10",
+          "treat1": "A",
+          "treat2": "B"
+        }
+      ],
+      "treatment_map": [
+        {
+          "original": "A",
+          "abbreviated": "A",
+          "internal": "A",
+          "column": "A"
+        },
+        {
+          "original": "B",
+          "abbreviated": "B",
+          "internal": "B",
+          "column": "B"
+        },
+        {
+          "original": "C",
+          "abbreviated": "C",
+          "internal": "C",
+          "column": "C"
+        }
+      ],
+      "warnings": []
+    },
+    "example.builtin|FE|C": {
+      "id": "example.builtin",
+      "method": "FE",
+      "ref": "C",
+      "treatments": ["A", "B", "C"],
+      "covariate_name": "covariate",
+      "model_covariate_name": "covariate",
+      "class": "FIT",
+      "perTreatment": {
+        "A": {
+          "d0": {
+            "est": 0.41065349821250557,
+            "se": 0.48885128292809399,
+            "lo": -0.54747741012275863,
+            "hi": 1.3687844065477697
+          },
+          "gamma": {
+            "est": 0.001244766291439872,
+            "se": 0.0080772311197001012,
+            "lo": -0.014586315797978458,
+            "hi": 0.017075848380858204
+          },
+          "dbar": {
+            "est": 0.48284994311601814,
+            "se": 0.060184668502345419,
+            "lo": 0.36489016042993894,
+            "hi": 0.60080972580209735
+          }
+        },
+        "B": {
+          "d0": {
+            "est": 0.033067508972193571,
+            "se": 0.55664172280218471,
+            "lo": -1.0579302200124165,
+            "hi": 1.1240652379568035
+          },
+          "gamma": {
+            "est": 0.0022083412870933031,
+            "se": 0.0093585548977670897,
+            "lo": -0.016134089259871115,
+            "hi": 0.020550771834057721
+          },
+          "dbar": {
+            "est": 0.16115130362360514,
+            "se": 0.064119574981294267,
+            "lo": 0.035479245956252903,
+            "hi": 0.28682336129095737
+          }
+        }
+      },
+      "tau2": 0,
+      "k": 10,
+      "QE": 1.1062195106728301,
+      "QEdf": 6,
+      "xbar": 58,
+      "logLik": 11.866891603804561,
+      "used_rows": [
+        {
+          "studlab": "S01",
+          "treat1": "A",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S02",
+          "treat1": "A",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S03",
+          "treat1": "A",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S04",
+          "treat1": "A",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S05",
+          "treat1": "A",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S06",
+          "treat1": "A",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S07",
+          "treat1": "A",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S08",
+          "treat1": "B",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S09",
+          "treat1": "B",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S10",
+          "treat1": "A",
+          "treat2": "B"
+        }
+      ],
+      "treatment_map": [
+        {
+          "original": "A",
+          "abbreviated": "A",
+          "internal": "A",
+          "column": "A"
+        },
+        {
+          "original": "B",
+          "abbreviated": "B",
+          "internal": "B",
+          "column": "B"
+        },
+        {
+          "original": "C",
+          "abbreviated": "C",
+          "internal": "C",
+          "column": "C"
+        }
+      ],
+      "warnings": []
+    },
+    "example.builtin|ML|A": {
+      "id": "example.builtin",
+      "method": "ML",
+      "ref": "A",
+      "treatments": ["A", "B", "C"],
+      "covariate_name": "covariate",
+      "model_covariate_name": "covariate",
+      "class": "FIT",
+      "perTreatment": {
+        "B": {
+          "d0": {
+            "est": -0.37758598924504777,
+            "se": 0.28839416903405851,
+            "lo": -0.94282817390315876,
+            "hi": 0.18765619541306328
+          },
+          "gamma": {
+            "est": 0.00096357499575409553,
+            "se": 0.0049462168269416885,
+            "lo": -0.0087308318447775965,
+            "hi": 0.010657981836285788
+          },
+          "dbar": {
+            "est": -0.32169863949131022,
+            "se": 0.043869251913207979,
+            "lo": -0.40768079326991269,
+            "hi": -0.23571648571270776
+          }
+        },
+        "C": {
+          "d0": {
+            "est": -0.41065349820588803,
+            "se": 0.48885128299851061,
+            "lo": -1.3687844066791661,
+            "hi": 0.54747741026739016
+          },
+          "gamma": {
+            "est": -0.0012447662915489673,
+            "se": 0.0080772311208998117,
+            "lo": -0.017075848383318687,
+            "hi": 0.014586315800220753
+          },
+          "dbar": {
+            "est": -0.48284994311572815,
+            "se": 0.06018466851042064,
+            "lo": -0.60080972581763448,
+            "hi": -0.36489016041382183
+          }
+        }
+      },
+      "tau2": 4.171610188137574e-12,
+      "k": 10,
+      "QE": 1.106219510672831,
+      "QEdf": 6,
+      "xbar": 58,
+      "logLik": 11.866891602373652,
+      "used_rows": [
+        {
+          "studlab": "S01",
+          "treat1": "B",
+          "treat2": "A"
+        },
+        {
+          "studlab": "S02",
+          "treat1": "B",
+          "treat2": "A"
+        },
+        {
+          "studlab": "S03",
+          "treat1": "B",
+          "treat2": "A"
+        },
+        {
+          "studlab": "S04",
+          "treat1": "B",
+          "treat2": "A"
+        },
+        {
+          "studlab": "S05",
+          "treat1": "C",
+          "treat2": "A"
+        },
+        {
+          "studlab": "S06",
+          "treat1": "C",
+          "treat2": "A"
+        },
+        {
+          "studlab": "S07",
+          "treat1": "C",
+          "treat2": "A"
+        },
+        {
+          "studlab": "S08",
+          "treat1": "B",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S09",
+          "treat1": "B",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S10",
+          "treat1": "B",
+          "treat2": "A"
+        }
+      ],
+      "treatment_map": [
+        {
+          "original": "A",
+          "abbreviated": "A",
+          "internal": "A",
+          "column": "A"
+        },
+        {
+          "original": "B",
+          "abbreviated": "B",
+          "internal": "B",
+          "column": "B"
+        },
+        {
+          "original": "C",
+          "abbreviated": "C",
+          "internal": "C",
+          "column": "C"
+        }
+      ],
+      "warnings": []
+    },
+    "example.builtin|ML|B": {
+      "id": "example.builtin",
+      "method": "ML",
+      "ref": "B",
+      "treatments": ["A", "B", "C"],
+      "covariate_name": "covariate",
+      "model_covariate_name": "covariate",
+      "class": "FIT",
+      "perTreatment": {
+        "A": {
+          "d0": {
+            "est": 0.377585989245043,
+            "se": 0.28839416903405846,
+            "lo": -0.18765619541306794,
+            "hi": 0.94282817390315388
+          },
+          "gamma": {
+            "est": -0.00096357499575399318,
+            "se": 0.0049462168269416885,
+            "lo": -0.010657981836285685,
+            "hi": 0.0087308318447776988
+          },
+          "dbar": {
+            "est": 0.32169863949131139,
+            "se": 0.043869251913207966,
+            "lo": 0.23571648571270892,
+            "hi": 0.40768079326991385
+          }
+        },
+        "C": {
+          "d0": {
+            "est": -0.033067508960857306,
+            "se": 0.55664172288856872,
+            "lo": -1.1240652381147767,
+            "hi": 1.0579302201930623
+          },
+          "gamma": {
+            "est": -0.0022083412873029444,
+            "se": 0.0093585548992654987,
+            "lo": -0.02055077183720419,
+            "hi": 0.016134089262598302
+          },
+          "dbar": {
+            "est": -0.16115130362442809,
+            "se": 0.064119574990007519,
+            "lo": -0.28682336130885799,
+            "hi": -0.035479245939998183
+          }
+        }
+      },
+      "tau2": 4.171610555815836e-12,
+      "k": 10,
+      "QE": 1.1062195106728305,
+      "QEdf": 6,
+      "xbar": 58,
+      "logLik": 11.866891602373652,
+      "used_rows": [
+        {
+          "studlab": "S01",
+          "treat1": "A",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S02",
+          "treat1": "A",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S03",
+          "treat1": "A",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S04",
+          "treat1": "A",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S05",
+          "treat1": "A",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S06",
+          "treat1": "A",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S07",
+          "treat1": "A",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S08",
+          "treat1": "C",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S09",
+          "treat1": "C",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S10",
+          "treat1": "A",
+          "treat2": "B"
+        }
+      ],
+      "treatment_map": [
+        {
+          "original": "A",
+          "abbreviated": "A",
+          "internal": "A",
+          "column": "A"
+        },
+        {
+          "original": "B",
+          "abbreviated": "B",
+          "internal": "B",
+          "column": "B"
+        },
+        {
+          "original": "C",
+          "abbreviated": "C",
+          "internal": "C",
+          "column": "C"
+        }
+      ],
+      "warnings": []
+    },
+    "example.builtin|ML|C": {
+      "id": "example.builtin",
+      "method": "ML",
+      "ref": "C",
+      "treatments": ["A", "B", "C"],
+      "covariate_name": "covariate",
+      "model_covariate_name": "covariate",
+      "class": "FIT",
+      "perTreatment": {
+        "A": {
+          "d0": {
+            "est": 0.41065349820588282,
+            "se": 0.48885128299851061,
+            "lo": -0.54747741026739538,
+            "hi": 1.368784406679161
+          },
+          "gamma": {
+            "est": 0.0012447662915488406,
+            "se": 0.0080772311208998099,
+            "lo": -0.014586315800220876,
+            "hi": 0.017075848383318559
+          },
+          "dbar": {
+            "est": 0.48284994311571561,
+            "se": 0.060184668510420224,
+            "lo": 0.36489016041381006,
+            "hi": 0.60080972581762115
+          }
+        },
+        "B": {
+          "d0": {
+            "est": 0.033067508960844871,
+            "se": 0.55664172288856573,
+            "lo": -1.0579302201930689,
+            "hi": 1.1240652381147584
+          },
+          "gamma": {
+            "est": 0.002208341287303215,
+            "se": 0.0093585548992654519,
+            "lo": -0.016134089262597941,
+            "hi": 0.020550771837204371
+          },
+          "dbar": {
+            "est": 0.16115130362443134,
+            "se": 0.064119574990006964,
+            "lo": 0.035479245940002513,
+            "hi": 0.28682336130886016
+          }
+        }
+      },
+      "tau2": 4.1716097973914485e-12,
+      "k": 10,
+      "QE": 1.1062195106728301,
+      "QEdf": 6,
+      "xbar": 58,
+      "logLik": 11.866891602373652,
+      "used_rows": [
+        {
+          "studlab": "S01",
+          "treat1": "A",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S02",
+          "treat1": "A",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S03",
+          "treat1": "A",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S04",
+          "treat1": "A",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S05",
+          "treat1": "A",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S06",
+          "treat1": "A",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S07",
+          "treat1": "A",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S08",
+          "treat1": "B",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S09",
+          "treat1": "B",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S10",
+          "treat1": "A",
+          "treat2": "B"
+        }
+      ],
+      "treatment_map": [
+        {
+          "original": "A",
+          "abbreviated": "A",
+          "internal": "A",
+          "column": "A"
+        },
+        {
+          "original": "B",
+          "abbreviated": "B",
+          "internal": "B",
+          "column": "B"
+        },
+        {
+          "original": "C",
+          "abbreviated": "C",
+          "internal": "C",
+          "column": "C"
+        }
+      ],
+      "warnings": []
+    },
+    "example.builtin|REML|A": {
+      "id": "example.builtin",
+      "method": "REML",
+      "ref": "A",
+      "treatments": ["A", "B", "C"],
+      "covariate_name": "covariate",
+      "model_covariate_name": "covariate",
+      "class": "FIT",
+      "perTreatment": {
+        "B": {
+          "d0": {
+            "est": -0.37758598924373282,
+            "se": 0.28839416901876957,
+            "lo": -0.94282817387187823,
+            "hi": 0.18765619538441253
+          },
+          "gamma": {
+            "est": 0.00096357499572611097,
+            "se": 0.0049462168266746643,
+            "lo": -0.0087308318442822237,
+            "hi": 0.010657981835734446
+          },
+          "dbar": {
+            "est": -0.32169863949161837,
+            "se": 0.043869251910968909,
+            "lo": -0.40768079326583234,
+            "hi": -0.23571648571740439
+          }
+        },
+        "C": {
+          "d0": {
+            "est": -0.41065349820771424,
+            "se": 0.48885128297898062,
+            "lo": -1.3687844066427144,
+            "hi": 0.54747741022728591
+          },
+          "gamma": {
+            "est": -0.0012447662915187857,
+            "se": 0.0080772311205670778,
+            "lo": -0.017075848382636358,
+            "hi": 0.014586315799598785
+          },
+          "dbar": {
+            "est": -0.48284994311580381,
+            "se": 0.060184668508181272,
+            "lo": -0.60080972581332104,
+            "hi": -0.36489016041828659
+          }
+        }
+      },
+      "tau2": 3.0149908038510394e-12,
+      "k": 10,
+      "QE": 1.106219510672831,
+      "QEdf": 6,
+      "xbar": 58,
+      "logLik": 6.8531301084885055,
+      "used_rows": [
+        {
+          "studlab": "S01",
+          "treat1": "B",
+          "treat2": "A"
+        },
+        {
+          "studlab": "S02",
+          "treat1": "B",
+          "treat2": "A"
+        },
+        {
+          "studlab": "S03",
+          "treat1": "B",
+          "treat2": "A"
+        },
+        {
+          "studlab": "S04",
+          "treat1": "B",
+          "treat2": "A"
+        },
+        {
+          "studlab": "S05",
+          "treat1": "C",
+          "treat2": "A"
+        },
+        {
+          "studlab": "S06",
+          "treat1": "C",
+          "treat2": "A"
+        },
+        {
+          "studlab": "S07",
+          "treat1": "C",
+          "treat2": "A"
+        },
+        {
+          "studlab": "S08",
+          "treat1": "B",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S09",
+          "treat1": "B",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S10",
+          "treat1": "B",
+          "treat2": "A"
+        }
+      ],
+      "treatment_map": [
+        {
+          "original": "A",
+          "abbreviated": "A",
+          "internal": "A",
+          "column": "A"
+        },
+        {
+          "original": "B",
+          "abbreviated": "B",
+          "internal": "B",
+          "column": "B"
+        },
+        {
+          "original": "C",
+          "abbreviated": "C",
+          "internal": "C",
+          "column": "C"
+        }
+      ],
+      "warnings": []
+    },
+    "example.builtin|REML|B": {
+      "id": "example.builtin",
+      "method": "REML",
+      "ref": "B",
+      "treatments": ["A", "B", "C"],
+      "covariate_name": "covariate",
+      "model_covariate_name": "covariate",
+      "class": "FIT",
+      "perTreatment": {
+        "A": {
+          "d0": {
+            "est": 0.37758598924373821,
+            "se": 0.28839416901876253,
+            "lo": -0.18765619538439327,
+            "hi": 0.94282817387186968
+          },
+          "gamma": {
+            "est": -0.0009635749957261977,
+            "se": 0.0049462168266745394,
+            "lo": -0.010657981835734288,
+            "hi": 0.0087308318442818923
+          },
+          "dbar": {
+            "est": 0.32169863949161875,
+            "se": 0.043869251910967161,
+            "lo": 0.23571648571740819,
+            "hi": 0.40768079326582929
+          }
+        },
+        "C": {
+          "d0": {
+            "est": -0.033067508963972814,
+            "se": 0.55664172286458224,
+            "lo": -1.1240652380708798,
+            "hi": 1.0579302201429339
+          },
+          "gamma": {
+            "est": -0.0022083412872450879,
+            "se": 0.0093585548988494478,
+            "lo": -0.020550771836330889,
+            "hi": 0.016134089261840713
+          },
+          "dbar": {
+            "est": -0.16115130362418792,
+            "se": 0.064119574987589564,
+            "lo": -0.28682336130387875,
+            "hi": -0.035479245944497112
+          }
+        }
+      },
+      "tau2": 3.0141287507591118e-12,
+      "k": 10,
+      "QE": 1.1062195106728305,
+      "QEdf": 6,
+      "xbar": 58,
+      "logLik": 6.8531301084886591,
+      "used_rows": [
+        {
+          "studlab": "S01",
+          "treat1": "A",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S02",
+          "treat1": "A",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S03",
+          "treat1": "A",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S04",
+          "treat1": "A",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S05",
+          "treat1": "A",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S06",
+          "treat1": "A",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S07",
+          "treat1": "A",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S08",
+          "treat1": "C",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S09",
+          "treat1": "C",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S10",
+          "treat1": "A",
+          "treat2": "B"
+        }
+      ],
+      "treatment_map": [
+        {
+          "original": "A",
+          "abbreviated": "A",
+          "internal": "A",
+          "column": "A"
+        },
+        {
+          "original": "B",
+          "abbreviated": "B",
+          "internal": "B",
+          "column": "B"
+        },
+        {
+          "original": "C",
+          "abbreviated": "C",
+          "internal": "C",
+          "column": "C"
+        }
+      ],
+      "warnings": []
+    },
+    "example.builtin|REML|C": {
+      "id": "example.builtin",
+      "method": "REML",
+      "ref": "C",
+      "treatments": ["A", "B", "C"],
+      "covariate_name": "covariate",
+      "model_covariate_name": "covariate",
+      "class": "FIT",
+      "perTreatment": {
+        "A": {
+          "d0": {
+            "est": 0.41065349820772895,
+            "se": 0.48885128297899882,
+            "lo": -0.54747741022730678,
+            "hi": 1.3687844066427648
+          },
+          "gamma": {
+            "est": 0.0012447662915186591,
+            "se": 0.0080772311205673797,
+            "lo": -0.014586315799599505,
+            "hi": 0.017075848382636823
+          },
+          "dbar": {
+            "est": 0.4828499431158112,
+            "se": 0.060184668508182708,
+            "lo": 0.36489016041829114,
+            "hi": 0.60080972581333125
+          }
+        },
+        "B": {
+          "d0": {
+            "est": 0.033067508963992354,
+            "se": 0.55664172286462643,
+            "lo": -1.057930220143001,
+            "hi": 1.1240652380709859
+          },
+          "gamma": {
+            "est": 0.00220834128724493,
+            "se": 0.009358554898850199,
+            "lo": -0.016134089261842344,
+            "hi": 0.020550771836332207
+          },
+          "dbar": {
+            "est": 0.1611513036241983,
+            "se": 0.06411957498759277,
+            "lo": 0.03547924594450122,
+            "hi": 0.28682336130389541
+          }
+        }
+      },
+      "tau2": 3.0153203624954731e-12,
+      "k": 10,
+      "QE": 1.1062195106728301,
+      "QEdf": 6,
+      "xbar": 58,
+      "logLik": 6.8531301084884744,
+      "used_rows": [
+        {
+          "studlab": "S01",
+          "treat1": "A",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S02",
+          "treat1": "A",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S03",
+          "treat1": "A",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S04",
+          "treat1": "A",
+          "treat2": "B"
+        },
+        {
+          "studlab": "S05",
+          "treat1": "A",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S06",
+          "treat1": "A",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S07",
+          "treat1": "A",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S08",
+          "treat1": "B",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S09",
+          "treat1": "B",
+          "treat2": "C"
+        },
+        {
+          "studlab": "S10",
+          "treat1": "A",
+          "treat2": "B"
+        }
+      ],
+      "treatment_map": [
+        {
+          "original": "A",
+          "abbreviated": "A",
+          "internal": "A",
+          "column": "A"
+        },
+        {
+          "original": "B",
+          "abbreviated": "B",
+          "internal": "B",
+          "column": "B"
+        },
+        {
+          "original": "C",
+          "abbreviated": "C",
+          "internal": "C",
+          "column": "C"
+        }
+      ],
+      "warnings": []
+    }
+  },
+  "informative_only": false
+}

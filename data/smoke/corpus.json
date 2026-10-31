@@ -1,0 +1,93 @@
+[
+  {
+    "id": "example.builtin",
+    "source": "app/original/nma-meta-reg/index.html textarea#src",
+    "sm": "OR",
+    "covariate_name": "covariate",
+    "rows": [
+      {
+        "studlab": "S01",
+        "treat1": "B",
+        "treat2": "A",
+        "TE": -0.29999999999999999,
+        "seTE": 0.10000000000000001,
+        "covariate": 50
+      },
+      {
+        "studlab": "S02",
+        "treat1": "B",
+        "treat2": "A",
+        "TE": -0.25,
+        "seTE": 0.12,
+        "covariate": 55
+      },
+      {
+        "studlab": "S03",
+        "treat1": "B",
+        "treat2": "A",
+        "TE": -0.40000000000000002,
+        "seTE": 0.11,
+        "covariate": 45
+      },
+      {
+        "studlab": "S04",
+        "treat1": "B",
+        "treat2": "A",
+        "TE": -0.34999999999999998,
+        "seTE": 0.10000000000000001,
+        "covariate": 65
+      },
+      {
+        "studlab": "S05",
+        "treat1": "C",
+        "treat2": "A",
+        "TE": -0.45000000000000001,
+        "seTE": 0.13,
+        "covariate": 50
+      },
+      {
+        "studlab": "S06",
+        "treat1": "C",
+        "treat2": "A",
+        "TE": -0.5,
+        "seTE": 0.12,
+        "covariate": 60
+      },
+      {
+        "studlab": "S07",
+        "treat1": "C",
+        "treat2": "A",
+        "TE": -0.47999999999999998,
+        "seTE": 0.11,
+        "covariate": 70
+      },
+      {
+        "studlab": "S08",
+        "treat1": "C",
+        "treat2": "B",
+        "TE": -0.14999999999999999,
+        "seTE": 0.14000000000000001,
+        "covariate": 55
+      },
+      {
+        "studlab": "S09",
+        "treat1": "C",
+        "treat2": "B",
+        "TE": -0.20000000000000001,
+        "seTE": 0.13,
+        "covariate": 60
+      },
+      {
+        "studlab": "S10",
+        "treat1": "B",
+        "treat2": "A",
+        "TE": -0.32000000000000001,
+        "seTE": 0.10000000000000001,
+        "covariate": 70
+      }
+    ],
+    "treatments": ["A", "B", "C"],
+    "supplied_rows": 10,
+    "used_rows": 10
+  }
+]

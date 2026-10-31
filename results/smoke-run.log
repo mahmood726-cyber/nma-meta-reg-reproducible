@@ -1,0 +1,10 @@
+Command: Rscript --no-environ R/selftest.R
+Scope: example.builtin only (nine primary configurations).
+Process exit code: 3221225794 (0xC0000142)
+stdout:
+
+stderr:
+
+R failed before startup with Windows STATUS_DLL_INIT_FAILED.
+No R summary lines or generated corpus/reference results are available.
+The full corpus was not run.

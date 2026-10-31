@@ -1,0 +1,6489 @@
+[
+  {
+    "id": "baker2009",
+    "source": "netmeta::Baker2009",
+    "sm": "OR",
+    "covariate_name": "year",
+    "rows": [
+      {
+        "studlab": "1",
+        "treat1": "Fluticasone",
+        "treat2": "Placebo",
+        "TE": -2.3812282203131589,
+        "seTE": 1.6078493481529905,
+        "covariate": 1996
+      },
+      {
+        "studlab": "2",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.30743254986919727,
+        "seTE": 0.22287358464820406,
+        "covariate": 1997
+      },
+      {
+        "studlab": "3",
+        "treat1": "Fluticasone",
+        "treat2": "Placebo",
+        "TE": -0.22253730697918231,
+        "seTE": 0.2519979763284399,
+        "covariate": 1998
+      },
+      {
+        "studlab": "4",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.62642373452892453,
+        "seTE": 0.27704393607902089,
+        "covariate": 1999
+      },
+      {
+        "studlab": "5",
+        "treat1": "Tiotropium",
+        "treat2": "Placebo",
+        "TE": -0.35159539819543378,
+        "seTE": 0.23990130692606115,
+        "covariate": 2000
+      },
+      {
+        "studlab": "6",
+        "treat1": "Fluticasone",
+        "treat2": "Placebo",
+        "TE": 0.037986663739727547,
+        "seTE": 0.1761949579714297,
+        "covariate": 2000
+      },
+      {
+        "studlab": "7",
+        "treat1": "Tiotropium",
+        "treat2": "Placebo",
+        "TE": -1.0691984034618165,
+        "seTE": 1.6509097250248725,
+        "covariate": 2000
+      },
+      {
+        "studlab": "8",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.61025952075417766,
+        "seTE": 0.45331272234785586,
+        "covariate": 2000
+      },
+      {
+        "studlab": "9",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.075985906977921985,
+        "seTE": 0.26829578662514264,
+        "covariate": 2001
+      },
+      {
+        "studlab": "10",
+        "treat1": "Tiotropium",
+        "treat2": "Placebo",
+        "TE": -0.25458212402543617,
+        "seTE": 0.13766928975762252,
+        "covariate": 2002
+      },
+      {
+        "studlab": "11",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.33773635940944668,
+        "seTE": 0.21872884031146902,
+        "covariate": 2002
+      },
+      {
+        "studlab": "12",
+        "treat1": "Tiotropium",
+        "treat2": "Placebo",
+        "TE": -0.36943719555258359,
+        "seTE": 0.20151091212827005,
+        "covariate": 2002
+      },
+      {
+        "studlab": "12",
+        "treat1": "Tiotropium",
+        "treat2": "Salmeterol",
+        "TE": -0.070518424795788598,
+        "seTE": 0.20097631775970426,
+        "covariate": 2002
+      },
+      {
+        "studlab": "12",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.29891877075679513,
+        "seTE": 0.19968121314103604,
+        "covariate": 2002
+      },
+      {
+        "studlab": "13",
+        "treat1": "Fluticasone",
+        "treat2": "Placebo",
+        "TE": -2.3826278006675818,
+        "seTE": 0.87192683767413093,
+        "covariate": 2002
+      },
+      {
+        "studlab": "14",
+        "treat1": "Fluticasone",
+        "treat2": "Fluticasone+Salmeterol",
+        "TE": 0.18814918866410987,
+        "seTE": 0.22133952353676153,
+        "covariate": 2002
+      },
+      {
+        "studlab": "14",
+        "treat1": "Fluticasone",
+        "treat2": "Placebo",
+        "TE": 0.088470876154083375,
+        "seTE": 0.21549518183187458,
+        "covariate": 2002
+      },
+      {
+        "studlab": "14",
+        "treat1": "Fluticasone",
+        "treat2": "Salmeterol",
+        "TE": 0.26452216744868395,
+        "seTE": 0.22396052821770918,
+        "covariate": 2002
+      },
+      {
+        "studlab": "14",
+        "treat1": "Salmeterol",
+        "treat2": "Fluticasone+Salmeterol",
+        "TE": -0.076372978784573969,
+        "seTE": 0.22626854603985055,
+        "covariate": 2002
+      },
+      {
+        "studlab": "14",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.17605129129460059,
+        "seTE": 0.2205548540392164,
+        "covariate": 2002
+      },
+      {
+        "studlab": "14",
+        "treat1": "Fluticasone+Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.099678312510026582,
+        "seTE": 0.21789288680492844,
+        "covariate": 2002
+      },
+      {
+        "studlab": "15",
+        "treat1": "Formoterol",
+        "treat2": "Placebo",
+        "TE": -0.30868021929155437,
+        "seTE": 0.17895152095255593,
+        "covariate": 2002
+      },
+      {
+        "studlab": "16",
+        "treat1": "Tiotropium",
+        "treat2": "Placebo",
+        "TE": -0.30234717277962275,
+        "seTE": 0.14806606199090291,
+        "covariate": 2003
+      },
+      {
+        "studlab": "16",
+        "treat1": "Tiotropium",
+        "treat2": "Salmeterol",
+        "TE": -0.13333241624678377,
+        "seTE": 0.149196100945862,
+        "covariate": 2003
+      },
+      {
+        "studlab": "16",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.16901475653283904,
+        "seTE": 0.14612717733516298,
+        "covariate": 2003
+      },
+      {
+        "studlab": "17",
+        "treat1": "Budesonide",
+        "treat2": "Budesonide+Formoterol",
+        "TE": 0.41274016787168127,
+        "seTE": 0.1816973363333251,
+        "covariate": 2003
+      },
+      {
+        "studlab": "17",
+        "treat1": "Budesonide",
+        "treat2": "Formoterol",
+        "TE": -0.23846832346793395,
+        "seTE": 0.18932411885129685,
+        "covariate": 2003
+      },
+      {
+        "studlab": "17",
+        "treat1": "Budesonide",
+        "treat2": "Placebo",
+        "TE": 0.20620435295713205,
+        "seTE": 0.18274726571235167,
+        "covariate": 2003
+      },
+      {
+        "studlab": "17",
+        "treat1": "Formoterol",
+        "treat2": "Budesonide+Formoterol",
+        "TE": 0.65120849133961511,
+        "seTE": 0.18617001338301395,
+        "covariate": 2003
+      },
+      {
+        "studlab": "17",
+        "treat1": "Formoterol",
+        "treat2": "Placebo",
+        "TE": 0.4446726764250658,
+        "seTE": 0.18719485831012295,
+        "covariate": 2003
+      },
+      {
+        "studlab": "17",
+        "treat1": "Budesonide+Formoterol",
+        "treat2": "Placebo",
+        "TE": -0.2065358149145492,
+        "seTE": 0.17947761707118937,
+        "covariate": 2003
+      },
+      {
+        "studlab": "18",
+        "treat1": "Fluticasone",
+        "treat2": "Fluticasone+Salmeterol",
+        "TE": -0.07512786005446731,
+        "seTE": 0.15096637935781015,
+        "covariate": 2003
+      },
+      {
+        "studlab": "18",
+        "treat1": "Fluticasone",
+        "treat2": "Placebo",
+        "TE": -0.25557882706736362,
+        "seTE": 0.15248823454840857,
+        "covariate": 2003
+      },
+      {
+        "studlab": "18",
+        "treat1": "Fluticasone",
+        "treat2": "Salmeterol",
+        "TE": 0.042302379690689368,
+        "seTE": 0.14866311119485021,
+        "covariate": 2003
+      },
+      {
+        "studlab": "18",
+        "treat1": "Salmeterol",
+        "treat2": "Fluticasone+Salmeterol",
+        "TE": -0.11743023974515671,
+        "seTE": 0.15089698189839959,
+        "covariate": 2003
+      },
+      {
+        "studlab": "18",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.29788120675805302,
+        "seTE": 0.15241952999970229,
+        "covariate": 2003
+      },
+      {
+        "studlab": "18",
+        "treat1": "Fluticasone+Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.18045096701289623,
+        "seTE": 0.15466686843536984,
+        "covariate": 2003
+      },
+      {
+        "studlab": "19",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.30085262888965725,
+        "seTE": 0.18545472240471614,
+        "covariate": 2003
+      },
+      {
+        "studlab": "20",
+        "treat1": "Fluticasone",
+        "treat2": "Fluticasone+Salmeterol",
+        "TE": 0.13520591074623967,
+        "seTE": 0.21378473729025366,
+        "covariate": 2003
+      },
+      {
+        "studlab": "20",
+        "treat1": "Fluticasone",
+        "treat2": "Placebo",
+        "TE": 0.15309638347235222,
+        "seTE": 0.21189812181575279,
+        "covariate": 2003
+      },
+      {
+        "studlab": "20",
+        "treat1": "Fluticasone",
+        "treat2": "Salmeterol",
+        "TE": 0.26916855472510626,
+        "seTE": 0.21583975369860089,
+        "covariate": 2003
+      },
+      {
+        "studlab": "20",
+        "treat1": "Salmeterol",
+        "treat2": "Fluticasone+Salmeterol",
+        "TE": -0.13396264397886667,
+        "seTE": 0.21850283350099536,
+        "covariate": 2003
+      },
+      {
+        "studlab": "20",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.11607217125275401,
+        "seTE": 0.2166573063128602,
+        "covariate": 2003
+      },
+      {
+        "studlab": "20",
+        "treat1": "Fluticasone+Salmeterol",
+        "treat2": "Placebo",
+        "TE": 0.017890472726112661,
+        "seTE": 0.21461011858795151,
+        "covariate": 2003
+      },
+      {
+        "studlab": "21",
+        "treat1": "Budesonide",
+        "treat2": "Budesonide+Formoterol",
+        "TE": -0.29145440578360571,
+        "seTE": 0.28040554085493452,
+        "covariate": 2004
+      },
+      {
+        "studlab": "21",
+        "treat1": "Budesonide",
+        "treat2": "Formoterol",
+        "TE": -0.43323389771159448,
+        "seTE": 0.27699503740816034,
+        "covariate": 2004
+      },
+      {
+        "studlab": "21",
+        "treat1": "Budesonide",
+        "treat2": "Placebo",
+        "TE": -0.83580933149781644,
+        "seTE": 0.26404992680671868,
+        "covariate": 2004
+      },
+      {
+        "studlab": "21",
+        "treat1": "Formoterol",
+        "treat2": "Budesonide+Formoterol",
+        "TE": 0.14177949192798875,
+        "seTE": 0.25846186215973027,
+        "covariate": 2004
+      },
+      {
+        "studlab": "21",
+        "treat1": "Formoterol",
+        "treat2": "Placebo",
+        "TE": -0.4025754337862219,
+        "seTE": 0.24061926501334119,
+        "covariate": 2004
+      },
+      {
+        "studlab": "21",
+        "treat1": "Budesonide+Formoterol",
+        "treat2": "Placebo",
+        "TE": -0.54435492571421062,
+        "seTE": 0.24453761937370855,
+        "covariate": 2004
+      },
+      {
+        "studlab": "22",
+        "treat1": "Tiotropium",
+        "treat2": "Placebo",
+        "TE": -0.55859485880131543,
+        "seTE": 0.50744673496083659,
+        "covariate": 2004
+      },
+      {
+        "studlab": "23",
+        "treat1": "Tiotropium",
+        "treat2": "Salmeterol",
+        "TE": -0.21298835518692694,
+        "seTE": 0.26062813244458938,
+        "covariate": 2005
+      },
+      {
+        "studlab": "24",
+        "treat1": "Formoterol",
+        "treat2": "Placebo",
+        "TE": 0.045516838824462905,
+        "seTE": 0.26268465830189519,
+        "covariate": 2005
+      },
+      {
+        "studlab": "25",
+        "treat1": "Tiotropium",
+        "treat2": "Placebo",
+        "TE": -0.21171417098354536,
+        "seTE": 0.10214160060416634,
+        "covariate": 2005
+      },
+      {
+        "studlab": "26",
+        "treat1": "Tiotropium",
+        "treat2": "Formoterol",
+        "TE": -1.4350845252893227,
+        "seTE": 0.5956189257922424,
+        "covariate": 2005
+      },
+      {
+        "studlab": "27",
+        "treat1": "Fluticasone+Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.9136899501740976,
+        "seTE": 0.41332924370071678,
+        "covariate": 2006
+      },
+      {
+        "studlab": "28",
+        "treat1": "Tiotropium",
+        "treat2": "Placebo",
+        "TE": -0.37366092482722146,
+        "seTE": 0.14865564397197772,
+        "covariate": 2006
+      },
+      {
+        "studlab": "29",
+        "treat1": "Tiotropium",
+        "treat2": "Placebo",
+        "TE": -0.42164181121248612,
+        "seTE": 0.12721464289404849,
+        "covariate": 2006
+      },
+      {
+        "studlab": "30",
+        "treat1": "Fluticasone+Salmeterol",
+        "treat2": "Placebo",
+        "TE": -1.1325138403437909,
+        "seTE": 0.83700341256393829,
+        "covariate": 2006
+      },
+      {
+        "studlab": "30",
+        "treat1": "Fluticasone+Salmeterol",
+        "treat2": "Salmeterol",
+        "TE": 0.65924562888426397,
+        "seTE": 1.2385104141576733,
+        "covariate": 2006
+      },
+      {
+        "studlab": "30",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -1.791759469228055,
+        "seTE": 1.0959696279036917,
+        "covariate": 2006
+      },
+      {
+        "studlab": "31",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.20251689922944108,
+        "seTE": 0.15911709599552401,
+        "covariate": 2006
+      },
+      {
+        "studlab": "32",
+        "treat1": "Tiotropium",
+        "treat2": "Placebo",
+        "TE": -1.6326947745983675,
+        "seTE": 1.5641348782991293,
+        "covariate": 2006
+      },
+      {
+        "studlab": "33",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.22347962928746215,
+        "seTE": 0.32883817317981306,
+        "covariate": 2007
+      },
+      {
+        "studlab": "34",
+        "treat1": "Tiotropium",
+        "treat2": "Placebo",
+        "TE": -0.73423229835497206,
+        "seTE": 0.30492272692806949,
+        "covariate": 2007
+      },
+      {
+        "studlab": "35",
+        "treat1": "Fluticasone",
+        "treat2": "Fluticasone+Salmeterol",
+        "TE": 0.13047420048890776,
+        "seTE": 0.073446985226928149,
+        "covariate": 2007
+      },
+      {
+        "studlab": "35",
+        "treat1": "Fluticasone",
+        "treat2": "Placebo",
+        "TE": -0.13114475142744558,
+        "seTE": 0.074575765294538215,
+        "covariate": 2007
+      },
+      {
+        "studlab": "35",
+        "treat1": "Fluticasone",
+        "treat2": "Salmeterol",
+        "TE": -0.032754884317118378,
+        "seTE": 0.074151908040580514,
+        "covariate": 2007
+      },
+      {
+        "studlab": "35",
+        "treat1": "Salmeterol",
+        "treat2": "Fluticasone+Salmeterol",
+        "TE": 0.16322908480602613,
+        "seTE": 0.073739152817122247,
+        "covariate": 2007
+      },
+      {
+        "studlab": "35",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.098389867110327309,
+        "seTE": 0.074863527759038692,
+        "covariate": 2007
+      },
+      {
+        "studlab": "35",
+        "treat1": "Fluticasone+Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.26161895191635343,
+        "seTE": 0.074165369016773924,
+        "covariate": 2007
+      },
+      {
+        "studlab": "36",
+        "treat1": "Fluticasone+Salmeterol",
+        "treat2": "Salmeterol",
+        "TE": -0.32609000564352308,
+        "seTE": 0.12784101991409341,
+        "covariate": 2007
+      },
+      {
+        "studlab": "37",
+        "treat1": "Tiotropium",
+        "treat2": "Placebo",
+        "TE": -0.85441532815606758,
+        "seTE": 0.34454679389101606,
+        "covariate": 2007
+      },
+      {
+        "studlab": "38",
+        "treat1": "Fluticasone+Salmeterol",
+        "treat2": "Tiotropium",
+        "TE": 0.12801621193641247,
+        "seTE": 0.11253890199981423,
+        "covariate": 2008
+      }
+    ],
+    "treatments": ["Budesonide", "Budesonide+Formoterol", "Fluticasone", "Fluticasone+Salmeterol", "Formoterol", "Placebo", "Salmeterol", "Tiotropium"],
+    "supplied_rows": 94,
+    "used_rows": 74
+  },
+  {
+    "id": "hasselblad1998",
+    "source": "metadat::dat.hasselblad1998",
+    "sm": "OR",
+    "covariate_name": "year",
+    "rows": [
+      {
+        "studlab": "1",
+        "treat1": "no_contact",
+        "treat2": "ind_counseling",
+        "TE": -2.2022892862067636,
+        "seTE": 0.14304386517036563,
+        "covariate": 1974
+      },
+      {
+        "studlab": "2",
+        "treat1": "no_contact",
+        "treat2": "grp_counseling",
+        "TE": -0.12852757493936071,
+        "seTE": 0.47598025053290882,
+        "covariate": 1983
+      },
+      {
+        "studlab": "2",
+        "treat1": "no_contact",
+        "treat2": "ind_counseling",
+        "TE": -1.0512930269963257,
+        "seTE": 0.4132432314193959,
+        "covariate": 1983
+      },
+      {
+        "studlab": "2",
+        "treat1": "ind_counseling",
+        "treat2": "grp_counseling",
+        "TE": 0.92276545205696503,
+        "seTE": 0.39979716034080803,
+        "covariate": 1983
+      },
+      {
+        "studlab": "3",
+        "treat1": "no_contact",
+        "treat2": "ind_counseling",
+        "TE": -0.87035363668712951,
+        "seTE": 0.79109325401170139,
+        "covariate": 1990
+      },
+      {
+        "studlab": "4",
+        "treat1": "no_contact",
+        "treat2": "ind_counseling",
+        "TE": -0.41564852188627899,
+        "seTE": 0.1557328978729578,
+        "covariate": 1984
+      },
+      {
+        "studlab": "5",
+        "treat1": "no_contact",
+        "treat2": "ind_counseling",
+        "TE": -2.7796837460903849,
+        "seTE": 1.4698402497753271,
+        "covariate": 1984
+      },
+      {
+        "studlab": "6",
+        "treat1": "self_help",
+        "treat2": "ind_counseling",
+        "TE": 0.15168458733206475,
+        "seTE": 0.428975285602477,
+        "covariate": 1989
+      },
+      {
+        "studlab": "7",
+        "treat1": "no_contact",
+        "treat2": "ind_counseling",
+        "TE": -2.7053932749294534,
+        "seTE": 0.62516081877730156,
+        "covariate": 1986
+      },
+      {
+        "studlab": "8",
+        "treat1": "no_contact",
+        "treat2": "ind_counseling",
+        "TE": -2.4251874150863779,
+        "seTE": 1.042251229511417,
+        "covariate": 1991
+      },
+      {
+        "studlab": "9",
+        "treat1": "self_help",
+        "treat2": "grp_counseling",
+        "TE": -0.22533328620090132,
+        "seTE": 0.38393934579002087,
+        "covariate": 1988
+      },
+      {
+        "studlab": "9",
+        "treat1": "self_help",
+        "treat2": "ind_counseling",
+        "TE": -0.0012445552322047188,
+        "seTE": 0.45040695766577465,
+        "covariate": 1988
+      },
+      {
+        "studlab": "9",
+        "treat1": "ind_counseling",
+        "treat2": "grp_counseling",
+        "TE": -0.22408873096869653,
+        "seTE": 0.37229950399183931,
+        "covariate": 1988
+      },
+      {
+        "studlab": "10",
+        "treat1": "no_contact",
+        "treat2": "ind_counseling",
+        "TE": -0.44361687407254063,
+        "seTE": 0.52197690853918843,
+        "covariate": 1983
+      },
+      {
+        "studlab": "11",
+        "treat1": "no_contact",
+        "treat2": "self_help",
+        "TE": 0.015964935731272351,
+        "seTE": 0.16991504587487571,
+        "covariate": 1992
+      },
+      {
+        "studlab": "12",
+        "treat1": "no_contact",
+        "treat2": "self_help",
+        "TE": -0.39350454364852422,
+        "seTE": 0.32657544615996315,
+        "covariate": 1986
+      },
+      {
+        "studlab": "13",
+        "treat1": "no_contact",
+        "treat2": "ind_counseling",
+        "TE": -0.3904122683174131,
+        "seTE": 0.16801770795520132,
+        "covariate": 1989
+      },
+      {
+        "studlab": "14",
+        "treat1": "ind_counseling",
+        "treat2": "grp_counseling",
+        "TE": -0.68072466056138825,
+        "seTE": 0.40923935765252573,
+        "covariate": 1993
+      },
+      {
+        "studlab": "15",
+        "treat1": "ind_counseling",
+        "treat2": "grp_counseling",
+        "TE": 0.40546510810816438,
+        "seTE": 0.71390604126088764,
+        "covariate": 1984
+      },
+      {
+        "studlab": "16",
+        "treat1": "self_help",
+        "treat2": "grp_counseling",
+        "TE": -1.043486306049592,
+        "seTE": 0.44897952201519103,
+        "covariate": 1986
+      },
+      {
+        "studlab": "17",
+        "treat1": "no_contact",
+        "treat2": "ind_counseling",
+        "TE": -0.10633564981603257,
+        "seTE": 0.59559968233734173,
+        "covariate": 1986
+      },
+      {
+        "studlab": "18",
+        "treat1": "no_contact",
+        "treat2": "ind_counseling",
+        "TE": -0.5833982870422344,
+        "seTE": 0.2983467282819241,
+        "covariate": 1990
+      },
+      {
+        "studlab": "19",
+        "treat1": "no_contact",
+        "treat2": "grp_counseling",
+        "TE": -3.5225168299415985,
+        "seTE": 1.4969970499098337,
+        "covariate": 1988
+      },
+      {
+        "studlab": "20",
+        "treat1": "no_contact",
+        "treat2": "self_help",
+        "TE": -0.6795942141552419,
+        "seTE": 0.44111579647404986,
+        "covariate": 1994
+      },
+      {
+        "studlab": "21",
+        "treat1": "no_contact",
+        "treat2": "ind_counseling",
+        "TE": -0.53967984551460724,
+        "seTE": 0.1401199172177065,
+        "covariate": 1983
+      },
+      {
+        "studlab": "22",
+        "treat1": "no_contact",
+        "treat2": "ind_counseling",
+        "TE": 0.12550508175029376,
+        "seTE": 0.31999242189397031,
+        "covariate": 1982
+      },
+      {
+        "studlab": "23",
+        "treat1": "no_contact",
+        "treat2": "ind_counseling",
+        "TE": 0.23997016156255613,
+        "seTE": 0.17365643411801843,
+        "covariate": 1979
+      },
+      {
+        "studlab": "24",
+        "treat1": "no_contact",
+        "treat2": "ind_counseling",
+        "TE": -0.038956006915497311,
+        "seTE": 0.18738420420330335,
+        "covariate": 1995
+      }
+    ],
+    "treatments": ["grp_counseling", "ind_counseling", "no_contact", "self_help"],
+    "supplied_rows": 50,
+    "used_rows": 28
+  },
+  {
+    "id": "linde2015.resp",
+    "source": "netmeta::Linde2015; outcome=resp",
+    "sm": "OR",
+    "covariate_name": "year",
+    "rows": [
+      {
+        "studlab": "1",
+        "treat1": "TCA",
+        "treat2": "SNRI",
+        "TE": -0.57024904423679146,
+        "seTE": 0.36206618724905365,
+        "covariate": 1997
+      },
+      {
+        "studlab": "1",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.094727259356457649,
+        "seTE": 0.33973124786287118,
+        "covariate": 1997
+      },
+      {
+        "studlab": "1",
+        "treat1": "SNRI",
+        "treat2": "Placebo",
+        "TE": 0.664976303593249,
+        "seTE": 0.35884514943056045,
+        "covariate": 1997
+      },
+      {
+        "studlab": "4",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.91629073187415511,
+        "seTE": 0.55527770829858936,
+        "covariate": 1971
+      },
+      {
+        "studlab": "7",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.45953232937844013,
+        "seTE": 0.51084724945985738,
+        "covariate": 2002
+      },
+      {
+        "studlab": "9",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.33775328440867469,
+        "seTE": 0.23370621393125393,
+        "covariate": 1996
+      },
+      {
+        "studlab": "11",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.24334625863172918,
+        "seTE": 0.27912033832257033,
+        "covariate": 1994
+      },
+      {
+        "studlab": "11",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.19885085874516517,
+        "seTE": 0.2808797654209908,
+        "covariate": 1994
+      },
+      {
+        "studlab": "11",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.44219711737689432,
+        "seTE": 0.28600980033603213,
+        "covariate": 1994
+      },
+      {
+        "studlab": "17",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 1.0805937831654315,
+        "seTE": 0.2922698703054144,
+        "covariate": 1996
+      },
+      {
+        "studlab": "20",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.0085837436913914419,
+        "seTE": 0.3894200826690013,
+        "covariate": 1994
+      },
+      {
+        "studlab": "22",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.042559614418795903,
+        "seTE": 0.35010350436423221,
+        "covariate": 1996
+      },
+      {
+        "studlab": "23",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.23122127848804394,
+        "seTE": 0.21933387866861362,
+        "covariate": 1999
+      },
+      {
+        "studlab": "24",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.91183638152477475,
+        "seTE": 0.53656017872818829,
+        "covariate": 1995
+      },
+      {
+        "studlab": "26",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.41225037110998125,
+        "seTE": 0.19776648395036506,
+        "covariate": 2003
+      },
+      {
+        "studlab": "29",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.89501333342687006,
+        "seTE": 0.41014994428480761,
+        "covariate": 1989
+      },
+      {
+        "studlab": "30",
+        "treat1": "NaSSa",
+        "treat2": "rMAO-A",
+        "TE": 0.068992871486951421,
+        "seTE": 0.39758843539383398,
+        "covariate": 1989
+      },
+      {
+        "studlab": "31",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.67951905305858995,
+        "seTE": 0.32366313940501396,
+        "covariate": 1988
+      },
+      {
+        "studlab": "33",
+        "treat1": "TCA",
+        "treat2": "rMAO-A",
+        "TE": 0.54376977948534477,
+        "seTE": 0.22444331274947474,
+        "covariate": 1984
+      },
+      {
+        "studlab": "34",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.23069075694959271,
+        "seTE": 0.34123342208544444,
+        "covariate": 1996
+      },
+      {
+        "studlab": "37",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.16853941727935787,
+        "seTE": 0.44613206164220115,
+        "covariate": 1992
+      },
+      {
+        "studlab": "39",
+        "treat1": "NaSSa",
+        "treat2": "Placebo",
+        "TE": 0.30318625898774626,
+        "seTE": 0.55700665189601661,
+        "covariate": 1984
+      },
+      {
+        "studlab": "41",
+        "treat1": "SSRI",
+        "treat2": "SNRI",
+        "TE": 0.41366187531234294,
+        "seTE": 0.2180590760436234,
+        "covariate": 1997
+      },
+      {
+        "studlab": "46",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": 0.16982139402972324,
+        "seTE": 0.26226257479420823,
+        "covariate": 2005
+      },
+      {
+        "studlab": "48",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.48842468707682407,
+        "seTE": 0.2069335911995063,
+        "covariate": 2002
+      },
+      {
+        "studlab": "49",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.56405000317823728,
+        "seTE": 0.25143343444674077,
+        "covariate": 2000
+      },
+      {
+        "studlab": "50",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": 0.068992871486951421,
+        "seTE": 0.25038535022703817,
+        "covariate": 2006
+      },
+      {
+        "studlab": "50",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.67495040604886192,
+        "seTE": 0.25339242467909839,
+        "covariate": 2006
+      },
+      {
+        "studlab": "50",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 0.60595753456191037,
+        "seTE": 0.25103235786303796,
+        "covariate": 2006
+      },
+      {
+        "studlab": "52",
+        "treat1": "TCA",
+        "treat2": "rMAO-A",
+        "TE": 0.71009673887371849,
+        "seTE": 0.56416867058932307,
+        "covariate": 1995
+      },
+      {
+        "studlab": "53",
+        "treat1": "SSRI",
+        "treat2": "NaSSa",
+        "TE": 0.18083235324248684,
+        "seTE": 0.25703845490174326,
+        "covariate": 1999
+      },
+      {
+        "studlab": "53",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.33526084943491591,
+        "seTE": 0.25346306404828534,
+        "covariate": 1999
+      },
+      {
+        "studlab": "53",
+        "treat1": "NaSSa",
+        "treat2": "Placebo",
+        "TE": 0.15442849619242893,
+        "seTE": 0.25356454033974202,
+        "covariate": 1999
+      },
+      {
+        "studlab": "55",
+        "treat1": "TCA",
+        "treat2": "Hypericum",
+        "TE": -0.36992017068875305,
+        "seTE": 0.29287700892335289,
+        "covariate": 1999
+      },
+      {
+        "studlab": "55",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.082691715845113409,
+        "seTE": 0.35961650193221045,
+        "covariate": 1999
+      },
+      {
+        "studlab": "55",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 0.45261188653386641,
+        "seTE": 0.36949904228078945,
+        "covariate": 1999
+      },
+      {
+        "studlab": "56",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.00413603530794447,
+        "seTE": 0.23287861601355614,
+        "covariate": 1994
+      },
+      {
+        "studlab": "57",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.055503024488180626,
+        "seTE": 0.12999909736881901,
+        "covariate": 1997
+      },
+      {
+        "studlab": "61",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": -0.12348105677102116,
+        "seTE": 0.38962000950124698,
+        "covariate": 2005
+      },
+      {
+        "studlab": "61",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": -0.048790164169432056,
+        "seTE": 0.391375271542037,
+        "covariate": 2005
+      },
+      {
+        "studlab": "61",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 0.074690892601589218,
+        "seTE": 0.38655245364995344,
+        "covariate": 2005
+      },
+      {
+        "studlab": "64",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": -0.81310649563892434,
+        "seTE": 0.26392452011133577,
+        "covariate": 2000
+      },
+      {
+        "studlab": "65",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 1.9459101490553132,
+        "seTE": 0.43424811867344754,
+        "covariate": 1991
+      },
+      {
+        "studlab": "66",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 1.0479685558493548,
+        "seTE": 0.66341196862540863,
+        "covariate": 1993
+      },
+      {
+        "studlab": "67",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": 0.131028262406404,
+        "seTE": 0.33409270228964427,
+        "covariate": 1999
+      },
+      {
+        "studlab": "68",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 1.3862943611198906,
+        "seTE": 0.71589105316381763,
+        "covariate": 1989
+      },
+      {
+        "studlab": "70",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": -0.17869178874337599,
+        "seTE": 0.42300449917714905,
+        "covariate": 2002
+      },
+      {
+        "studlab": "71",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 0.84648120048064768,
+        "seTE": 0.42720838334602057,
+        "covariate": 1995
+      },
+      {
+        "studlab": "72",
+        "treat1": "TCA",
+        "treat2": "Hypericum",
+        "TE": 0.12028616587450203,
+        "seTE": 0.31200566582264211,
+        "covariate": 1997
+      },
+      {
+        "studlab": "73",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 0.29515036705930681,
+        "seTE": 0.3806905635874635,
+        "covariate": 1993
+      },
+      {
+        "studlab": "74",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 0.47778576968779052,
+        "seTE": 0.36638867673324299,
+        "covariate": 1998
+      },
+      {
+        "studlab": "76",
+        "treat1": "SSRI",
+        "treat2": "SNRI",
+        "TE": -0.089612158689687166,
+        "seTE": 0.2784251131196257,
+        "covariate": 2004
+      },
+      {
+        "studlab": "83",
+        "treat1": "TCA",
+        "treat2": "Low-dose SARI",
+        "TE": 0.81839851082385473,
+        "seTE": 0.31160118991360003,
+        "covariate": 1988
+      },
+      {
+        "studlab": "83",
+        "treat1": "TCA",
+        "treat2": "NaSSa",
+        "TE": 1.3418425985490567,
+        "seTE": 0.42215935452128139,
+        "covariate": 1988
+      },
+      {
+        "studlab": "83",
+        "treat1": "Low-dose SARI",
+        "treat2": "NaSSa",
+        "TE": 0.52344408772520223,
+        "seTE": 0.3906955524599432,
+        "covariate": 1988
+      },
+      {
+        "studlab": "88",
+        "treat1": "Low-dose SARI",
+        "treat2": "NaSSa",
+        "TE": 0.94677776505868172,
+        "seTE": 0.36801504858398804,
+        "covariate": 1984
+      },
+      {
+        "studlab": "90",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.58778666490211906,
+        "seTE": 0.44602892164275504,
+        "covariate": 1999
+      },
+      {
+        "studlab": "91",
+        "treat1": "TCA",
+        "treat2": "rMAO-A",
+        "TE": 0.309413088507207,
+        "seTE": 0.35197113557744453,
+        "covariate": 1994
+      },
+      {
+        "studlab": "94",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.40232538810349661,
+        "seTE": 0.32226655683462108,
+        "covariate": 1985
+      },
+      {
+        "studlab": "95",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.35990248842959882,
+        "seTE": 0.34730386791080003,
+        "covariate": 1991
+      },
+      {
+        "studlab": "96",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.61553657785502136,
+        "seTE": 0.53069379867461941,
+        "covariate": 1986
+      },
+      {
+        "studlab": "100",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.3820348562997784,
+        "seTE": 0.26205748958645797,
+        "covariate": 1999
+      },
+      {
+        "studlab": "105",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.06782259633876106,
+        "seTE": 0.22345945795086633,
+        "covariate": 1998
+      },
+      {
+        "studlab": "112",
+        "treat1": "SSRI",
+        "treat2": "SNRI",
+        "TE": -0.3442419880867571,
+        "seTE": 0.22537614143326895,
+        "covariate": 1998
+      },
+      {
+        "studlab": "113",
+        "treat1": "TCA",
+        "treat2": "Low-dose SARI",
+        "TE": -0.070530150805837868,
+        "seTE": 0.26560306224518371,
+        "covariate": 1990
+      },
+      {
+        "studlab": "114",
+        "treat1": "Low-dose SARI",
+        "treat2": "NaSSa",
+        "TE": 0,
+        "seTE": 0.73029674334022143,
+        "covariate": 1988
+      },
+      {
+        "studlab": "116",
+        "treat1": "SSRI",
+        "treat2": "NaSSa",
+        "TE": 0.80647586586694853,
+        "seTE": 0.75875838427940001,
+        "covariate": 1991
+      },
+      {
+        "studlab": "120",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.022431231676731597,
+        "seTE": 0.2596212743842144,
+        "covariate": 2005
+      },
+      {
+        "studlab": "121",
+        "treat1": "Low-dose SARI",
+        "treat2": "NaSSa",
+        "TE": 1.0340737675305385,
+        "seTE": 0.45409657970932099,
+        "covariate": 1982
+      },
+      {
+        "studlab": "123",
+        "treat1": "SSRI",
+        "treat2": "NaSSa",
+        "TE": -0.32363508986053219,
+        "seTE": 0.29250196795077404,
+        "covariate": 2003
+      },
+      {
+        "studlab": "128",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.18005140825941549,
+        "seTE": 0.4000473456828314,
+        "covariate": 2006
+      },
+      {
+        "studlab": "132",
+        "treat1": "TCA",
+        "treat2": "SNRI",
+        "TE": 0.26713754322014877,
+        "seTE": 0.42914649070276689,
+        "covariate": 2004
+      },
+      {
+        "studlab": "135",
+        "treat1": "SSRI",
+        "treat2": "NRI",
+        "TE": 0.1689627283005414,
+        "seTE": 0.16887778312824775,
+        "covariate": 2012
+      }
+    ],
+    "treatments": ["Hypericum", "Low-dose SARI", "NRI", "NaSSa", "Placebo", "SNRI", "SSRI", "TCA", "rMAO-A"],
+    "supplied_rows": 66,
+    "used_rows": 73
+  },
+  {
+    "id": "linde2015.remi",
+    "source": "netmeta::Linde2015; outcome=remi",
+    "sm": "OR",
+    "covariate_name": "year",
+    "rows": [
+      {
+        "studlab": "4",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.86960361790150176,
+        "seTE": 0.583628113635558,
+        "covariate": 1971
+      },
+      {
+        "studlab": "7",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.7103889869944513,
+        "seTE": 0.62693772453268015,
+        "covariate": 2002
+      },
+      {
+        "studlab": "9",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.30028784484770893,
+        "seTE": 0.20164773858689114,
+        "covariate": 1996
+      },
+      {
+        "studlab": "17",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.93749293952475798,
+        "seTE": 0.28669287956419004,
+        "covariate": 1996
+      },
+      {
+        "studlab": "21",
+        "treat1": "TCA",
+        "treat2": "rMAO-A",
+        "TE": -0.17464320021737578,
+        "seTE": 0.40214501151088988,
+        "covariate": 1992
+      },
+      {
+        "studlab": "22",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.51919955523854766,
+        "seTE": 0.35611497368857897,
+        "covariate": 1996
+      },
+      {
+        "studlab": "23",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.19589741670949354,
+        "seTE": 0.21205501902037829,
+        "covariate": 1999
+      },
+      {
+        "studlab": "24",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 1.076139432816051,
+        "seTE": 0.54737666384420525,
+        "covariate": 1995
+      },
+      {
+        "studlab": "27",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.42458614955494284,
+        "seTE": 0.31709296830417188,
+        "covariate": 2001
+      },
+      {
+        "studlab": "29",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.70889553752808443,
+        "seTE": 0.47663669569446671,
+        "covariate": 1989
+      },
+      {
+        "studlab": "30",
+        "treat1": "NaSSa",
+        "treat2": "rMAO-A",
+        "TE": 0.69016655242180747,
+        "seTE": 0.48370754819616718,
+        "covariate": 1989
+      },
+      {
+        "studlab": "31",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.58389182064057787,
+        "seTE": 0.31173604146568862,
+        "covariate": 1988
+      },
+      {
+        "studlab": "33",
+        "treat1": "TCA",
+        "treat2": "rMAO-A",
+        "TE": 0.41796527087239582,
+        "seTE": 0.22789892577441445,
+        "covariate": 1984
+      },
+      {
+        "studlab": "34",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.4001600558784712,
+        "seTE": 0.35835660017298132,
+        "covariate": 1996
+      },
+      {
+        "studlab": "37",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.59395952400919994,
+        "seTE": 0.4514009311762941,
+        "covariate": 1992
+      },
+      {
+        "studlab": "39",
+        "treat1": "NaSSa",
+        "treat2": "Placebo",
+        "TE": 0.41383335777868097,
+        "seTE": 0.59769241907896331,
+        "covariate": 1984
+      },
+      {
+        "studlab": "41",
+        "treat1": "SSRI",
+        "treat2": "SNRI",
+        "TE": 0.035997753284467804,
+        "seTE": 0.23462536872771766,
+        "covariate": 1997
+      },
+      {
+        "studlab": "46",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": 0.062913825410569182,
+        "seTE": 0.27196070073286427,
+        "covariate": 2005
+      },
+      {
+        "studlab": "48",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.41169134752326242,
+        "seTE": 0.23221558712613774,
+        "covariate": 2002
+      },
+      {
+        "studlab": "49",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.0042086671935727448,
+        "seTE": 0.24770476885798398,
+        "covariate": 2000
+      },
+      {
+        "studlab": "50",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": -0.029070157602840367,
+        "seTE": 0.2711839883158203,
+        "covariate": 2006
+      },
+      {
+        "studlab": "50",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.58403431528356853,
+        "seTE": 0.29508567239646438,
+        "covariate": 2006
+      },
+      {
+        "studlab": "50",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 0.6131044728864089,
+        "seTE": 0.29242575213688093,
+        "covariate": 2006
+      },
+      {
+        "studlab": "51",
+        "treat1": "TCA",
+        "treat2": "rMAO-A",
+        "TE": -0.63793644858759058,
+        "seTE": 0.34363983585141722,
+        "covariate": 1995
+      },
+      {
+        "studlab": "52",
+        "treat1": "TCA",
+        "treat2": "rMAO-A",
+        "TE": 0.71084675765934613,
+        "seTE": 0.67923614279389399,
+        "covariate": 1995
+      },
+      {
+        "studlab": "55",
+        "treat1": "TCA",
+        "treat2": "Hypericum",
+        "TE": 0.006920442844573757,
+        "seTE": 0.27338869638363766,
+        "covariate": 1999
+      },
+      {
+        "studlab": "55",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.67512867505726692,
+        "seTE": 0.37201917746034063,
+        "covariate": 1999
+      },
+      {
+        "studlab": "55",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 0.66820823221269321,
+        "seTE": 0.37390682579391338,
+        "covariate": 1999
+      },
+      {
+        "studlab": "57",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.0047034664604300759,
+        "seTE": 0.13013742139898724,
+        "covariate": 1997
+      },
+      {
+        "studlab": "61",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": 0.21371841085462673,
+        "seTE": 0.43670042388284369,
+        "covariate": 2005
+      },
+      {
+        "studlab": "61",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 1.5784756868301335,
+        "seTE": 0.59993735931129311,
+        "covariate": 2005
+      },
+      {
+        "studlab": "61",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 1.3647572759755067,
+        "seTE": 0.60705706006820448,
+        "covariate": 2005
+      },
+      {
+        "studlab": "64",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": -0.38246433882164649,
+        "seTE": 0.38243696119260984,
+        "covariate": 2000
+      },
+      {
+        "studlab": "65",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 1.3252584705335215,
+        "seTE": 0.46475918942932032,
+        "covariate": 1991
+      },
+      {
+        "studlab": "66",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 1.7176514970743331,
+        "seTE": 0.69745744418343292,
+        "covariate": 1993
+      },
+      {
+        "studlab": "67",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": 0.040663879253896765,
+        "seTE": 0.32234774451079512,
+        "covariate": 1999
+      },
+      {
+        "studlab": "68",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 1.9965538818740682,
+        "seTE": 0.8703882797784892,
+        "covariate": 1989
+      },
+      {
+        "studlab": "70",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": -0.40179537921920205,
+        "seTE": 0.45023426352192181,
+        "covariate": 2002
+      },
+      {
+        "studlab": "71",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 0.7288652631620246,
+        "seTE": 0.45399754324408409,
+        "covariate": 1995
+      },
+      {
+        "studlab": "72",
+        "treat1": "TCA",
+        "treat2": "Hypericum",
+        "TE": 0.38373409205273828,
+        "seTE": 0.33319656982637186,
+        "covariate": 1997
+      },
+      {
+        "studlab": "74",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 0.50811926216824765,
+        "seTE": 0.45229462088623074,
+        "covariate": 1998
+      },
+      {
+        "studlab": "76",
+        "treat1": "SSRI",
+        "treat2": "SNRI",
+        "TE": 0.029852963149681128,
+        "seTE": 0.25176018855093585,
+        "covariate": 2004
+      },
+      {
+        "studlab": "83",
+        "treat1": "TCA",
+        "treat2": "Low-dose SARI",
+        "TE": 0.62832811516467779,
+        "seTE": 0.31087924386534332,
+        "covariate": 1988
+      },
+      {
+        "studlab": "83",
+        "treat1": "TCA",
+        "treat2": "NaSSa",
+        "TE": 1.0892518459085461,
+        "seTE": 0.47893847435306913,
+        "covariate": 1988
+      },
+      {
+        "studlab": "83",
+        "treat1": "Low-dose SARI",
+        "treat2": "NaSSa",
+        "TE": 0.46092373074386817,
+        "seTE": 0.47110895237334133,
+        "covariate": 1988
+      },
+      {
+        "studlab": "88",
+        "treat1": "Low-dose SARI",
+        "treat2": "NaSSa",
+        "TE": 0.70774597998109789,
+        "seTE": 0.37913518398225399,
+        "covariate": 1984
+      },
+      {
+        "studlab": "91",
+        "treat1": "TCA",
+        "treat2": "rMAO-A",
+        "TE": 0.46707291749765484,
+        "seTE": 0.41603568049112927,
+        "covariate": 1994
+      },
+      {
+        "studlab": "94",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.49512268934106746,
+        "seTE": 0.31706141206354815,
+        "covariate": 1985
+      },
+      {
+        "studlab": "95",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.30482158232847689,
+        "seTE": 0.39164325461053934,
+        "covariate": 1991
+      },
+      {
+        "studlab": "100",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.30874768860635798,
+        "seTE": 0.28214839460930508,
+        "covariate": 1999
+      },
+      {
+        "studlab": "105",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.01629585219123212,
+        "seTE": 0.20990503188900528,
+        "covariate": 1998
+      },
+      {
+        "studlab": "112",
+        "treat1": "SSRI",
+        "treat2": "SNRI",
+        "TE": -0.16713639596455437,
+        "seTE": 0.21075415228560157,
+        "covariate": 1998
+      },
+      {
+        "studlab": "113",
+        "treat1": "TCA",
+        "treat2": "Low-dose SARI",
+        "TE": 0,
+        "seTE": 0.2895229341723462,
+        "covariate": 1990
+      },
+      {
+        "studlab": "114",
+        "treat1": "Low-dose SARI",
+        "treat2": "NaSSa",
+        "TE": 0.5389965007326869,
+        "seTE": 0.7420210496308296,
+        "covariate": 1988
+      },
+      {
+        "studlab": "116",
+        "treat1": "SSRI",
+        "treat2": "NaSSa",
+        "TE": 0.26088387929705681,
+        "seTE": 0.72491280544530012,
+        "covariate": 1991
+      },
+      {
+        "studlab": "120",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0,
+        "seTE": 0.23582248598884539,
+        "covariate": 2005
+      },
+      {
+        "studlab": "123",
+        "treat1": "SSRI",
+        "treat2": "NaSSa",
+        "TE": -0.34908477467205667,
+        "seTE": 0.32347748168832446,
+        "covariate": 2003
+      },
+      {
+        "studlab": "128",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.25914815318666995,
+        "seTE": 0.40514830604728941,
+        "covariate": 2006
+      },
+      {
+        "studlab": "131",
+        "treat1": "SSRI",
+        "treat2": "SNRI",
+        "TE": -0.27869997613595326,
+        "seTE": 0.12243155490556842,
+        "covariate": 2011
+      },
+      {
+        "studlab": "132",
+        "treat1": "TCA",
+        "treat2": "SNRI",
+        "TE": 0.17535288747786126,
+        "seTE": 0.47317309083756431,
+        "covariate": 2004
+      },
+      {
+        "studlab": "135",
+        "treat1": "SSRI",
+        "treat2": "NRI",
+        "TE": 0.00013775053400111287,
+        "seTE": 0.20345520727384953,
+        "covariate": 2012
+      }
+    ],
+    "treatments": ["Hypericum", "Low-dose SARI", "NRI", "NaSSa", "Placebo", "SNRI", "SSRI", "TCA", "rMAO-A"],
+    "supplied_rows": 66,
+    "used_rows": 61
+  },
+  {
+    "id": "linde2015.loss",
+    "source": "netmeta::Linde2015; outcome=loss",
+    "sm": "OR",
+    "covariate_name": "year",
+    "rows": [
+      {
+        "studlab": "1",
+        "treat1": "TCA",
+        "treat2": "SNRI",
+        "TE": 0.056089466651043578,
+        "seTE": 0.3526600475694941,
+        "covariate": 1997
+      },
+      {
+        "studlab": "1",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.28286278601583198,
+        "seTE": 0.36453322029250734,
+        "covariate": 1997
+      },
+      {
+        "studlab": "1",
+        "treat1": "SNRI",
+        "treat2": "Placebo",
+        "TE": 0.22677331936478853,
+        "seTE": 0.36309161054460432,
+        "covariate": 1997
+      },
+      {
+        "studlab": "4",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.064538521137571164,
+        "seTE": 0.64621404549312655,
+        "covariate": 1971
+      },
+      {
+        "studlab": "7",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.7103889869944513,
+        "seTE": 0.62693772453268015,
+        "covariate": 2002
+      },
+      {
+        "studlab": "11",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.43318965612301924,
+        "seTE": 0.41024162730162372,
+        "covariate": 1994
+      },
+      {
+        "studlab": "11",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.022472855852058576,
+        "seTE": 0.44245926594456353,
+        "covariate": 1994
+      },
+      {
+        "studlab": "11",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.45566251197507784,
+        "seTE": 0.42020042216933379,
+        "covariate": 1994
+      },
+      {
+        "studlab": "17",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": -0.12181529918432185,
+        "seTE": 0.27936632940154488,
+        "covariate": 1996
+      },
+      {
+        "studlab": "18",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": -0.11013379441048401,
+        "seTE": 0.33194916530719443,
+        "covariate": 1996
+      },
+      {
+        "studlab": "20",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.95977584381389391,
+        "seTE": 0.62729484133611613,
+        "covariate": 1994
+      },
+      {
+        "studlab": "21",
+        "treat1": "TCA",
+        "treat2": "rMAO-A",
+        "TE": 0.38355499847242003,
+        "seTE": 0.42194182636316746,
+        "covariate": 1992
+      },
+      {
+        "studlab": "22",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.046838944038170328,
+        "seTE": 0.40566940872209273,
+        "covariate": 1996
+      },
+      {
+        "studlab": "23",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.46412244117390478,
+        "seTE": 0.20815102524940346,
+        "covariate": 1999
+      },
+      {
+        "studlab": "24",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": -1.8325814637483102,
+        "seTE": 0.58783973628494657,
+        "covariate": 1995
+      },
+      {
+        "studlab": "26",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": -0.63409506271800187,
+        "seTE": 0.36885152032999846,
+        "covariate": 2003
+      },
+      {
+        "studlab": "27",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.46702300110759781,
+        "seTE": 0.39117849024398882,
+        "covariate": 2001
+      },
+      {
+        "studlab": "29",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.92198875298879279,
+        "seTE": 0.51534882903176915,
+        "covariate": 1989
+      },
+      {
+        "studlab": "30",
+        "treat1": "NaSSa",
+        "treat2": "rMAO-A",
+        "TE": -0.60473622321589238,
+        "seTE": 0.60516522662746342,
+        "covariate": 1989
+      },
+      {
+        "studlab": "31",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.18589937814183863,
+        "seTE": 0.33035584547426566,
+        "covariate": 1988
+      },
+      {
+        "studlab": "33",
+        "treat1": "TCA",
+        "treat2": "rMAO-A",
+        "TE": -0.16803412046549032,
+        "seTE": 0.25541551118951394,
+        "covariate": 1984
+      },
+      {
+        "studlab": "34",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.36254006339113043,
+        "seTE": 0.40272386573397068,
+        "covariate": 1996
+      },
+      {
+        "studlab": "37",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.69710758177604226,
+        "seTE": 0.49355911732664248,
+        "covariate": 1992
+      },
+      {
+        "studlab": "39",
+        "treat1": "NaSSa",
+        "treat2": "Placebo",
+        "TE": 0.45953232937844013,
+        "seTE": 0.62126074419739552,
+        "covariate": 1984
+      },
+      {
+        "studlab": "41",
+        "treat1": "SSRI",
+        "treat2": "SNRI",
+        "TE": -0.021506205220963619,
+        "seTE": 0.24319695400544797,
+        "covariate": 1997
+      },
+      {
+        "studlab": "46",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": 0.17954487908770156,
+        "seTE": 0.36192551819993868,
+        "covariate": 2005
+      },
+      {
+        "studlab": "49",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.50514916576118551,
+        "seTE": 0.31259308332697544,
+        "covariate": 2000
+      },
+      {
+        "studlab": "50",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": 0.03252319170555993,
+        "seTE": 0.59126795629667828,
+        "covariate": 2006
+      },
+      {
+        "studlab": "50",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": -0.27945157331526543,
+        "seTE": 0.55509265063416169,
+        "covariate": 2006
+      },
+      {
+        "studlab": "50",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": -0.3119747650208255,
+        "seTE": 0.55485438448131785,
+        "covariate": 2006
+      },
+      {
+        "studlab": "51",
+        "treat1": "TCA",
+        "treat2": "rMAO-A",
+        "TE": 1.066498047566524,
+        "seTE": 0.39132410595463685,
+        "covariate": 1995
+      },
+      {
+        "studlab": "52",
+        "treat1": "TCA",
+        "treat2": "rMAO-A",
+        "TE": -0.025317807984289897,
+        "seTE": 0.81963093633346451,
+        "covariate": 1995
+      },
+      {
+        "studlab": "55",
+        "treat1": "TCA",
+        "treat2": "Hypericum",
+        "TE": -0.22957444164450025,
+        "seTE": 0.43437986383489385,
+        "covariate": 1999
+      },
+      {
+        "studlab": "55",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": -0.75686299494605302,
+        "seTE": 0.48830011426877251,
+        "covariate": 1999
+      },
+      {
+        "studlab": "55",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": -0.52728855330155289,
+        "seTE": 0.47444985581188159,
+        "covariate": 1999
+      },
+      {
+        "studlab": "56",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.38421999949442825,
+        "seTE": 0.30108980761587439,
+        "covariate": 1994
+      },
+      {
+        "studlab": "57",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.4401013614332378,
+        "seTE": 0.14811235101334755,
+        "covariate": 1997
+      },
+      {
+        "studlab": "61",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": -0.11778303565638351,
+        "seTE": 0.52704627669472981,
+        "covariate": 2005
+      },
+      {
+        "studlab": "61",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.55004633691927196,
+        "seTE": 0.60420534801017989,
+        "covariate": 2005
+      },
+      {
+        "studlab": "61",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 0.66782937257565544,
+        "seTE": 0.59260038278355309,
+        "covariate": 2005
+      },
+      {
+        "studlab": "64",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": 0.1009259185899605,
+        "seTE": 1.4201582860801554,
+        "covariate": 2000
+      },
+      {
+        "studlab": "65",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": -1.255248676958941,
+        "seTE": 0.48861732494381754,
+        "covariate": 1991
+      },
+      {
+        "studlab": "66",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": -1.148622709242771,
+        "seTE": 1.6633487925728614,
+        "covariate": 1993
+      },
+      {
+        "studlab": "67",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": 0.70774597998109789,
+        "seTE": 0.46550900740601098,
+        "covariate": 1999
+      },
+      {
+        "studlab": "68",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 0.74721440183022114,
+        "seTE": 1.2681431837544701,
+        "covariate": 1989
+      },
+      {
+        "studlab": "70",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": 0.09571594162770497,
+        "seTE": 0.43763063620676751,
+        "covariate": 2002
+      },
+      {
+        "studlab": "71",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": -0.44776748779885372,
+        "seTE": 0.4913786640188923,
+        "covariate": 1995
+      },
+      {
+        "studlab": "72",
+        "treat1": "TCA",
+        "treat2": "Hypericum",
+        "TE": 0.33420208808667373,
+        "seTE": 0.35065046407462225,
+        "covariate": 1997
+      },
+      {
+        "studlab": "73",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": -0.13394797250973886,
+        "seTE": 0.59155048202931559,
+        "covariate": 1993
+      },
+      {
+        "studlab": "74",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": -1.1411719030869056,
+        "seTE": 0.93031668287459113,
+        "covariate": 1998
+      },
+      {
+        "studlab": "76",
+        "treat1": "SSRI",
+        "treat2": "SNRI",
+        "TE": 0.09217827904986918,
+        "seTE": 0.34067748715017176,
+        "covariate": 2004
+      },
+      {
+        "studlab": "83",
+        "treat1": "TCA",
+        "treat2": "Low-dose SARI",
+        "TE": -0.43671765161226878,
+        "seTE": 0.36665001627196803,
+        "covariate": 1988
+      },
+      {
+        "studlab": "83",
+        "treat1": "TCA",
+        "treat2": "NaSSa",
+        "TE": -0.43671765161226878,
+        "seTE": 0.48472810415874895,
+        "covariate": 1988
+      },
+      {
+        "studlab": "83",
+        "treat1": "Low-dose SARI",
+        "treat2": "NaSSa",
+        "TE": 0,
+        "seTE": 0.4424558687227414,
+        "covariate": 1988
+      },
+      {
+        "studlab": "88",
+        "treat1": "Low-dose SARI",
+        "treat2": "NaSSa",
+        "TE": -1.3443932913412924,
+        "seTE": 0.40780214739233384,
+        "covariate": 1984
+      },
+      {
+        "studlab": "91",
+        "treat1": "TCA",
+        "treat2": "rMAO-A",
+        "TE": -0.3060312111199775,
+        "seTE": 0.48077518773828287,
+        "covariate": 1994
+      },
+      {
+        "studlab": "94",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.48576505050980728,
+        "seTE": 0.32633872769350769,
+        "covariate": 1985
+      },
+      {
+        "studlab": "95",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.47566936678141286,
+        "seTE": 0.49342102109407987,
+        "covariate": 1991
+      },
+      {
+        "studlab": "96",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.051293294387550578,
+        "seTE": 0.5501196042201808,
+        "covariate": 1986
+      },
+      {
+        "studlab": "100",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.12171540407410442,
+        "seTE": 0.31465578215298029,
+        "covariate": 1999
+      },
+      {
+        "studlab": "105",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.27890238479973511,
+        "seTE": 0.23597485180444691,
+        "covariate": 1998
+      },
+      {
+        "studlab": "112",
+        "treat1": "SSRI",
+        "treat2": "SNRI",
+        "TE": 0.17746909565594282,
+        "seTE": 0.23621349260452632,
+        "covariate": 1998
+      },
+      {
+        "studlab": "113",
+        "treat1": "TCA",
+        "treat2": "Low-dose SARI",
+        "TE": 0.49533608098409843,
+        "seTE": 0.4120080539691533,
+        "covariate": 1990
+      },
+      {
+        "studlab": "114",
+        "treat1": "Low-dose SARI",
+        "treat2": "NaSSa",
+        "TE": 0,
+        "seTE": 1.4509525002200232,
+        "covariate": 1988
+      },
+      {
+        "studlab": "121",
+        "treat1": "Low-dose SARI",
+        "treat2": "NaSSa",
+        "TE": -0.96508089604358716,
+        "seTE": 0.51013536952273286,
+        "covariate": 1982
+      },
+      {
+        "studlab": "123",
+        "treat1": "SSRI",
+        "treat2": "NaSSa",
+        "TE": 0.10448255247588163,
+        "seTE": 0.28643443769629212,
+        "covariate": 2003
+      },
+      {
+        "studlab": "128",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.15762894420358317,
+        "seTE": 0.48241432113461591,
+        "covariate": 2006
+      },
+      {
+        "studlab": "130",
+        "treat1": "TCA",
+        "treat2": "NaSSa",
+        "TE": 0.60815396772655272,
+        "seTE": 0.62792921699278026,
+        "covariate": 1976
+      },
+      {
+        "studlab": "130",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.32404971662265575,
+        "seTE": 0.60367043112777141,
+        "covariate": 1976
+      },
+      {
+        "studlab": "130",
+        "treat1": "NaSSa",
+        "treat2": "Placebo",
+        "TE": -0.28410425110389698,
+        "seTE": 0.65927158053193935,
+        "covariate": 1976
+      },
+      {
+        "studlab": "131",
+        "treat1": "SSRI",
+        "treat2": "SNRI",
+        "TE": 0.096048345007674618,
+        "seTE": 0.10755035941043167,
+        "covariate": 2011
+      },
+      {
+        "studlab": "132",
+        "treat1": "TCA",
+        "treat2": "SNRI",
+        "TE": -0.50509494905700569,
+        "seTE": 0.44261871859339735,
+        "covariate": 2004
+      },
+      {
+        "studlab": "135",
+        "treat1": "SSRI",
+        "treat2": "NRI",
+        "TE": -0.55060142158393388,
+        "seTE": 0.21270129379146943,
+        "covariate": 2012
+      }
+    ],
+    "treatments": ["Hypericum", "Low-dose SARI", "NRI", "NaSSa", "Placebo", "SNRI", "SSRI", "TCA", "rMAO-A"],
+    "supplied_rows": 66,
+    "used_rows": 73
+  },
+  {
+    "id": "linde2015.loss.ae",
+    "source": "netmeta::Linde2015; outcome=loss.ae",
+    "sm": "OR",
+    "covariate_name": "year",
+    "rows": [
+      {
+        "studlab": "1",
+        "treat1": "TCA",
+        "treat2": "SNRI",
+        "TE": -0.065004830308995884,
+        "seTE": 0.47033932371005793,
+        "covariate": 1997
+      },
+      {
+        "studlab": "1",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 1.0185695809945732,
+        "seTE": 0.61585185253720254,
+        "covariate": 1997
+      },
+      {
+        "studlab": "1",
+        "treat1": "SNRI",
+        "treat2": "Placebo",
+        "TE": 1.0835744113035692,
+        "seTE": 0.60804880801816241,
+        "covariate": 1997
+      },
+      {
+        "studlab": "4",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.17185025692665923,
+        "seTE": 0.69368797561929596,
+        "covariate": 1971
+      },
+      {
+        "studlab": "11",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -1.0364350437162184,
+        "seTE": 0.84857071604934109,
+        "covariate": 1994
+      },
+      {
+        "studlab": "11",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": -0.48393672354965966,
+        "seTE": 0.92356449543609964,
+        "covariate": 1994
+      },
+      {
+        "studlab": "11",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.55249832016655864,
+        "seTE": 0.74442979040224255,
+        "covariate": 1994
+      },
+      {
+        "studlab": "17",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 1.6188276527839394,
+        "seTE": 1.1039835853203046,
+        "covariate": 1996
+      },
+      {
+        "studlab": "18",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 2.377394349802437,
+        "seTE": 0.76861250270286463,
+        "covariate": 1996
+      },
+      {
+        "studlab": "20",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 1.6945957207744073,
+        "seTE": 0.80164230520072255,
+        "covariate": 1994
+      },
+      {
+        "studlab": "21",
+        "treat1": "TCA",
+        "treat2": "rMAO-A",
+        "TE": 1.3511304486622238,
+        "seTE": 0.75382351583460572,
+        "covariate": 1992
+      },
+      {
+        "studlab": "22",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.34923996545121433,
+        "seTE": 0.5678600669830649,
+        "covariate": 1996
+      },
+      {
+        "studlab": "23",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.55305838738926361,
+        "seTE": 0.28729980539480238,
+        "covariate": 1999
+      },
+      {
+        "studlab": "24",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.40546510810816438,
+        "seTE": 0.95118973121134187,
+        "covariate": 1995
+      },
+      {
+        "studlab": "26",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.20989832456418911,
+        "seTE": 0.59996344917909561,
+        "covariate": 2003
+      },
+      {
+        "studlab": "27",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 2.6547532523228399,
+        "seTE": 1.4763261534255927,
+        "covariate": 2001
+      },
+      {
+        "studlab": "29",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -1.2292324710851739,
+        "seTE": 0.8428111555297908,
+        "covariate": 1989
+      },
+      {
+        "studlab": "33",
+        "treat1": "TCA",
+        "treat2": "rMAO-A",
+        "TE": 0.42513787370686923,
+        "seTE": 0.34246560369833429,
+        "covariate": 1984
+      },
+      {
+        "studlab": "34",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.20763936477824449,
+        "seTE": 0.69354856743029569,
+        "covariate": 1996
+      },
+      {
+        "studlab": "37",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.36624439495488309,
+        "seTE": 0.59171632149891318,
+        "covariate": 1992
+      },
+      {
+        "studlab": "39",
+        "treat1": "NaSSa",
+        "treat2": "Placebo",
+        "TE": 1.0601460078403135,
+        "seTE": 1.6563870930424989,
+        "covariate": 1984
+      },
+      {
+        "studlab": "41",
+        "treat1": "SSRI",
+        "treat2": "SNRI",
+        "TE": -0.48379695137807133,
+        "seTE": 0.28931153955614181,
+        "covariate": 1997
+      },
+      {
+        "studlab": "46",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": 0.74357803418683721,
+        "seTE": 1.2315914139708215,
+        "covariate": 2005
+      },
+      {
+        "studlab": "48",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 1.5311793265540652,
+        "seTE": 0.78864010181356137,
+        "covariate": 2002
+      },
+      {
+        "studlab": "49",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.45995329339223417,
+        "seTE": 0.47319033264542809,
+        "covariate": 2000
+      },
+      {
+        "studlab": "50",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": 0.031498667059371016,
+        "seTE": 1.0078451954464516,
+        "covariate": 2006
+      },
+      {
+        "studlab": "50",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": -0.3895917589518742,
+        "seTE": 0.92152447014789829,
+        "covariate": 2006
+      },
+      {
+        "studlab": "50",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": -0.42109042601124524,
+        "seTE": 0.92138986703016268,
+        "covariate": 2006
+      },
+      {
+        "studlab": "51",
+        "treat1": "TCA",
+        "treat2": "rMAO-A",
+        "TE": 1.9508976905663524,
+        "seTE": 0.5766666461252774,
+        "covariate": 1995
+      },
+      {
+        "studlab": "52",
+        "treat1": "TCA",
+        "treat2": "rMAO-A",
+        "TE": 1.9591116609138493,
+        "seTE": 1.5745788367537772,
+        "covariate": 1995
+      },
+      {
+        "studlab": "53",
+        "treat1": "SSRI",
+        "treat2": "NaSSa",
+        "TE": -0.47121648567094482,
+        "seTE": 0.3971001584536018,
+        "covariate": 1999
+      },
+      {
+        "studlab": "53",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.80485117013994656,
+        "seTE": 0.51693422250004117,
+        "covariate": 1999
+      },
+      {
+        "studlab": "53",
+        "treat1": "NaSSa",
+        "treat2": "Placebo",
+        "TE": 1.2760676558108914,
+        "seTE": 0.48996024470064187,
+        "covariate": 1999
+      },
+      {
+        "studlab": "55",
+        "treat1": "TCA",
+        "treat2": "Hypericum",
+        "TE": 1.0708327245610341,
+        "seTE": 1.6386545572876221,
+        "covariate": 1999
+      },
+      {
+        "studlab": "55",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.26341745045214976,
+        "seTE": 1.642209401488415,
+        "covariate": 1999
+      },
+      {
+        "studlab": "56",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.48934659208886655,
+        "seTE": 0.36049534886281698,
+        "covariate": 1994
+      },
+      {
+        "studlab": "57",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.47945996448777101,
+        "seTE": 0.18405663503316069,
+        "covariate": 1997
+      },
+      {
+        "studlab": "61",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": 0.019048194970694411,
+        "seTE": 0.73355210705107454,
+        "covariate": 2005
+      },
+      {
+        "studlab": "61",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.74923664721098893,
+        "seTE": 0.88736271468469274,
+        "covariate": 2005
+      },
+      {
+        "studlab": "61",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 0.73018845224029438,
+        "seTE": 0.88715823994940157,
+        "covariate": 2005
+      },
+      {
+        "studlab": "64",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": 1.2070517599142272,
+        "seTE": 1.6381032866378762,
+        "covariate": 2000
+      },
+      {
+        "studlab": "65",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 1.1152793411533213,
+        "seTE": 1.6431683769399827,
+        "covariate": 1991
+      },
+      {
+        "studlab": "67",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": 0.21962860920676536,
+        "seTE": 0.56472034534427951,
+        "covariate": 1999
+      },
+      {
+        "studlab": "70",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": 0.9473813189441862,
+        "seTE": 0.7254762501100116,
+        "covariate": 2002
+      },
+      {
+        "studlab": "72",
+        "treat1": "TCA",
+        "treat2": "Hypericum",
+        "TE": 0.82667857318446791,
+        "seTE": 0.49765935655308963,
+        "covariate": 1997
+      },
+      {
+        "studlab": "73",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": -0.93533892684484954,
+        "seTE": 0.85912670413570025,
+        "covariate": 1993
+      },
+      {
+        "studlab": "74",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": -1.8071050389027152,
+        "seTE": 1.6423877458236398,
+        "covariate": 1998
+      },
+      {
+        "studlab": "76",
+        "treat1": "SSRI",
+        "treat2": "SNRI",
+        "TE": -0.43486197090786349,
+        "seTE": 0.41043915379332385,
+        "covariate": 2004
+      },
+      {
+        "studlab": "83",
+        "treat1": "TCA",
+        "treat2": "Low-dose SARI",
+        "TE": -0.27859838722937447,
+        "seTE": 0.42507247270446058,
+        "covariate": 1988
+      },
+      {
+        "studlab": "83",
+        "treat1": "TCA",
+        "treat2": "NaSSa",
+        "TE": -0.67875844310784561,
+        "seTE": 0.52460179120688688,
+        "covariate": 1988
+      },
+      {
+        "studlab": "83",
+        "treat1": "Low-dose SARI",
+        "treat2": "NaSSa",
+        "TE": -0.4001600558784712,
+        "seTE": 0.47634875788877801,
+        "covariate": 1988
+      },
+      {
+        "studlab": "88",
+        "treat1": "Low-dose SARI",
+        "treat2": "NaSSa",
+        "TE": -1.7692866133759966,
+        "seTE": 0.53583692679882755,
+        "covariate": 1984
+      },
+      {
+        "studlab": "91",
+        "treat1": "TCA",
+        "treat2": "rMAO-A",
+        "TE": 0.033336420267591711,
+        "seTE": 0.6582876234331948,
+        "covariate": 1994
+      },
+      {
+        "studlab": "94",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.38299225225610584,
+        "seTE": 0.37449460893477776,
+        "covariate": 1985
+      },
+      {
+        "studlab": "95",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -1.1970523614813622,
+        "seTE": 0.69087685136700683,
+        "covariate": 1991
+      },
+      {
+        "studlab": "96",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.10536051565782635,
+        "seTE": 0.55777335102271708,
+        "covariate": 1986
+      },
+      {
+        "studlab": "100",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.13224111883161335,
+        "seTE": 0.36734360878128286,
+        "covariate": 1999
+      },
+      {
+        "studlab": "105",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.50717239502965505,
+        "seTE": 0.25902612111100559,
+        "covariate": 1998
+      },
+      {
+        "studlab": "112",
+        "treat1": "SSRI",
+        "treat2": "SNRI",
+        "TE": 0.35371143566716207,
+        "seTE": 0.30472921355759747,
+        "covariate": 1998
+      },
+      {
+        "studlab": "113",
+        "treat1": "TCA",
+        "treat2": "Low-dose SARI",
+        "TE": 0.67674752602687016,
+        "seTE": 0.48890388040161131,
+        "covariate": 1990
+      },
+      {
+        "studlab": "116",
+        "treat1": "SSRI",
+        "treat2": "NaSSa",
+        "TE": -1.0014485402144619,
+        "seTE": 0.74402380914284494,
+        "covariate": 1991
+      },
+      {
+        "studlab": "121",
+        "treat1": "Low-dose SARI",
+        "treat2": "NaSSa",
+        "TE": -1.9218125974762528,
+        "seTE": 0.81100158892308738,
+        "covariate": 1982
+      },
+      {
+        "studlab": "123",
+        "treat1": "SSRI",
+        "treat2": "NaSSa",
+        "TE": 0.18617512610994463,
+        "seTE": 0.34002902908390131,
+        "covariate": 2003
+      },
+      {
+        "studlab": "131",
+        "treat1": "SSRI",
+        "treat2": "SNRI",
+        "TE": -0.28939293685541034,
+        "seTE": 0.15858389449717147,
+        "covariate": 2011
+      },
+      {
+        "studlab": "132",
+        "treat1": "TCA",
+        "treat2": "SNRI",
+        "TE": -0.22924733425222757,
+        "seTE": 0.44771547345977608,
+        "covariate": 2004
+      },
+      {
+        "studlab": "135",
+        "treat1": "SSRI",
+        "treat2": "NRI",
+        "TE": -0.92924693083936805,
+        "seTE": 0.16998757319364241,
+        "covariate": 2012
+      }
+    ],
+    "treatments": ["Hypericum", "Low-dose SARI", "NRI", "NaSSa", "Placebo", "SNRI", "SSRI", "TCA", "rMAO-A"],
+    "supplied_rows": 66,
+    "used_rows": 66
+  },
+  {
+    "id": "linde2015.ae",
+    "source": "netmeta::Linde2015; outcome=ae",
+    "sm": "OR",
+    "covariate_name": "year",
+    "rows": [
+      {
+        "studlab": "11",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.17185025692665928,
+        "seTE": 0.29977064598020192,
+        "covariate": 1994
+      },
+      {
+        "studlab": "11",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.093257493486582715,
+        "seTE": 0.30630182922750254,
+        "covariate": 1994
+      },
+      {
+        "studlab": "11",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.26510775041324192,
+        "seTE": 0.3080056189516962,
+        "covariate": 1994
+      },
+      {
+        "studlab": "14",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.98082925301172619,
+        "seTE": 0.92646280731248642,
+        "covariate": 1995
+      },
+      {
+        "studlab": "17",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.71958043762810076,
+        "seTE": 0.27532213393171318,
+        "covariate": 1996
+      },
+      {
+        "studlab": "18",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 1.48054689936608,
+        "seTE": 0.41528564044502864,
+        "covariate": 1996
+      },
+      {
+        "studlab": "20",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.68132544159477848,
+        "seTE": 0.40130302894959696,
+        "covariate": 1994
+      },
+      {
+        "studlab": "21",
+        "treat1": "TCA",
+        "treat2": "rMAO-A",
+        "TE": 0.62975086400115121,
+        "seTE": 0.3807472539714864,
+        "covariate": 1992
+      },
+      {
+        "studlab": "23",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.34752207280779784,
+        "seTE": 0.20929995534273604,
+        "covariate": 1999
+      },
+      {
+        "studlab": "26",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.33695926938379256,
+        "seTE": 0.20376334355364004,
+        "covariate": 2003
+      },
+      {
+        "studlab": "29",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.14310084364067324,
+        "seTE": 0.4462569877831597,
+        "covariate": 1989
+      },
+      {
+        "studlab": "33",
+        "treat1": "TCA",
+        "treat2": "rMAO-A",
+        "TE": 0.47026693727376323,
+        "seTE": 0.21891282350989608,
+        "covariate": 1984
+      },
+      {
+        "studlab": "34",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.11778303565638351,
+        "seTE": 0.34083813595405504,
+        "covariate": 1996
+      },
+      {
+        "studlab": "37",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 1.1526795099383853,
+        "seTE": 0.4578745710421333,
+        "covariate": 1992
+      },
+      {
+        "studlab": "41",
+        "treat1": "SSRI",
+        "treat2": "SNRI",
+        "TE": -0.49792608986535886,
+        "seTE": 0.25802996291018848,
+        "covariate": 1997
+      },
+      {
+        "studlab": "46",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": -0.37834324341786174,
+        "seTE": 0.26044139985000681,
+        "covariate": 2005
+      },
+      {
+        "studlab": "48",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.12590746751386334,
+        "seTE": 0.2074014722832124,
+        "covariate": 2002
+      },
+      {
+        "studlab": "50",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": 0.52445375126734595,
+        "seTE": 0.2624729107931566,
+        "covariate": 2006
+      },
+      {
+        "studlab": "50",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.26840222270217068,
+        "seTE": 0.25695394603189092,
+        "covariate": 2006
+      },
+      {
+        "studlab": "50",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": -0.25605152856517532,
+        "seTE": 0.26486691601247875,
+        "covariate": 2006
+      },
+      {
+        "studlab": "55",
+        "treat1": "TCA",
+        "treat2": "Hypericum",
+        "TE": 1.1376345806860546,
+        "seTE": 0.30345254871277211,
+        "covariate": 1999
+      },
+      {
+        "studlab": "55",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 1.2946497712087728,
+        "seTE": 0.4171137689700774,
+        "covariate": 1999
+      },
+      {
+        "studlab": "55",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 0.15701519052271806,
+        "seTE": 0.43926456062997488,
+        "covariate": 1999
+      },
+      {
+        "studlab": "57",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.35707406587578083,
+        "seTE": 0.13617772310756587,
+        "covariate": 1997
+      },
+      {
+        "studlab": "61",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": 0.83029701870717898,
+        "seTE": 0.38637428944374141,
+        "covariate": 2005
+      },
+      {
+        "studlab": "61",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.98830126785042716,
+        "seTE": 0.39173287545559693,
+        "covariate": 2005
+      },
+      {
+        "studlab": "61",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 0.15800424914324832,
+        "seTE": 0.39777331260858645,
+        "covariate": 2005
+      },
+      {
+        "studlab": "64",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": 0.6696166831497512,
+        "seTE": 0.33489850328994414,
+        "covariate": 2000
+      },
+      {
+        "studlab": "65",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 1.1152793411533213,
+        "seTE": 1.6431683769399827,
+        "covariate": 1991
+      },
+      {
+        "studlab": "67",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": 0.31800134477288683,
+        "seTE": 0.41529128483998046,
+        "covariate": 1999
+      },
+      {
+        "studlab": "70",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": -0.22767870647960109,
+        "seTE": 0.47801038957124165,
+        "covariate": 2002
+      },
+      {
+        "studlab": "71",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": -1.0986122886681098,
+        "seTE": 1.6455709586853824,
+        "covariate": 1995
+      },
+      {
+        "studlab": "72",
+        "treat1": "TCA",
+        "treat2": "Hypericum",
+        "TE": 1.1214157776856863,
+        "seTE": 0.32426239975690041,
+        "covariate": 1997
+      },
+      {
+        "studlab": "73",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": -0.81198785777446436,
+        "seTE": 0.42498837785614296,
+        "covariate": 1993
+      },
+      {
+        "studlab": "74",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": -0.097980408360203788,
+        "seTE": 0.38220208185271443,
+        "covariate": 1998
+      },
+      {
+        "studlab": "76",
+        "treat1": "SSRI",
+        "treat2": "SNRI",
+        "TE": -0.15798640968057245,
+        "seTE": 0.25066380763671425,
+        "covariate": 2004
+      },
+      {
+        "studlab": "94",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.64752101973316989,
+        "seTE": 0.5340166459311213,
+        "covariate": 1985
+      },
+      {
+        "studlab": "95",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.17986756783238789,
+        "seTE": 0.34651862196608285,
+        "covariate": 1991
+      },
+      {
+        "studlab": "96",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.52806743020049673,
+        "seTE": 0.70612071630690054,
+        "covariate": 1986
+      },
+      {
+        "studlab": "100",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.53669500374440771,
+        "seTE": 0.28908265275880185,
+        "covariate": 1999
+      },
+      {
+        "studlab": "105",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.78092091569027156,
+        "seTE": 0.23601538007382686,
+        "covariate": 1998
+      },
+      {
+        "studlab": "114",
+        "treat1": "Low-dose SARI",
+        "treat2": "NaSSa",
+        "TE": 0.64662716492505246,
+        "seTE": 0.66341196862540863,
+        "covariate": 1988
+      },
+      {
+        "studlab": "116",
+        "treat1": "SSRI",
+        "treat2": "NaSSa",
+        "TE": 0.5683954755874685,
+        "seTE": 0.53762839307861054,
+        "covariate": 1991
+      },
+      {
+        "studlab": "121",
+        "treat1": "Low-dose SARI",
+        "treat2": "NaSSa",
+        "TE": -0.98705980276236238,
+        "seTE": 0.46100529272144397,
+        "covariate": 1982
+      },
+      {
+        "studlab": "123",
+        "treat1": "SSRI",
+        "treat2": "NaSSa",
+        "TE": 0.39860401772821913,
+        "seTE": 0.37303407334627142,
+        "covariate": 2003
+      },
+      {
+        "studlab": "131",
+        "treat1": "SSRI",
+        "treat2": "SNRI",
+        "TE": 0.050370271779159759,
+        "seTE": 0.12984985907232466,
+        "covariate": 2011
+      }
+    ],
+    "treatments": ["Hypericum", "Low-dose SARI", "NaSSa", "Placebo", "SNRI", "SSRI", "TCA", "rMAO-A"],
+    "supplied_rows": 66,
+    "used_rows": 46
+  },
+  {
+    "id": "linde2016.netmeta",
+    "source": "netmeta::Linde2016 (supplied lnOR/selnOR)",
+    "sm": "OR",
+    "covariate_name": "year",
+    "rows": [
+      {
+        "studlab": "1",
+        "treat1": "SNRI",
+        "treat2": "Placebo",
+        "TE": 0.664976303593249,
+        "seTE": 0.35884514943056045,
+        "covariate": 1997
+      },
+      {
+        "studlab": "1",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.094727259356457649,
+        "seTE": 0.33973124786287118,
+        "covariate": 1997
+      },
+      {
+        "studlab": "1",
+        "treat1": "TCA",
+        "treat2": "SNRI",
+        "TE": -0.57024904423679146,
+        "seTE": 0.36206618724905365,
+        "covariate": 1997
+      },
+      {
+        "studlab": "2",
+        "treat1": "Face-to-face CBT",
+        "treat2": "UC",
+        "TE": 0.46623714645025865,
+        "seTE": 0.41196333476409769,
+        "covariate": 2006
+      },
+      {
+        "studlab": "4",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.91629073187415511,
+        "seTE": 0.55527770829858936,
+        "covariate": 1971
+      },
+      {
+        "studlab": "5",
+        "treat1": "Ind drug",
+        "treat2": "Other face-to-face",
+        "TE": 0.28387978650204243,
+        "seTE": 0.41188957561380735,
+        "covariate": 2000
+      },
+      {
+        "studlab": "6",
+        "treat1": "Self-help CBT",
+        "treat2": "UC",
+        "TE": 0.54493333975535974,
+        "seTE": 0.27441066002894521,
+        "covariate": 2004
+      },
+      {
+        "studlab": "7",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.45953232937844013,
+        "seTE": 0.51084724945985738,
+        "covariate": 2002
+      },
+      {
+        "studlab": "9",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.0038887394745728112,
+        "seTE": 0.20627922174924213,
+        "covariate": 1996
+      },
+      {
+        "studlab": "11",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.44219711737689432,
+        "seTE": 0.28600980033603213,
+        "covariate": 1994
+      },
+      {
+        "studlab": "11",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.19885085874516517,
+        "seTE": 0.2808797654209908,
+        "covariate": 1994
+      },
+      {
+        "studlab": "11",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.24334625863172918,
+        "seTE": 0.27912033832257033,
+        "covariate": 1994
+      },
+      {
+        "studlab": "12",
+        "treat1": "Face-to-face interpsy",
+        "treat2": "UC",
+        "TE": -0.062723258473355997,
+        "seTE": 0.39342168590584869,
+        "covariate": 2006
+      },
+      {
+        "studlab": "16",
+        "treat1": "Face-to-face PST",
+        "treat2": "Face-to-face PST + SSRI",
+        "TE": -0.23767165187711958,
+        "seTE": 0.40828658588071609,
+        "covariate": 2000
+      },
+      {
+        "studlab": "16",
+        "treat1": "SSRI",
+        "treat2": "Face-to-face PST",
+        "TE": 0.64313675998528386,
+        "seTE": 0.41836738585059979,
+        "covariate": 2000
+      },
+      {
+        "studlab": "16",
+        "treat1": "SSRI",
+        "treat2": "Face-to-face PST + SSRI",
+        "TE": 0.40546510810816438,
+        "seTE": 0.49159604012508751,
+        "covariate": 2000
+      },
+      {
+        "studlab": "17",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 1.0805937831654315,
+        "seTE": 0.2922698703054144,
+        "covariate": 1996
+      },
+      {
+        "studlab": "18",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.53710076556778796,
+        "seTE": 0.34803732115601221,
+        "covariate": 1996
+      },
+      {
+        "studlab": "20",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.0085837436913914419,
+        "seTE": 0.3894200826690013,
+        "covariate": 1994
+      },
+      {
+        "studlab": "22",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.042559614418795903,
+        "seTE": 0.35010350436423221,
+        "covariate": 1996
+      },
+      {
+        "studlab": "23",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.23122127848804394,
+        "seTE": 0.21933387866861362,
+        "covariate": 1999
+      },
+      {
+        "studlab": "24",
+        "treat1": "Face-to-face PST",
+        "treat2": "Placebo",
+        "TE": 1.3938415667552735,
+        "seTE": 0.5497916228778118,
+        "covariate": 1995
+      },
+      {
+        "studlab": "24",
+        "treat1": "TCA",
+        "treat2": "Face-to-face PST",
+        "TE": -0.48200518523049868,
+        "seTE": 0.52221388005598435,
+        "covariate": 1995
+      },
+      {
+        "studlab": "24",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.91183638152477475,
+        "seTE": 0.53656017872818829,
+        "covariate": 1995
+      },
+      {
+        "studlab": "26",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.41225037110998125,
+        "seTE": 0.19776648395036506,
+        "covariate": 2003
+      },
+      {
+        "studlab": "29",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.89501333342687006,
+        "seTE": 0.41014994428480761,
+        "covariate": 1989
+      },
+      {
+        "studlab": "30",
+        "treat1": "NaSSa",
+        "treat2": "rMAO-A",
+        "TE": 0.068992871486951421,
+        "seTE": 0.39758843539383398,
+        "covariate": 1989
+      },
+      {
+        "studlab": "31",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.67951905305858995,
+        "seTE": 0.32366313940501396,
+        "covariate": 1988
+      },
+      {
+        "studlab": "33",
+        "treat1": "TCA",
+        "treat2": "rMAO-A",
+        "TE": 0.54376977948534477,
+        "seTE": 0.22444331274947474,
+        "covariate": 1993
+      },
+      {
+        "studlab": "34",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.23069075694959271,
+        "seTE": 0.34123342208544444,
+        "covariate": 1996
+      },
+      {
+        "studlab": "35",
+        "treat1": "Face-to-face CBT",
+        "treat2": "UC",
+        "TE": 0.68024377572403749,
+        "seTE": 0.63712432533015562,
+        "covariate": 1984
+      },
+      {
+        "studlab": "37",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.16853941727935787,
+        "seTE": 0.44613206164220115,
+        "covariate": 1992
+      },
+      {
+        "studlab": "39",
+        "treat1": "NaSSa",
+        "treat2": "Placebo",
+        "TE": 0.30318625898774626,
+        "seTE": 0.55700665189601661,
+        "covariate": 1984
+      },
+      {
+        "studlab": "41",
+        "treat1": "SSRI",
+        "treat2": "SNRI",
+        "TE": 0.41366187531234294,
+        "seTE": 0.2180590760436234,
+        "covariate": 1997
+      },
+      {
+        "studlab": "43",
+        "treat1": "Face-to-face interpsy",
+        "treat2": "UC",
+        "TE": 0.43020699270465557,
+        "seTE": 0.30084546996571437,
+        "covariate": 1996
+      },
+      {
+        "studlab": "43",
+        "treat1": "TCA",
+        "treat2": "Face-to-face interpsy",
+        "TE": 0.34927382845842198,
+        "seTE": 0.29605076905140343,
+        "covariate": 1996
+      },
+      {
+        "studlab": "43",
+        "treat1": "TCA",
+        "treat2": "UC",
+        "TE": 0.77948082116307738,
+        "seTE": 0.30272500185455808,
+        "covariate": 1996
+      },
+      {
+        "studlab": "46",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": 0.16982139402972324,
+        "seTE": 0.26226257479420823,
+        "covariate": 2005
+      },
+      {
+        "studlab": "48",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.48842468707682407,
+        "seTE": 0.2069335911995063,
+        "covariate": 2002
+      },
+      {
+        "studlab": "49",
+        "treat1": "Face-to-face PST",
+        "treat2": "Placebo",
+        "TE": 0.31040728513773996,
+        "seTE": 0.25381837701694737,
+        "covariate": 2000
+      },
+      {
+        "studlab": "49",
+        "treat1": "SSRI",
+        "treat2": "Face-to-face PST",
+        "TE": 0.25364271804049732,
+        "seTE": 0.24599259310229865,
+        "covariate": 2000
+      },
+      {
+        "studlab": "49",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.56405000317823728,
+        "seTE": 0.25143343444674077,
+        "covariate": 2000
+      },
+      {
+        "studlab": "50",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 0.60595753456191037,
+        "seTE": 0.25103235786303796,
+        "covariate": 2006
+      },
+      {
+        "studlab": "50",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": 0.068992871486951421,
+        "seTE": 0.25038535022703817,
+        "covariate": 2006
+      },
+      {
+        "studlab": "50",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.67495040604886192,
+        "seTE": 0.25339242467909839,
+        "covariate": 2006
+      },
+      {
+        "studlab": "52",
+        "treat1": "TCA",
+        "treat2": "rMAO-A",
+        "TE": 0.71009673887371849,
+        "seTE": 0.56416867058932307,
+        "covariate": 1995
+      },
+      {
+        "studlab": "53",
+        "treat1": "NaSSa",
+        "treat2": "Placebo",
+        "TE": 0.28879752153564658,
+        "seTE": 0.25377387283093844,
+        "covariate": 1999
+      },
+      {
+        "studlab": "53",
+        "treat1": "SSRI",
+        "treat2": "NaSSa",
+        "TE": 0.28382850313579089,
+        "seTE": 0.25997808578533133,
+        "covariate": 1999
+      },
+      {
+        "studlab": "53",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.57262602467143753,
+        "seTE": 0.25594192141324151,
+        "covariate": 1999
+      },
+      {
+        "studlab": "55",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 0.45261188653386641,
+        "seTE": 0.36949904228078945,
+        "covariate": 1999
+      },
+      {
+        "studlab": "55",
+        "treat1": "TCA",
+        "treat2": "Hypericum",
+        "TE": -0.36992017068875305,
+        "seTE": 0.29287700892335289,
+        "covariate": 1999
+      },
+      {
+        "studlab": "55",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.082691715845113409,
+        "seTE": 0.35961650193221045,
+        "covariate": 1999
+      },
+      {
+        "studlab": "56",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.00413603530794447,
+        "seTE": 0.23287861601355614,
+        "covariate": 1994
+      },
+      {
+        "studlab": "57",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.055503024488180626,
+        "seTE": 0.12999909736881901,
+        "covariate": 1997
+      },
+      {
+        "studlab": "58",
+        "treat1": "Face-to-face CBT",
+        "treat2": "Other face-to-face",
+        "TE": -0.14660347419187539,
+        "seTE": 0.54179393671068277,
+        "covariate": 1992
+      },
+      {
+        "studlab": "58",
+        "treat1": "Face-to-face CBT",
+        "treat2": "UC",
+        "TE": 0.27827971977339055,
+        "seTE": 0.5284763724059014,
+        "covariate": 1992
+      },
+      {
+        "studlab": "58",
+        "treat1": "Other face-to-face",
+        "treat2": "UC",
+        "TE": 0.42488319396526592,
+        "seTE": 0.53455271614204869,
+        "covariate": 1992
+      },
+      {
+        "studlab": "58",
+        "treat1": "TCA",
+        "treat2": "Face-to-face CBT",
+        "TE": -0.74069972080902735,
+        "seTE": 0.52325211007390637,
+        "covariate": 1992
+      },
+      {
+        "studlab": "58",
+        "treat1": "TCA",
+        "treat2": "Other face-to-face",
+        "TE": -0.88730319500090282,
+        "seTE": 0.52938842152084908,
+        "covariate": 1992
+      },
+      {
+        "studlab": "58",
+        "treat1": "TCA",
+        "treat2": "UC",
+        "TE": -0.46242000103563685,
+        "seTE": 0.51575062498767543,
+        "covariate": 1992
+      },
+      {
+        "studlab": "59",
+        "treat1": "Face-to-face CBT",
+        "treat2": "UC",
+        "TE": 0.27443684570176036,
+        "seTE": 0.7433919416750282,
+        "covariate": 1997
+      },
+      {
+        "studlab": "61",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 0.074690892601589218,
+        "seTE": 0.38655245364995344,
+        "covariate": 2005
+      },
+      {
+        "studlab": "61",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": -0.12348105677102116,
+        "seTE": 0.38962000950124698,
+        "covariate": 2005
+      },
+      {
+        "studlab": "61",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": -0.048790164169432056,
+        "seTE": 0.391375271542037,
+        "covariate": 2005
+      },
+      {
+        "studlab": "64",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": -0.81310649563892434,
+        "seTE": 0.26392452011133577,
+        "covariate": 2000
+      },
+      {
+        "studlab": "65",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 1.9459101490553132,
+        "seTE": 0.43424811867344754,
+        "covariate": 1991
+      },
+      {
+        "studlab": "66",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 1.0479685558493548,
+        "seTE": 0.66341196862540863,
+        "covariate": 1993
+      },
+      {
+        "studlab": "67",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": 0.131028262406404,
+        "seTE": 0.33409270228964427,
+        "covariate": 1999
+      },
+      {
+        "studlab": "68",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 1.3862943611198906,
+        "seTE": 0.71589105316381763,
+        "covariate": 1989
+      },
+      {
+        "studlab": "70",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": -0.17869178874337599,
+        "seTE": 0.42300449917714905,
+        "covariate": 2002
+      },
+      {
+        "studlab": "71",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 0.84648120048064768,
+        "seTE": 0.42720838334602057,
+        "covariate": 1995
+      },
+      {
+        "studlab": "72",
+        "treat1": "TCA",
+        "treat2": "Hypericum",
+        "TE": 0.12028616587450203,
+        "seTE": 0.31200566582264211,
+        "covariate": 1997
+      },
+      {
+        "studlab": "73",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 0.29515036705930681,
+        "seTE": 0.3806905635874635,
+        "covariate": 1993
+      },
+      {
+        "studlab": "74",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 0.47778576968779052,
+        "seTE": 0.36638867673324299,
+        "covariate": 1998
+      },
+      {
+        "studlab": "76",
+        "treat1": "SSRI",
+        "treat2": "SNRI",
+        "TE": -0.089612158689687166,
+        "seTE": 0.2784251131196257,
+        "covariate": 2004
+      },
+      {
+        "studlab": "78",
+        "treat1": "Remote CBT",
+        "treat2": "UC",
+        "TE": 0.92606975064768948,
+        "seTE": 0.2560730372624121,
+        "covariate": 2009
+      },
+      {
+        "studlab": "79",
+        "treat1": "Other face-to-face",
+        "treat2": "UC",
+        "TE": 0.2736958304770411,
+        "seTE": 0.35722692660347249,
+        "covariate": 2005
+      },
+      {
+        "studlab": "82",
+        "treat1": "Face-to-face interpsy",
+        "treat2": "Face-to-face interpsy + SSRI",
+        "TE": -0.55407897339847245,
+        "seTE": 0.18708733479131212,
+        "covariate": 2002
+      },
+      {
+        "studlab": "82",
+        "treat1": "SSRI",
+        "treat2": "Face-to-face interpsy",
+        "TE": 0.62204672947017869,
+        "seTE": 0.19047448517694193,
+        "covariate": 2002
+      },
+      {
+        "studlab": "82",
+        "treat1": "SSRI",
+        "treat2": "Face-to-face interpsy + SSRI",
+        "TE": 0.067967756071706117,
+        "seTE": 0.18350013974669172,
+        "covariate": 2002
+      },
+      {
+        "studlab": "83",
+        "treat1": "Low-dose SARI",
+        "treat2": "NaSSa",
+        "TE": 0.52344408772520223,
+        "seTE": 0.3906955524599432,
+        "covariate": 1988
+      },
+      {
+        "studlab": "83",
+        "treat1": "TCA",
+        "treat2": "Low-dose SARI",
+        "TE": 0.81839851082385473,
+        "seTE": 0.31160118991360003,
+        "covariate": 1988
+      },
+      {
+        "studlab": "83",
+        "treat1": "TCA",
+        "treat2": "NaSSa",
+        "TE": 1.3418425985490567,
+        "seTE": 0.42215935452128139,
+        "covariate": 1988
+      },
+      {
+        "studlab": "84",
+        "treat1": "Other face-to-face",
+        "treat2": "UC",
+        "TE": 0.70432048115807055,
+        "seTE": 0.34276224275170647,
+        "covariate": 2012
+      },
+      {
+        "studlab": "86",
+        "treat1": "No contact CBT",
+        "treat2": "UC",
+        "TE": 0.45202802470619047,
+        "seTE": 0.34813242363555919,
+        "covariate": 2009
+      },
+      {
+        "studlab": "88",
+        "treat1": "Low-dose SARI",
+        "treat2": "NaSSa",
+        "TE": 0.94677776505868172,
+        "seTE": 0.36801504858398804,
+        "covariate": 1984
+      },
+      {
+        "studlab": "90",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.58778666490211906,
+        "seTE": 0.44602892164275504,
+        "covariate": 1999
+      },
+      {
+        "studlab": "91",
+        "treat1": "TCA",
+        "treat2": "rMAO-A",
+        "TE": 0.309413088507207,
+        "seTE": 0.35197113557744453,
+        "covariate": 1994
+      },
+      {
+        "studlab": "94",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.40232538810349661,
+        "seTE": 0.32226655683462108,
+        "covariate": 1985
+      },
+      {
+        "studlab": "95",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.35990248842959882,
+        "seTE": 0.34730386791080003,
+        "covariate": 1991
+      },
+      {
+        "studlab": "96",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.61553657785502136,
+        "seTE": 0.53069379867461941,
+        "covariate": 1986
+      },
+      {
+        "studlab": "100",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.3820348562997784,
+        "seTE": 0.26205748958645797,
+        "covariate": 1999
+      },
+      {
+        "studlab": "103",
+        "treat1": "Face-to-face CBT",
+        "treat2": "Other face-to-face",
+        "TE": -0.039295903949963247,
+        "seTE": 0.3529747441491094,
+        "covariate": 2000
+      },
+      {
+        "studlab": "104",
+        "treat1": "Face-to-face CBT",
+        "treat2": "Other face-to-face",
+        "TE": -0.065457216654643671,
+        "seTE": 0.3512138360675392,
+        "covariate": 2000
+      },
+      {
+        "studlab": "104",
+        "treat1": "Face-to-face CBT",
+        "treat2": "UC",
+        "TE": 0.55338523818478658,
+        "seTE": 0.36033581175509266,
+        "covariate": 2000
+      },
+      {
+        "studlab": "104",
+        "treat1": "Other face-to-face",
+        "treat2": "UC",
+        "TE": 0.61884245483943034,
+        "seTE": 0.35485254487709483,
+        "covariate": 2000
+      },
+      {
+        "studlab": "105",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.06782259633876106,
+        "seTE": 0.22345945795086633,
+        "covariate": 1998
+      },
+      {
+        "studlab": "107",
+        "treat1": "Face-to-face CBT",
+        "treat2": "UC",
+        "TE": 0.72391883922669897,
+        "seTE": 0.61852708718030902,
+        "covariate": 2008
+      },
+      {
+        "studlab": "110",
+        "treat1": "Remote CBT",
+        "treat2": "UC",
+        "TE": 0.46859286014271778,
+        "seTE": 0.20436569603050553,
+        "covariate": 2004
+      },
+      {
+        "studlab": "112",
+        "treat1": "SSRI",
+        "treat2": "SNRI",
+        "TE": -0.3442419880867571,
+        "seTE": 0.22537614143326895,
+        "covariate": 1998
+      },
+      {
+        "studlab": "113",
+        "treat1": "TCA",
+        "treat2": "Low-dose SARI",
+        "TE": -0.070530150805837868,
+        "seTE": 0.26560306224518371,
+        "covariate": 1990
+      },
+      {
+        "studlab": "114",
+        "treat1": "Low-dose SARI",
+        "treat2": "NaSSa",
+        "TE": 0,
+        "seTE": 0.73029674334022143,
+        "covariate": 1988
+      },
+      {
+        "studlab": "115",
+        "treat1": "Remote CBT",
+        "treat2": "UC",
+        "TE": 1.0183123462664667,
+        "seTE": 0.43530409701835016,
+        "covariate": 2011
+      },
+      {
+        "studlab": "116",
+        "treat1": "SSRI",
+        "treat2": "NaSSa",
+        "TE": 0.80647586586694853,
+        "seTE": 0.75875838427940001,
+        "covariate": 1991
+      },
+      {
+        "studlab": "117",
+        "treat1": "SSRI",
+        "treat2": "Face-to-face CBT + SSRI",
+        "TE": -2.890371757896165,
+        "seTE": 0.92195444572928875,
+        "covariate": 2010
+      },
+      {
+        "studlab": "118",
+        "treat1": "Face-to-face PST",
+        "treat2": "UC",
+        "TE": 0.039220713153281329,
+        "seTE": 0.33944713723105546,
+        "covariate": 2008
+      },
+      {
+        "studlab": "120",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.022431231676731597,
+        "seTE": 0.2596212743842144,
+        "covariate": 2005
+      },
+      {
+        "studlab": "121",
+        "treat1": "Low-dose SARI",
+        "treat2": "NaSSa",
+        "TE": 1.0340737675305385,
+        "seTE": 0.45409657970932099,
+        "covariate": 1982
+      },
+      {
+        "studlab": "123",
+        "treat1": "SSRI",
+        "treat2": "NaSSa",
+        "TE": -0.4703360208060503,
+        "seTE": 0.28780825461461079,
+        "covariate": 2003
+      },
+      {
+        "studlab": "124",
+        "treat1": "SSRI",
+        "treat2": "Face-to-face psychodyn",
+        "TE": 0.10536051565782635,
+        "seTE": 0.57975090436420285,
+        "covariate": 2008
+      },
+      {
+        "studlab": "125",
+        "treat1": "No contact CBT",
+        "treat2": "UC",
+        "TE": 0.35222059358935215,
+        "seTE": 0.84409715080670655,
+        "covariate": 2008
+      },
+      {
+        "studlab": "126",
+        "treat1": "Face-to-face CBT",
+        "treat2": "UC",
+        "TE": 0.31193905009734096,
+        "seTE": 0.38747264938522907,
+        "covariate": 2009
+      },
+      {
+        "studlab": "127",
+        "treat1": "Other face-to-face",
+        "treat2": "UC",
+        "TE": 0.21130909366720696,
+        "seTE": 0.43790414173454972,
+        "covariate": 1984
+      },
+      {
+        "studlab": "128",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.18005140825941549,
+        "seTE": 0.4000473456828314,
+        "covariate": 2006
+      },
+      {
+        "studlab": "131",
+        "treat1": "SSRI",
+        "treat2": "SNRI",
+        "TE": -0.24662960987595522,
+        "seTE": 0.10772550183648986,
+        "covariate": 2011
+      },
+      {
+        "studlab": "132",
+        "treat1": "TCA",
+        "treat2": "SNRI",
+        "TE": 0.17662353567931685,
+        "seTE": 0.42787100050551813,
+        "covariate": 2004
+      },
+      {
+        "studlab": "134",
+        "treat1": "Face-to-face CBT",
+        "treat2": "Remote CBT",
+        "TE": 0.18480063217121837,
+        "seTE": 0.22267537020758602,
+        "covariate": 2012
+      },
+      {
+        "studlab": "135",
+        "treat1": "SSRI",
+        "treat2": "NRI",
+        "TE": 0.1689627283005414,
+        "seTE": 0.16887778312824775,
+        "covariate": 2012
+      },
+      {
+        "studlab": "200",
+        "treat1": "No contact CBT",
+        "treat2": "UC",
+        "TE": 0.40563217852873507,
+        "seTE": 0.26849895585783329,
+        "covariate": 2011
+      },
+      {
+        "studlab": "201",
+        "treat1": "No contact CBT",
+        "treat2": "UC",
+        "TE": 0.42674250655544926,
+        "seTE": 0.31030787224610107,
+        "covariate": 2011
+      },
+      {
+        "studlab": "202",
+        "treat1": "Self-help CBT",
+        "treat2": "UC",
+        "TE": 0.099467746690675471,
+        "seTE": 0.30829004720634512,
+        "covariate": 2011
+      },
+      {
+        "studlab": "204",
+        "treat1": "Self-help CBT",
+        "treat2": "UC",
+        "TE": 0.70228894051803981,
+        "seTE": 0.28662789075743222,
+        "covariate": 2013
+      },
+      {
+        "studlab": "205",
+        "treat1": "Self-help CBT",
+        "treat2": "UC",
+        "TE": 0.93609335917033476,
+        "seTE": 0.5109583460249465,
+        "covariate": 2012
+      },
+      {
+        "studlab": "206",
+        "treat1": "Other face-to-face",
+        "treat2": "UC",
+        "TE": 0.34979099145158571,
+        "seTE": 0.2397122519597947,
+        "covariate": 2013
+      }
+    ],
+    "treatments": ["Face-to-face CBT", "Face-to-face CBT + SSRI", "Face-to-face PST", "Face-to-face PST + SSRI", "Face-to-face interpsy", "Face-to-face interpsy + SSRI", "Face-to-face psychodyn", "Hypericum", "Ind drug", "Low-dose SARI", "NRI", "NaSSa", "No contact CBT", "Other face-to-face", "Placebo", "Remote CBT", "SNRI", "SSRI", "Self-help CBT", "TCA", "UC", "rMAO-A"],
+    "supplied_rows": 124,
+    "used_rows": 124
+  },
+  {
+    "id": "linde2016.metadat",
+    "source": "metadat::dat.linde2016",
+    "sm": "OR",
+    "covariate_name": "year",
+    "rows": [
+      {
+        "studlab": "1",
+        "treat1": "SNRI",
+        "treat2": "Placebo",
+        "TE": 0.664976303593249,
+        "seTE": 0.35884514943056045,
+        "covariate": 1997
+      },
+      {
+        "studlab": "1",
+        "treat1": "SNRI",
+        "treat2": "TCA",
+        "TE": 0.57024904423679146,
+        "seTE": 0.36206618724905365,
+        "covariate": 1997
+      },
+      {
+        "studlab": "1",
+        "treat1": "Placebo",
+        "treat2": "TCA",
+        "TE": -0.094727259356457622,
+        "seTE": 0.33973124786287118,
+        "covariate": 1997
+      },
+      {
+        "studlab": "2",
+        "treat1": "Face-to-face CBT",
+        "treat2": "UC",
+        "TE": 0.46623714645025865,
+        "seTE": 0.41196333476409769,
+        "covariate": 2006
+      },
+      {
+        "studlab": "4",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.91629073187415511,
+        "seTE": 0.55527770829858936,
+        "covariate": 1971
+      },
+      {
+        "studlab": "5",
+        "treat1": "Ind drug",
+        "treat2": "Other face-to-face",
+        "TE": 0.28387978650204243,
+        "seTE": 0.41188957561380735,
+        "covariate": 2000
+      },
+      {
+        "studlab": "6",
+        "treat1": "Self-help CBT",
+        "treat2": "UC",
+        "TE": 0.54493333975535974,
+        "seTE": 0.27441066002894521,
+        "covariate": 2004
+      },
+      {
+        "studlab": "7",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.45953232937844013,
+        "seTE": 0.51084724945985738,
+        "covariate": 2002
+      },
+      {
+        "studlab": "9",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.0038887394745728112,
+        "seTE": 0.20627922174924213,
+        "covariate": 1996
+      },
+      {
+        "studlab": "11",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.44219711737689432,
+        "seTE": 0.28600980033603213,
+        "covariate": 1994
+      },
+      {
+        "studlab": "11",
+        "treat1": "SSRI",
+        "treat2": "TCA",
+        "TE": 0.24334625863172918,
+        "seTE": 0.27912033832257033,
+        "covariate": 1994
+      },
+      {
+        "studlab": "11",
+        "treat1": "Placebo",
+        "treat2": "TCA",
+        "TE": -0.19885085874516517,
+        "seTE": 0.2808797654209908,
+        "covariate": 1994
+      },
+      {
+        "studlab": "12",
+        "treat1": "Face-to-face interpsy",
+        "treat2": "UC",
+        "TE": -0.062723258473355997,
+        "seTE": 0.39342168590584869,
+        "covariate": 2006
+      },
+      {
+        "studlab": "16",
+        "treat1": "Face-to-face PST",
+        "treat2": "Face-to-face PST + SSRI",
+        "TE": -0.23767165187711958,
+        "seTE": 0.40828658588071609,
+        "covariate": 2000
+      },
+      {
+        "studlab": "16",
+        "treat1": "Face-to-face PST",
+        "treat2": "SSRI",
+        "TE": -0.64313675998528386,
+        "seTE": 0.41836738585059979,
+        "covariate": 2000
+      },
+      {
+        "studlab": "16",
+        "treat1": "Face-to-face PST + SSRI",
+        "treat2": "SSRI",
+        "TE": -0.40546510810816444,
+        "seTE": 0.49159604012508751,
+        "covariate": 2000
+      },
+      {
+        "studlab": "17",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 1.0805937831654315,
+        "seTE": 0.2922698703054144,
+        "covariate": 1996
+      },
+      {
+        "studlab": "18",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.53710076556778796,
+        "seTE": 0.34803732115601221,
+        "covariate": 1996
+      },
+      {
+        "studlab": "20",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.0085837436913914419,
+        "seTE": 0.3894200826690013,
+        "covariate": 1994
+      },
+      {
+        "studlab": "22",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.042559614418795903,
+        "seTE": 0.35010350436423221,
+        "covariate": 1996
+      },
+      {
+        "studlab": "23",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.23122127848804394,
+        "seTE": 0.21933387866861362,
+        "covariate": 1999
+      },
+      {
+        "studlab": "24",
+        "treat1": "Face-to-face PST",
+        "treat2": "Placebo",
+        "TE": 1.3938415667552735,
+        "seTE": 0.5497916228778118,
+        "covariate": 1995
+      },
+      {
+        "studlab": "24",
+        "treat1": "Face-to-face PST",
+        "treat2": "TCA",
+        "TE": 0.48200518523049879,
+        "seTE": 0.52221388005598435,
+        "covariate": 1995
+      },
+      {
+        "studlab": "24",
+        "treat1": "Placebo",
+        "treat2": "TCA",
+        "TE": -0.91183638152477475,
+        "seTE": 0.53656017872818829,
+        "covariate": 1995
+      },
+      {
+        "studlab": "26",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.41225037110998125,
+        "seTE": 0.19776648395036506,
+        "covariate": 2003
+      },
+      {
+        "studlab": "29",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.89501333342687006,
+        "seTE": 0.41014994428480761,
+        "covariate": 1989
+      },
+      {
+        "studlab": "30",
+        "treat1": "NaSSa",
+        "treat2": "rMAO-A",
+        "TE": 0.068992871486951421,
+        "seTE": 0.39758843539383398,
+        "covariate": 1989
+      },
+      {
+        "studlab": "31",
+        "treat1": "TCA",
+        "treat2": "Placebo",
+        "TE": 0.67951905305858995,
+        "seTE": 0.32366313940501396,
+        "covariate": 1988
+      },
+      {
+        "studlab": "33",
+        "treat1": "TCA",
+        "treat2": "rMAO-A",
+        "TE": 0.54376977948534477,
+        "seTE": 0.22444331274947474,
+        "covariate": 1993
+      },
+      {
+        "studlab": "34",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.23069075694959271,
+        "seTE": 0.34123342208544444,
+        "covariate": 1996
+      },
+      {
+        "studlab": "35",
+        "treat1": "Face-to-face CBT",
+        "treat2": "UC",
+        "TE": 0.68024377572403749,
+        "seTE": 0.63712432533015562,
+        "covariate": 1984
+      },
+      {
+        "studlab": "37",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.16853941727935787,
+        "seTE": 0.44613206164220115,
+        "covariate": 1992
+      },
+      {
+        "studlab": "39",
+        "treat1": "NaSSa",
+        "treat2": "Placebo",
+        "TE": 0.30318625898774626,
+        "seTE": 0.55700665189601661,
+        "covariate": 1984
+      },
+      {
+        "studlab": "41",
+        "treat1": "SSRI",
+        "treat2": "SNRI",
+        "TE": 0.41366187531234294,
+        "seTE": 0.2180590760436234,
+        "covariate": 1997
+      },
+      {
+        "studlab": "43",
+        "treat1": "Face-to-face interpsy",
+        "treat2": "TCA",
+        "TE": -0.34927382845842181,
+        "seTE": 0.29605076905140343,
+        "covariate": 1996
+      },
+      {
+        "studlab": "43",
+        "treat1": "Face-to-face interpsy",
+        "treat2": "UC",
+        "TE": 0.43020699270465557,
+        "seTE": 0.30084546996571437,
+        "covariate": 1996
+      },
+      {
+        "studlab": "43",
+        "treat1": "UC",
+        "treat2": "TCA",
+        "TE": -0.77948082116307749,
+        "seTE": 0.30272500185455808,
+        "covariate": 1996
+      },
+      {
+        "studlab": "46",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": 0.16982139402972324,
+        "seTE": 0.26226257479420823,
+        "covariate": 2005
+      },
+      {
+        "studlab": "48",
+        "treat1": "SSRI",
+        "treat2": "Placebo",
+        "TE": 0.48842468707682407,
+        "seTE": 0.2069335911995063,
+        "covariate": 2002
+      },
+      {
+        "studlab": "49",
+        "treat1": "Face-to-face PST",
+        "treat2": "Placebo",
+        "TE": 0.31040728513773996,
+        "seTE": 0.25381837701694737,
+        "covariate": 2000
+      },
+      {
+        "studlab": "49",
+        "treat1": "Face-to-face PST",
+        "treat2": "SSRI",
+        "TE": -0.25364271804049721,
+        "seTE": 0.24599259310229868,
+        "covariate": 2000
+      },
+      {
+        "studlab": "49",
+        "treat1": "Placebo",
+        "treat2": "SSRI",
+        "TE": -0.56405000317823728,
+        "seTE": 0.25143343444674077,
+        "covariate": 2000
+      },
+      {
+        "studlab": "50",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 0.60595753456191037,
+        "seTE": 0.25103235786303796,
+        "covariate": 2006
+      },
+      {
+        "studlab": "50",
+        "treat1": "Hypericum",
+        "treat2": "SSRI",
+        "TE": -0.068992871486951435,
+        "seTE": 0.25038535022703817,
+        "covariate": 2006
+      },
+      {
+        "studlab": "50",
+        "treat1": "Placebo",
+        "treat2": "SSRI",
+        "TE": -0.67495040604886192,
+        "seTE": 0.25339242467909839,
+        "covariate": 2006
+      },
+      {
+        "studlab": "52",
+        "treat1": "TCA",
+        "treat2": "rMAO-A",
+        "TE": 0.71009673887371849,
+        "seTE": 0.56416867058932307,
+        "covariate": 1995
+      },
+      {
+        "studlab": "53",
+        "treat1": "NaSSa",
+        "treat2": "Placebo",
+        "TE": 0.28879752153564658,
+        "seTE": 0.25377387283093844,
+        "covariate": 1999
+      },
+      {
+        "studlab": "53",
+        "treat1": "NaSSa",
+        "treat2": "SSRI",
+        "TE": -0.28382850313579089,
+        "seTE": 0.25997808578533133,
+        "covariate": 1999
+      },
+      {
+        "studlab": "53",
+        "treat1": "Placebo",
+        "treat2": "SSRI",
+        "TE": -0.57262602467143753,
+        "seTE": 0.25594192141324157,
+        "covariate": 1999
+      },
+      {
+        "studlab": "55",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 0.45261188653386641,
+        "seTE": 0.36949904228078945,
+        "covariate": 1999
+      },
+      {
+        "studlab": "55",
+        "treat1": "Hypericum",
+        "treat2": "TCA",
+        "TE": 0.36992017068875299,
+        "seTE": 0.29287700892335289,
+        "covariate": 1999
+      },
+      {
+        "studlab": "55",
+        "treat1": "Placebo",
+        "treat2": "TCA",
+        "TE": -0.082691715845113409,
+        "seTE": 0.35961650193221045,
+        "covariate": 1999
+      },
+      {
+        "studlab": "56",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.00413603530794447,
+        "seTE": 0.23287861601355614,
+        "covariate": 1994
+      },
+      {
+        "studlab": "57",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.055503024488180626,
+        "seTE": 0.12999909736881901,
+        "covariate": 1997
+      },
+      {
+        "studlab": "58",
+        "treat1": "Face-to-face CBT",
+        "treat2": "Other face-to-face",
+        "TE": -0.14660347419187539,
+        "seTE": 0.54179393671068277,
+        "covariate": 1992
+      },
+      {
+        "studlab": "58",
+        "treat1": "Face-to-face CBT",
+        "treat2": "TCA",
+        "TE": 0.74069972080902735,
+        "seTE": 0.52325211007390637,
+        "covariate": 1992
+      },
+      {
+        "studlab": "58",
+        "treat1": "Face-to-face CBT",
+        "treat2": "UC",
+        "TE": 0.27827971977339055,
+        "seTE": 0.5284763724059014,
+        "covariate": 1992
+      },
+      {
+        "studlab": "58",
+        "treat1": "Other face-to-face",
+        "treat2": "TCA",
+        "TE": 0.88730319500090271,
+        "seTE": 0.52938842152084908,
+        "covariate": 1992
+      },
+      {
+        "studlab": "58",
+        "treat1": "Other face-to-face",
+        "treat2": "UC",
+        "TE": 0.42488319396526592,
+        "seTE": 0.53455271614204869,
+        "covariate": 1992
+      },
+      {
+        "studlab": "58",
+        "treat1": "UC",
+        "treat2": "TCA",
+        "TE": 0.46242000103563674,
+        "seTE": 0.51575062498767543,
+        "covariate": 1992
+      },
+      {
+        "studlab": "59",
+        "treat1": "Face-to-face CBT",
+        "treat2": "UC",
+        "TE": 0.27443684570176036,
+        "seTE": 0.7433919416750282,
+        "covariate": 1997
+      },
+      {
+        "studlab": "61",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 0.074690892601589218,
+        "seTE": 0.38655245364995344,
+        "covariate": 2005
+      },
+      {
+        "studlab": "61",
+        "treat1": "Hypericum",
+        "treat2": "SSRI",
+        "TE": 0.1234810567710212,
+        "seTE": 0.38962000950124698,
+        "covariate": 2005
+      },
+      {
+        "studlab": "61",
+        "treat1": "Placebo",
+        "treat2": "SSRI",
+        "TE": 0.048790164169432049,
+        "seTE": 0.391375271542037,
+        "covariate": 2005
+      },
+      {
+        "studlab": "64",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": -0.81310649563892434,
+        "seTE": 0.26392452011133577,
+        "covariate": 2000
+      },
+      {
+        "studlab": "65",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 1.9459101490553132,
+        "seTE": 0.43424811867344754,
+        "covariate": 1991
+      },
+      {
+        "studlab": "66",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 1.0479685558493548,
+        "seTE": 0.66341196862540863,
+        "covariate": 1993
+      },
+      {
+        "studlab": "67",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": 0.131028262406404,
+        "seTE": 0.33409270228964427,
+        "covariate": 1999
+      },
+      {
+        "studlab": "68",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 1.3862943611198906,
+        "seTE": 0.71589105316381763,
+        "covariate": 1989
+      },
+      {
+        "studlab": "70",
+        "treat1": "SSRI",
+        "treat2": "Hypericum",
+        "TE": -0.17869178874337599,
+        "seTE": 0.42300449917714905,
+        "covariate": 2002
+      },
+      {
+        "studlab": "71",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 0.84648120048064768,
+        "seTE": 0.42720838334602057,
+        "covariate": 1995
+      },
+      {
+        "studlab": "72",
+        "treat1": "TCA",
+        "treat2": "Hypericum",
+        "TE": 0.12028616587450203,
+        "seTE": 0.31200566582264211,
+        "covariate": 1997
+      },
+      {
+        "studlab": "73",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 0.29515036705930681,
+        "seTE": 0.3806905635874635,
+        "covariate": 1993
+      },
+      {
+        "studlab": "74",
+        "treat1": "Hypericum",
+        "treat2": "Placebo",
+        "TE": 0.47778576968779052,
+        "seTE": 0.36638867673324299,
+        "covariate": 1998
+      },
+      {
+        "studlab": "76",
+        "treat1": "SSRI",
+        "treat2": "SNRI",
+        "TE": -0.089612158689687166,
+        "seTE": 0.2784251131196257,
+        "covariate": 2004
+      },
+      {
+        "studlab": "78",
+        "treat1": "Remote CBT",
+        "treat2": "UC",
+        "TE": 0.92606975064768948,
+        "seTE": 0.2560730372624121,
+        "covariate": 2009
+      },
+      {
+        "studlab": "79",
+        "treat1": "Other face-to-face",
+        "treat2": "UC",
+        "TE": 0.2736958304770411,
+        "seTE": 0.35722692660347249,
+        "covariate": 2005
+      },
+      {
+        "studlab": "82",
+        "treat1": "Face-to-face interpsy",
+        "treat2": "Face-to-face interpsy + SSRI",
+        "TE": -0.55407897339847245,
+        "seTE": 0.18708733479131212,
+        "covariate": 2002
+      },
+      {
+        "studlab": "82",
+        "treat1": "Face-to-face interpsy",
+        "treat2": "SSRI",
+        "TE": -0.62204672947017881,
+        "seTE": 0.19047448517694193,
+        "covariate": 2002
+      },
+      {
+        "studlab": "82",
+        "treat1": "Face-to-face interpsy + SSRI",
+        "treat2": "SSRI",
+        "TE": -0.067967756071706201,
+        "seTE": 0.18350013974669172,
+        "covariate": 2002
+      },
+      {
+        "studlab": "83",
+        "treat1": "Low-dose SARI",
+        "treat2": "NaSSa",
+        "TE": 0.52344408772520223,
+        "seTE": 0.3906955524599432,
+        "covariate": 1988
+      },
+      {
+        "studlab": "83",
+        "treat1": "Low-dose SARI",
+        "treat2": "TCA",
+        "TE": -0.81839851082385451,
+        "seTE": 0.31160118991360003,
+        "covariate": 1988
+      },
+      {
+        "studlab": "83",
+        "treat1": "NaSSa",
+        "treat2": "TCA",
+        "TE": -1.3418425985490567,
+        "seTE": 0.42215935452128139,
+        "covariate": 1988
+      },
+      {
+        "studlab": "84",
+        "treat1": "Other face-to-face",
+        "treat2": "UC",
+        "TE": 0.70432048115807055,
+        "seTE": 0.34276224275170647,
+        "covariate": 2012
+      },
+      {
+        "studlab": "86",
+        "treat1": "No contact CBT",
+        "treat2": "UC",
+        "TE": 0.45202802470619047,
+        "seTE": 0.34813242363555919,
+        "covariate": 2009
+      },
+      {
+        "studlab": "88",
+        "treat1": "Low-dose SARI",
+        "treat2": "NaSSa",
+        "TE": 0.94677776505868172,
+        "seTE": 0.36801504858398804,
+        "covariate": 1984
+      },
+      {
+        "studlab": "90",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.58778666490211906,
+        "seTE": 0.44602892164275504,
+        "covariate": 1999
+      },
+      {
+        "studlab": "91",
+        "treat1": "TCA",
+        "treat2": "rMAO-A",
+        "TE": 0.309413088507207,
+        "seTE": 0.35197113557744453,
+        "covariate": 1994
+      },
+      {
+        "studlab": "94",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.40232538810349661,
+        "seTE": 0.32226655683462108,
+        "covariate": 1985
+      },
+      {
+        "studlab": "95",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.35990248842959882,
+        "seTE": 0.34730386791080003,
+        "covariate": 1991
+      },
+      {
+        "studlab": "96",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.61553657785502136,
+        "seTE": 0.53069379867461941,
+        "covariate": 1986
+      },
+      {
+        "studlab": "100",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.3820348562997784,
+        "seTE": 0.26205748958645797,
+        "covariate": 1999
+      },
+      {
+        "studlab": "103",
+        "treat1": "Face-to-face CBT",
+        "treat2": "Other face-to-face",
+        "TE": -0.039295903949963247,
+        "seTE": 0.3529747441491094,
+        "covariate": 2000
+      },
+      {
+        "studlab": "104",
+        "treat1": "Face-to-face CBT",
+        "treat2": "Other face-to-face",
+        "TE": -0.065457216654643671,
+        "seTE": 0.3512138360675392,
+        "covariate": 2000
+      },
+      {
+        "studlab": "104",
+        "treat1": "Face-to-face CBT",
+        "treat2": "UC",
+        "TE": 0.55338523818478658,
+        "seTE": 0.36033581175509266,
+        "covariate": 2000
+      },
+      {
+        "studlab": "104",
+        "treat1": "Other face-to-face",
+        "treat2": "UC",
+        "TE": 0.61884245483943034,
+        "seTE": 0.35485254487709483,
+        "covariate": 2000
+      },
+      {
+        "studlab": "105",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": -0.06782259633876106,
+        "seTE": 0.22345945795086633,
+        "covariate": 1998
+      },
+      {
+        "studlab": "107",
+        "treat1": "Face-to-face CBT",
+        "treat2": "UC",
+        "TE": 0.72391883922669897,
+        "seTE": 0.61852708718030902,
+        "covariate": 2008
+      },
+      {
+        "studlab": "110",
+        "treat1": "Remote CBT",
+        "treat2": "UC",
+        "TE": 0.46859286014271778,
+        "seTE": 0.20436569603050553,
+        "covariate": 2004
+      },
+      {
+        "studlab": "112",
+        "treat1": "SSRI",
+        "treat2": "SNRI",
+        "TE": -0.3442419880867571,
+        "seTE": 0.22537614143326895,
+        "covariate": 1998
+      },
+      {
+        "studlab": "113",
+        "treat1": "TCA",
+        "treat2": "Low-dose SARI",
+        "TE": -0.070530150805837868,
+        "seTE": 0.26560306224518371,
+        "covariate": 1990
+      },
+      {
+        "studlab": "114",
+        "treat1": "Low-dose SARI",
+        "treat2": "NaSSa",
+        "TE": 0,
+        "seTE": 0.73029674334022143,
+        "covariate": 1988
+      },
+      {
+        "studlab": "115",
+        "treat1": "Remote CBT",
+        "treat2": "UC",
+        "TE": 1.0183123462664667,
+        "seTE": 0.43530409701835016,
+        "covariate": 2011
+      },
+      {
+        "studlab": "116",
+        "treat1": "SSRI",
+        "treat2": "NaSSa",
+        "TE": 0.80647586586694853,
+        "seTE": 0.75875838427940001,
+        "covariate": 1991
+      },
+      {
+        "studlab": "117",
+        "treat1": "SSRI",
+        "treat2": "Face-to-face CBT + SSRI",
+        "TE": -2.890371757896165,
+        "seTE": 0.92195444572928875,
+        "covariate": 2010
+      },
+      {
+        "studlab": "118",
+        "treat1": "Face-to-face PST",
+        "treat2": "UC",
+        "TE": 0.039220713153281329,
+        "seTE": 0.33944713723105546,
+        "covariate": 2008
+      },
+      {
+        "studlab": "120",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.022431231676731597,
+        "seTE": 0.2596212743842144,
+        "covariate": 2005
+      },
+      {
+        "studlab": "121",
+        "treat1": "Low-dose SARI",
+        "treat2": "NaSSa",
+        "TE": 1.0340737675305385,
+        "seTE": 0.45409657970932099,
+        "covariate": 1982
+      },
+      {
+        "studlab": "123",
+        "treat1": "SSRI",
+        "treat2": "NaSSa",
+        "TE": -0.4703360208060503,
+        "seTE": 0.28780825461461079,
+        "covariate": 2003
+      },
+      {
+        "studlab": "124",
+        "treat1": "SSRI",
+        "treat2": "Face-to-face psychodyn",
+        "TE": 0.10536051565782635,
+        "seTE": 0.57975090436420285,
+        "covariate": 2008
+      },
+      {
+        "studlab": "125",
+        "treat1": "No contact CBT",
+        "treat2": "UC",
+        "TE": 0.35222059358935215,
+        "seTE": 0.84409715080670655,
+        "covariate": 2008
+      },
+      {
+        "studlab": "126",
+        "treat1": "Face-to-face CBT",
+        "treat2": "UC",
+        "TE": 0.31193905009734096,
+        "seTE": 0.38747264938522907,
+        "covariate": 2009
+      },
+      {
+        "studlab": "127",
+        "treat1": "Other face-to-face",
+        "treat2": "UC",
+        "TE": 0.21130909366720696,
+        "seTE": 0.43790414173454972,
+        "covariate": 1984
+      },
+      {
+        "studlab": "128",
+        "treat1": "TCA",
+        "treat2": "SSRI",
+        "TE": 0.18005140825941549,
+        "seTE": 0.4000473456828314,
+        "covariate": 2006
+      },
+      {
+        "studlab": "131",
+        "treat1": "SSRI",
+        "treat2": "SNRI",
+        "TE": -0.24662960987595522,
+        "seTE": 0.10772550183648986,
+        "covariate": 2011
+      },
+      {
+        "studlab": "132",
+        "treat1": "TCA",
+        "treat2": "SNRI",
+        "TE": 0.17662353567931685,
+        "seTE": 0.42787100050551813,
+        "covariate": 2004
+      },
+      {
+        "studlab": "134",
+        "treat1": "Face-to-face CBT",
+        "treat2": "Remote CBT",
+        "TE": 0.18480063217121837,
+        "seTE": 0.22267537020758602,
+        "covariate": 2012
+      },
+      {
+        "studlab": "135",
+        "treat1": "SSRI",
+        "treat2": "NRI",
+        "TE": 0.1689627283005414,
+        "seTE": 0.16887778312824775,
+        "covariate": 2012
+      },
+      {
+        "studlab": "200",
+        "treat1": "No contact CBT",
+        "treat2": "UC",
+        "TE": 0.40563217852873507,
+        "seTE": 0.26849895585783329,
+        "covariate": 2011
+      },
+      {
+        "studlab": "201",
+        "treat1": "No contact CBT",
+        "treat2": "UC",
+        "TE": 0.42674250655544926,
+        "seTE": 0.31030787224610107,
+        "covariate": 2011
+      },
+      {
+        "studlab": "202",
+        "treat1": "Self-help CBT",
+        "treat2": "UC",
+        "TE": 0.099467746690675471,
+        "seTE": 0.30829004720634512,
+        "covariate": 2011
+      },
+      {
+        "studlab": "204",
+        "treat1": "Self-help CBT",
+        "treat2": "UC",
+        "TE": 0.70228894051803981,
+        "seTE": 0.28662789075743222,
+        "covariate": 2013
+      },
+      {
+        "studlab": "205",
+        "treat1": "Self-help CBT",
+        "treat2": "UC",
+        "TE": 0.93609335917033476,
+        "seTE": 0.5109583460249465,
+        "covariate": 2012
+      },
+      {
+        "studlab": "206",
+        "treat1": "Other face-to-face",
+        "treat2": "UC",
+        "TE": 0.34979099145158571,
+        "seTE": 0.2397122519597947,
+        "covariate": 2013
+      }
+    ],
+    "treatments": ["Face-to-face CBT", "Face-to-face CBT + SSRI", "Face-to-face PST", "Face-to-face PST + SSRI", "Face-to-face interpsy", "Face-to-face interpsy + SSRI", "Face-to-face psychodyn", "Hypericum", "Ind drug", "Low-dose SARI", "NRI", "NaSSa", "No contact CBT", "Other face-to-face", "Placebo", "Remote CBT", "SNRI", "SSRI", "Self-help CBT", "TCA", "UC", "rMAO-A"],
+    "supplied_rows": 201,
+    "used_rows": 124
+  },
+  {
+    "id": "smokingcessation.rob",
+    "source": "netmeta::smokingcessation; fictitious rob from netmetareg help",
+    "sm": "OR",
+    "covariate_name": "rob",
+    "rows": [
+      {
+        "studlab": "1",
+        "treat1": "A",
+        "treat2": "C",
+        "TE": -1.0512930269963257,
+        "seTE": 0.4132432314193959,
+        "covariate": 1
+      },
+      {
+        "studlab": "1",
+        "treat1": "A",
+        "treat2": "D",
+        "TE": -0.12852757493936071,
+        "seTE": 0.47598025053290882,
+        "covariate": 1
+      },
+      {
+        "studlab": "1",
+        "treat1": "C",
+        "treat2": "D",
+        "TE": 0.92276545205696503,
+        "seTE": 0.39979716034080803,
+        "covariate": 1
+      },
+      {
+        "studlab": "2",
+        "treat1": "B",
+        "treat2": "C",
+        "TE": -0.0012445552322047188,
+        "seTE": 0.45040695766577465,
+        "covariate": 2
+      },
+      {
+        "studlab": "2",
+        "treat1": "B",
+        "treat2": "D",
+        "TE": -0.22533328620090132,
+        "seTE": 0.38393934579002087,
+        "covariate": 2
+      },
+      {
+        "studlab": "2",
+        "treat1": "C",
+        "treat2": "D",
+        "TE": -0.22408873096869653,
+        "seTE": 0.37229950399183931,
+        "covariate": 2
+      },
+      {
+        "studlab": "3",
+        "treat1": "A",
+        "treat2": "C",
+        "TE": -2.2022892862067636,
+        "seTE": 0.14304386517036563,
+        "covariate": 1
+      },
+      {
+        "studlab": "4",
+        "treat1": "A",
+        "treat2": "C",
+        "TE": -0.87035363668712951,
+        "seTE": 0.79109325401170139,
+        "covariate": 2
+      },
+      {
+        "studlab": "5",
+        "treat1": "A",
+        "treat2": "C",
+        "TE": -0.41564852188627899,
+        "seTE": 0.1557328978729578,
+        "covariate": 1
+      },
+      {
+        "studlab": "6",
+        "treat1": "A",
+        "treat2": "C",
+        "TE": -2.7796837460903849,
+        "seTE": 1.4698402497753271,
+        "covariate": 2
+      },
+      {
+        "studlab": "7",
+        "treat1": "A",
+        "treat2": "C",
+        "TE": -2.7053932749294534,
+        "seTE": 0.62516081877730156,
+        "covariate": 1
+      },
+      {
+        "studlab": "8",
+        "treat1": "A",
+        "treat2": "C",
+        "TE": -2.4251874150863779,
+        "seTE": 1.042251229511417,
+        "covariate": 2
+      },
+      {
+        "studlab": "9",
+        "treat1": "A",
+        "treat2": "C",
+        "TE": -0.44361687407254063,
+        "seTE": 0.52197690853918843,
+        "covariate": 1
+      },
+      {
+        "studlab": "10",
+        "treat1": "A",
+        "treat2": "B",
+        "TE": 0.015964935731272351,
+        "seTE": 0.16991504587487571,
+        "covariate": 2
+      },
+      {
+        "studlab": "11",
+        "treat1": "A",
+        "treat2": "B",
+        "TE": -0.39350454364852422,
+        "seTE": 0.32657544615996315,
+        "covariate": 1
+      },
+      {
+        "studlab": "12",
+        "treat1": "A",
+        "treat2": "C",
+        "TE": -0.3904122683174131,
+        "seTE": 0.16801770795520132,
+        "covariate": 2
+      },
+      {
+        "studlab": "13",
+        "treat1": "A",
+        "treat2": "C",
+        "TE": -0.10633564981603257,
+        "seTE": 0.59559968233734173,
+        "covariate": 1
+      },
+      {
+        "studlab": "14",
+        "treat1": "A",
+        "treat2": "C",
+        "TE": -0.5833982870422344,
+        "seTE": 0.2983467282819241,
+        "covariate": 2
+      },
+      {
+        "studlab": "15",
+        "treat1": "A",
+        "treat2": "D",
+        "TE": -3.5225168299415985,
+        "seTE": 1.4969970499098337,
+        "covariate": 1
+      },
+      {
+        "studlab": "16",
+        "treat1": "A",
+        "treat2": "B",
+        "TE": -0.6795942141552419,
+        "seTE": 0.44111579647404986,
+        "covariate": 2
+      },
+      {
+        "studlab": "17",
+        "treat1": "A",
+        "treat2": "C",
+        "TE": -0.53967984551460724,
+        "seTE": 0.1401199172177065,
+        "covariate": 1
+      },
+      {
+        "studlab": "18",
+        "treat1": "A",
+        "treat2": "C",
+        "TE": 0.12550508175029376,
+        "seTE": 0.31999242189397031,
+        "covariate": 2
+      },
+      {
+        "studlab": "19",
+        "treat1": "A",
+        "treat2": "C",
+        "TE": 0.23997016156255613,
+        "seTE": 0.17365643411801843,
+        "covariate": 1
+      },
+      {
+        "studlab": "20",
+        "treat1": "A",
+        "treat2": "C",
+        "TE": -0.038956006915497311,
+        "seTE": 0.18738420420330335,
+        "covariate": 2
+      },
+      {
+        "studlab": "21",
+        "treat1": "B",
+        "treat2": "C",
+        "TE": 0.15168458733206475,
+        "seTE": 0.428975285602477,
+        "covariate": 1
+      },
+      {
+        "studlab": "22",
+        "treat1": "B",
+        "treat2": "D",
+        "TE": -1.043486306049592,
+        "seTE": 0.44897952201519103,
+        "covariate": 2
+      },
+      {
+        "studlab": "23",
+        "treat1": "C",
+        "treat2": "D",
+        "TE": -0.68072466056138825,
+        "seTE": 0.40923935765252573,
+        "covariate": 1
+      },
+      {
+        "studlab": "24",
+        "treat1": "C",
+        "treat2": "D",
+        "TE": 0.40546510810816438,
+        "seTE": 0.71390604126088764,
+        "covariate": 2
+      }
+    ],
+    "treatments": ["A", "B", "C", "D"],
+    "supplied_rows": 24,
+    "used_rows": 28
+  },
+  {
+    "id": "probe.constcov",
+    "source": "baker2009 contrast rows; year set to 2000",
+    "sm": "OR",
+    "covariate_name": "year",
+    "rows": [
+      {
+        "studlab": "1",
+        "treat1": "Fluticasone",
+        "treat2": "Placebo",
+        "TE": -2.3812282203131589,
+        "seTE": 1.6078493481529905,
+        "covariate": 2000
+      },
+      {
+        "studlab": "2",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.30743254986919727,
+        "seTE": 0.22287358464820406,
+        "covariate": 2000
+      },
+      {
+        "studlab": "3",
+        "treat1": "Fluticasone",
+        "treat2": "Placebo",
+        "TE": -0.22253730697918231,
+        "seTE": 0.2519979763284399,
+        "covariate": 2000
+      },
+      {
+        "studlab": "4",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.62642373452892453,
+        "seTE": 0.27704393607902089,
+        "covariate": 2000
+      },
+      {
+        "studlab": "5",
+        "treat1": "Tiotropium",
+        "treat2": "Placebo",
+        "TE": -0.35159539819543378,
+        "seTE": 0.23990130692606115,
+        "covariate": 2000
+      },
+      {
+        "studlab": "6",
+        "treat1": "Fluticasone",
+        "treat2": "Placebo",
+        "TE": 0.037986663739727547,
+        "seTE": 0.1761949579714297,
+        "covariate": 2000
+      },
+      {
+        "studlab": "7",
+        "treat1": "Tiotropium",
+        "treat2": "Placebo",
+        "TE": -1.0691984034618165,
+        "seTE": 1.6509097250248725,
+        "covariate": 2000
+      },
+      {
+        "studlab": "8",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.61025952075417766,
+        "seTE": 0.45331272234785586,
+        "covariate": 2000
+      },
+      {
+        "studlab": "9",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.075985906977921985,
+        "seTE": 0.26829578662514264,
+        "covariate": 2000
+      },
+      {
+        "studlab": "10",
+        "treat1": "Tiotropium",
+        "treat2": "Placebo",
+        "TE": -0.25458212402543617,
+        "seTE": 0.13766928975762252,
+        "covariate": 2000
+      },
+      {
+        "studlab": "11",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.33773635940944668,
+        "seTE": 0.21872884031146902,
+        "covariate": 2000
+      },
+      {
+        "studlab": "12",
+        "treat1": "Tiotropium",
+        "treat2": "Placebo",
+        "TE": -0.36943719555258359,
+        "seTE": 0.20151091212827005,
+        "covariate": 2000
+      },
+      {
+        "studlab": "12",
+        "treat1": "Tiotropium",
+        "treat2": "Salmeterol",
+        "TE": -0.070518424795788598,
+        "seTE": 0.20097631775970426,
+        "covariate": 2000
+      },
+      {
+        "studlab": "12",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.29891877075679513,
+        "seTE": 0.19968121314103604,
+        "covariate": 2000
+      },
+      {
+        "studlab": "13",
+        "treat1": "Fluticasone",
+        "treat2": "Placebo",
+        "TE": -2.3826278006675818,
+        "seTE": 0.87192683767413093,
+        "covariate": 2000
+      },
+      {
+        "studlab": "14",
+        "treat1": "Fluticasone",
+        "treat2": "Fluticasone+Salmeterol",
+        "TE": 0.18814918866410987,
+        "seTE": 0.22133952353676153,
+        "covariate": 2000
+      },
+      {
+        "studlab": "14",
+        "treat1": "Fluticasone",
+        "treat2": "Placebo",
+        "TE": 0.088470876154083375,
+        "seTE": 0.21549518183187458,
+        "covariate": 2000
+      },
+      {
+        "studlab": "14",
+        "treat1": "Fluticasone",
+        "treat2": "Salmeterol",
+        "TE": 0.26452216744868395,
+        "seTE": 0.22396052821770918,
+        "covariate": 2000
+      },
+      {
+        "studlab": "14",
+        "treat1": "Salmeterol",
+        "treat2": "Fluticasone+Salmeterol",
+        "TE": -0.076372978784573969,
+        "seTE": 0.22626854603985055,
+        "covariate": 2000
+      },
+      {
+        "studlab": "14",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.17605129129460059,
+        "seTE": 0.2205548540392164,
+        "covariate": 2000
+      },
+      {
+        "studlab": "14",
+        "treat1": "Fluticasone+Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.099678312510026582,
+        "seTE": 0.21789288680492844,
+        "covariate": 2000
+      },
+      {
+        "studlab": "15",
+        "treat1": "Formoterol",
+        "treat2": "Placebo",
+        "TE": -0.30868021929155437,
+        "seTE": 0.17895152095255593,
+        "covariate": 2000
+      },
+      {
+        "studlab": "16",
+        "treat1": "Tiotropium",
+        "treat2": "Placebo",
+        "TE": -0.30234717277962275,
+        "seTE": 0.14806606199090291,
+        "covariate": 2000
+      },
+      {
+        "studlab": "16",
+        "treat1": "Tiotropium",
+        "treat2": "Salmeterol",
+        "TE": -0.13333241624678377,
+        "seTE": 0.149196100945862,
+        "covariate": 2000
+      },
+      {
+        "studlab": "16",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.16901475653283904,
+        "seTE": 0.14612717733516298,
+        "covariate": 2000
+      },
+      {
+        "studlab": "17",
+        "treat1": "Budesonide",
+        "treat2": "Budesonide+Formoterol",
+        "TE": 0.41274016787168127,
+        "seTE": 0.1816973363333251,
+        "covariate": 2000
+      },
+      {
+        "studlab": "17",
+        "treat1": "Budesonide",
+        "treat2": "Formoterol",
+        "TE": -0.23846832346793395,
+        "seTE": 0.18932411885129685,
+        "covariate": 2000
+      },
+      {
+        "studlab": "17",
+        "treat1": "Budesonide",
+        "treat2": "Placebo",
+        "TE": 0.20620435295713205,
+        "seTE": 0.18274726571235167,
+        "covariate": 2000
+      },
+      {
+        "studlab": "17",
+        "treat1": "Formoterol",
+        "treat2": "Budesonide+Formoterol",
+        "TE": 0.65120849133961511,
+        "seTE": 0.18617001338301395,
+        "covariate": 2000
+      },
+      {
+        "studlab": "17",
+        "treat1": "Formoterol",
+        "treat2": "Placebo",
+        "TE": 0.4446726764250658,
+        "seTE": 0.18719485831012295,
+        "covariate": 2000
+      },
+      {
+        "studlab": "17",
+        "treat1": "Budesonide+Formoterol",
+        "treat2": "Placebo",
+        "TE": -0.2065358149145492,
+        "seTE": 0.17947761707118937,
+        "covariate": 2000
+      },
+      {
+        "studlab": "18",
+        "treat1": "Fluticasone",
+        "treat2": "Fluticasone+Salmeterol",
+        "TE": -0.07512786005446731,
+        "seTE": 0.15096637935781015,
+        "covariate": 2000
+      },
+      {
+        "studlab": "18",
+        "treat1": "Fluticasone",
+        "treat2": "Placebo",
+        "TE": -0.25557882706736362,
+        "seTE": 0.15248823454840857,
+        "covariate": 2000
+      },
+      {
+        "studlab": "18",
+        "treat1": "Fluticasone",
+        "treat2": "Salmeterol",
+        "TE": 0.042302379690689368,
+        "seTE": 0.14866311119485021,
+        "covariate": 2000
+      },
+      {
+        "studlab": "18",
+        "treat1": "Salmeterol",
+        "treat2": "Fluticasone+Salmeterol",
+        "TE": -0.11743023974515671,
+        "seTE": 0.15089698189839959,
+        "covariate": 2000
+      },
+      {
+        "studlab": "18",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.29788120675805302,
+        "seTE": 0.15241952999970229,
+        "covariate": 2000
+      },
+      {
+        "studlab": "18",
+        "treat1": "Fluticasone+Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.18045096701289623,
+        "seTE": 0.15466686843536984,
+        "covariate": 2000
+      },
+      {
+        "studlab": "19",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.30085262888965725,
+        "seTE": 0.18545472240471614,
+        "covariate": 2000
+      },
+      {
+        "studlab": "20",
+        "treat1": "Fluticasone",
+        "treat2": "Fluticasone+Salmeterol",
+        "TE": 0.13520591074623967,
+        "seTE": 0.21378473729025366,
+        "covariate": 2000
+      },
+      {
+        "studlab": "20",
+        "treat1": "Fluticasone",
+        "treat2": "Placebo",
+        "TE": 0.15309638347235222,
+        "seTE": 0.21189812181575279,
+        "covariate": 2000
+      },
+      {
+        "studlab": "20",
+        "treat1": "Fluticasone",
+        "treat2": "Salmeterol",
+        "TE": 0.26916855472510626,
+        "seTE": 0.21583975369860089,
+        "covariate": 2000
+      },
+      {
+        "studlab": "20",
+        "treat1": "Salmeterol",
+        "treat2": "Fluticasone+Salmeterol",
+        "TE": -0.13396264397886667,
+        "seTE": 0.21850283350099536,
+        "covariate": 2000
+      },
+      {
+        "studlab": "20",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.11607217125275401,
+        "seTE": 0.2166573063128602,
+        "covariate": 2000
+      },
+      {
+        "studlab": "20",
+        "treat1": "Fluticasone+Salmeterol",
+        "treat2": "Placebo",
+        "TE": 0.017890472726112661,
+        "seTE": 0.21461011858795151,
+        "covariate": 2000
+      },
+      {
+        "studlab": "21",
+        "treat1": "Budesonide",
+        "treat2": "Budesonide+Formoterol",
+        "TE": -0.29145440578360571,
+        "seTE": 0.28040554085493452,
+        "covariate": 2000
+      },
+      {
+        "studlab": "21",
+        "treat1": "Budesonide",
+        "treat2": "Formoterol",
+        "TE": -0.43323389771159448,
+        "seTE": 0.27699503740816034,
+        "covariate": 2000
+      },
+      {
+        "studlab": "21",
+        "treat1": "Budesonide",
+        "treat2": "Placebo",
+        "TE": -0.83580933149781644,
+        "seTE": 0.26404992680671868,
+        "covariate": 2000
+      },
+      {
+        "studlab": "21",
+        "treat1": "Formoterol",
+        "treat2": "Budesonide+Formoterol",
+        "TE": 0.14177949192798875,
+        "seTE": 0.25846186215973027,
+        "covariate": 2000
+      },
+      {
+        "studlab": "21",
+        "treat1": "Formoterol",
+        "treat2": "Placebo",
+        "TE": -0.4025754337862219,
+        "seTE": 0.24061926501334119,
+        "covariate": 2000
+      },
+      {
+        "studlab": "21",
+        "treat1": "Budesonide+Formoterol",
+        "treat2": "Placebo",
+        "TE": -0.54435492571421062,
+        "seTE": 0.24453761937370855,
+        "covariate": 2000
+      },
+      {
+        "studlab": "22",
+        "treat1": "Tiotropium",
+        "treat2": "Placebo",
+        "TE": -0.55859485880131543,
+        "seTE": 0.50744673496083659,
+        "covariate": 2000
+      },
+      {
+        "studlab": "23",
+        "treat1": "Tiotropium",
+        "treat2": "Salmeterol",
+        "TE": -0.21298835518692694,
+        "seTE": 0.26062813244458938,
+        "covariate": 2000
+      },
+      {
+        "studlab": "24",
+        "treat1": "Formoterol",
+        "treat2": "Placebo",
+        "TE": 0.045516838824462905,
+        "seTE": 0.26268465830189519,
+        "covariate": 2000
+      },
+      {
+        "studlab": "25",
+        "treat1": "Tiotropium",
+        "treat2": "Placebo",
+        "TE": -0.21171417098354536,
+        "seTE": 0.10214160060416634,
+        "covariate": 2000
+      },
+      {
+        "studlab": "26",
+        "treat1": "Tiotropium",
+        "treat2": "Formoterol",
+        "TE": -1.4350845252893227,
+        "seTE": 0.5956189257922424,
+        "covariate": 2000
+      },
+      {
+        "studlab": "27",
+        "treat1": "Fluticasone+Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.9136899501740976,
+        "seTE": 0.41332924370071678,
+        "covariate": 2000
+      },
+      {
+        "studlab": "28",
+        "treat1": "Tiotropium",
+        "treat2": "Placebo",
+        "TE": -0.37366092482722146,
+        "seTE": 0.14865564397197772,
+        "covariate": 2000
+      },
+      {
+        "studlab": "29",
+        "treat1": "Tiotropium",
+        "treat2": "Placebo",
+        "TE": -0.42164181121248612,
+        "seTE": 0.12721464289404849,
+        "covariate": 2000
+      },
+      {
+        "studlab": "30",
+        "treat1": "Fluticasone+Salmeterol",
+        "treat2": "Placebo",
+        "TE": -1.1325138403437909,
+        "seTE": 0.83700341256393829,
+        "covariate": 2000
+      },
+      {
+        "studlab": "30",
+        "treat1": "Fluticasone+Salmeterol",
+        "treat2": "Salmeterol",
+        "TE": 0.65924562888426397,
+        "seTE": 1.2385104141576733,
+        "covariate": 2000
+      },
+      {
+        "studlab": "30",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -1.791759469228055,
+        "seTE": 1.0959696279036917,
+        "covariate": 2000
+      },
+      {
+        "studlab": "31",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.20251689922944108,
+        "seTE": 0.15911709599552401,
+        "covariate": 2000
+      },
+      {
+        "studlab": "32",
+        "treat1": "Tiotropium",
+        "treat2": "Placebo",
+        "TE": -1.6326947745983675,
+        "seTE": 1.5641348782991293,
+        "covariate": 2000
+      },
+      {
+        "studlab": "33",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.22347962928746215,
+        "seTE": 0.32883817317981306,
+        "covariate": 2000
+      },
+      {
+        "studlab": "34",
+        "treat1": "Tiotropium",
+        "treat2": "Placebo",
+        "TE": -0.73423229835497206,
+        "seTE": 0.30492272692806949,
+        "covariate": 2000
+      },
+      {
+        "studlab": "35",
+        "treat1": "Fluticasone",
+        "treat2": "Fluticasone+Salmeterol",
+        "TE": 0.13047420048890776,
+        "seTE": 0.073446985226928149,
+        "covariate": 2000
+      },
+      {
+        "studlab": "35",
+        "treat1": "Fluticasone",
+        "treat2": "Placebo",
+        "TE": -0.13114475142744558,
+        "seTE": 0.074575765294538215,
+        "covariate": 2000
+      },
+      {
+        "studlab": "35",
+        "treat1": "Fluticasone",
+        "treat2": "Salmeterol",
+        "TE": -0.032754884317118378,
+        "seTE": 0.074151908040580514,
+        "covariate": 2000
+      },
+      {
+        "studlab": "35",
+        "treat1": "Salmeterol",
+        "treat2": "Fluticasone+Salmeterol",
+        "TE": 0.16322908480602613,
+        "seTE": 0.073739152817122247,
+        "covariate": 2000
+      },
+      {
+        "studlab": "35",
+        "treat1": "Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.098389867110327309,
+        "seTE": 0.074863527759038692,
+        "covariate": 2000
+      },
+      {
+        "studlab": "35",
+        "treat1": "Fluticasone+Salmeterol",
+        "treat2": "Placebo",
+        "TE": -0.26161895191635343,
+        "seTE": 0.074165369016773924,
+        "covariate": 2000
+      },
+      {
+        "studlab": "36",
+        "treat1": "Fluticasone+Salmeterol",
+        "treat2": "Salmeterol",
+        "TE": -0.32609000564352308,
+        "seTE": 0.12784101991409341,
+        "covariate": 2000
+      },
+      {
+        "studlab": "37",
+        "treat1": "Tiotropium",
+        "treat2": "Placebo",
+        "TE": -0.85441532815606758,
+        "seTE": 0.34454679389101606,
+        "covariate": 2000
+      },
+      {
+        "studlab": "38",
+        "treat1": "Fluticasone+Salmeterol",
+        "treat2": "Tiotropium",
+        "TE": 0.12801621193641247,
+        "seTE": 0.11253890199981423,
+        "covariate": 2000
+      }
+    ],
+    "treatments": ["Budesonide", "Budesonide+Formoterol", "Fluticasone", "Fluticasone+Salmeterol", "Formoterol", "Placebo", "Salmeterol", "Tiotropium"],
+    "supplied_rows": 94,
+    "used_rows": 74
+  },
+  {
+    "id": "probe.disconnected",
+    "source": "app/original/nma-meta-reg/index.html textarea#src plus isolated D/E studies S11 and S12",
+    "sm": "OR",
+    "covariate_name": "covariate",
+    "rows": [
+      {
+        "studlab": "S01",
+        "treat1": "B",
+        "treat2": "A",
+        "TE": -0.29999999999999999,
+        "seTE": 0.10000000000000001,
+        "covariate": 50
+      },
+      {
+        "studlab": "S02",
+        "treat1": "B",
+        "treat2": "A",
+        "TE": -0.25,
+        "seTE": 0.12,
+        "covariate": 55
+      },
+      {
+        "studlab": "S03",
+        "treat1": "B",
+        "treat2": "A",
+        "TE": -0.40000000000000002,
+        "seTE": 0.11,
+        "covariate": 45
+      },
+      {
+        "studlab": "S04",
+        "treat1": "B",
+        "treat2": "A",
+        "TE": -0.34999999999999998,
+        "seTE": 0.10000000000000001,
+        "covariate": 65
+      },
+      {
+        "studlab": "S05",
+        "treat1": "C",
+        "treat2": "A",
+        "TE": -0.45000000000000001,
+        "seTE": 0.13,
+        "covariate": 50
+      },
+      {
+        "studlab": "S06",
+        "treat1": "C",
+        "treat2": "A",
+        "TE": -0.5,
+        "seTE": 0.12,
+        "covariate": 60
+      },
+      {
+        "studlab": "S07",
+        "treat1": "C",
+        "treat2": "A",
+        "TE": -0.47999999999999998,
+        "seTE": 0.11,
+        "covariate": 70
+      },
+      {
+        "studlab": "S08",
+        "treat1": "C",
+        "treat2": "B",
+        "TE": -0.14999999999999999,
+        "seTE": 0.14000000000000001,
+        "covariate": 55
+      },
+      {
+        "studlab": "S09",
+        "treat1": "C",
+        "treat2": "B",
+        "TE": -0.20000000000000001,
+        "seTE": 0.13,
+        "covariate": 60
+      },
+      {
+        "studlab": "S10",
+        "treat1": "B",
+        "treat2": "A",
+        "TE": -0.32000000000000001,
+        "seTE": 0.10000000000000001,
+        "covariate": 70
+      },
+      {
+        "studlab": "S11",
+        "treat1": "E",
+        "treat2": "D",
+        "TE": -0.20000000000000001,
+        "seTE": 0.10000000000000001,
+        "covariate": 50
+      },
+      {
+        "studlab": "S12",
+        "treat1": "E",
+        "treat2": "D",
+        "TE": -0.10000000000000001,
+        "seTE": 0.12,
+        "covariate": 60
+      }
+    ],
+    "treatments": ["A", "B", "C", "D", "E"],
+    "supplied_rows": 12,
+    "used_rows": 12
+  },
+  {
+    "id": "example.builtin",
+    "source": "app/original/nma-meta-reg/index.html textarea#src",
+    "sm": "OR",
+    "covariate_name": "covariate",
+    "rows": [
+      {
+        "studlab": "S01",
+        "treat1": "B",
+        "treat2": "A",
+        "TE": -0.29999999999999999,
+        "seTE": 0.10000000000000001,
+        "covariate": 50
+      },
+      {
+        "studlab": "S02",
+        "treat1": "B",
+        "treat2": "A",
+        "TE": -0.25,
+        "seTE": 0.12,
+        "covariate": 55
+      },
+      {
+        "studlab": "S03",
+        "treat1": "B",
+        "treat2": "A",
+        "TE": -0.40000000000000002,
+        "seTE": 0.11,
+        "covariate": 45
+      },
+      {
+        "studlab": "S04",
+        "treat1": "B",
+        "treat2": "A",
+        "TE": -0.34999999999999998,
+        "seTE": 0.10000000000000001,
+        "covariate": 65
+      },
+      {
+        "studlab": "S05",
+        "treat1": "C",
+        "treat2": "A",
+        "TE": -0.45000000000000001,
+        "seTE": 0.13,
+        "covariate": 50
+      },
+      {
+        "studlab": "S06",
+        "treat1": "C",
+        "treat2": "A",
+        "TE": -0.5,
+        "seTE": 0.12,
+        "covariate": 60
+      },
+      {
+        "studlab": "S07",
+        "treat1": "C",
+        "treat2": "A",
+        "TE": -0.47999999999999998,
+        "seTE": 0.11,
+        "covariate": 70
+      },
+      {
+        "studlab": "S08",
+        "treat1": "C",
+        "treat2": "B",
+        "TE": -0.14999999999999999,
+        "seTE": 0.14000000000000001,
+        "covariate": 55
+      },
+      {
+        "studlab": "S09",
+        "treat1": "C",
+        "treat2": "B",
+        "TE": -0.20000000000000001,
+        "seTE": 0.13,
+        "covariate": 60
+      },
+      {
+        "studlab": "S10",
+        "treat1": "B",
+        "treat2": "A",
+        "TE": -0.32000000000000001,
+        "seTE": 0.10000000000000001,
+        "covariate": 70
+      }
+    ],
+    "treatments": ["A", "B", "C"],
+    "supplied_rows": 10,
+    "used_rows": 10
+  }
+]

@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "Please cite this archive and the associated allmeta release."
+type: software
+title: "Network meta-regression in the browser: validation against netmeta::netmetareg"
+authors:
+  - family-names: Ahmad
+    given-names: Mahmood
+    orcid: "https://orcid.org/0000-0001-9107-3704"
+    affiliation: "Tahir Heart Institute, Rabwah, Pakistan"
+  - family-names: Agbeshie
+    given-names: Gabriel Kwaku
+    orcid: "https://orcid.org/0009-0009-6135-7111"
+    affiliation: "TUM School of Medicine and Health, Technical University of Munich, Munich, Germany"
+  - family-names: Hussain
+    given-names: Qudsia Fatimah
+    affiliation: "Barnet Hospital"
+  - family-names: Kalu
+    given-names: Ann
+    orcid: "https://orcid.org/0009-0001-9412-0198"
+    affiliation: "UCL Medical School, University College London, London, UK"
+  - family-names: Woo
+    given-names: Andrew
+    affiliation: "City St George's, University of London, London, UK"
+version: 1.0.0
+license: MIT
+references:
+  - type: software
+    title: allmeta
+    authors:
+      - name: "allmeta contributors"
+    version: "<ALLMETA_RELEASE>"
+    doi: "<ALLMETA_RELEASE_DOI>"
+    url: "https://github.com/mahmood726-cyber/allmeta"

@@ -1,0 +1,14 @@
+"id","source","covariate","treatments","studies","supplied_rows","used_rows","configurations","FIT","REFUSE","REDUCED","NONCONV_fit","NONCONV_unidentifiable"
+"baker2009","netmeta::Baker2009","year",8,38,94,74,24,24,0,0,0,0
+"hasselblad1998","metadat::dat.hasselblad1998","year",4,24,50,28,12,12,0,0,0,0
+"linde2015.resp","netmeta::Linde2015; outcome=resp","year",9,59,66,73,27,0,3,24,0,0
+"linde2015.remi","netmeta::Linde2015; outcome=remi","year",9,53,66,61,27,0,3,24,0,0
+"linde2015.loss","netmeta::Linde2015; outcome=loss","year",9,59,66,73,27,0,3,24,0,0
+"linde2015.loss.ae","netmeta::Linde2015; outcome=loss.ae","year",9,53,66,66,27,0,27,0,0,0
+"linde2015.ae","netmeta::Linde2015; outcome=ae","year",8,38,66,46,24,24,0,0,0,0
+"linde2016.netmeta","netmeta::Linde2016 (supplied lnOR/selnOR)","year",22,93,124,124,66,0,18,48,0,0
+"linde2016.metadat","metadat::dat.linde2016","year",22,93,201,124,66,0,18,48,0,0
+"smokingcessation.rob","netmeta::smokingcessation; fictitious rob from netmetareg help","rob",4,24,24,28,12,12,0,0,0,0
+"probe.constcov","baker2009 contrast rows; year set to 2000","year",8,38,94,74,24,0,24,0,0,0
+"probe.disconnected","app/original/nma-meta-reg/index.html textarea#src plus isolated D/E studies S11 and S12","covariate",5,12,12,12,15,0,15,0,0,0
+"example.builtin","app/original/nma-meta-reg/index.html textarea#src","covariate",3,10,10,10,9,9,0,0,0,0

@@ -1,0 +1,5 @@
+{
+  "original": { "passed": 1251, "checks": 9312 },
+  "fixed": { "passed": 9312, "checks": 9312 },
+  "source": "R/run_gate_preview.R run of 2026-10-22 14:20 (work log full_gate5.log): fixed 9312/9312, original 1251/9312"
+}

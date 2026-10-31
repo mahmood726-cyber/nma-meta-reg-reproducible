@@ -1,0 +1,39 @@
+{
+  "title": "Network meta-regression in the browser: validation against netmeta::netmetareg",
+  "upload_type": "software",
+  "description": "Validation archive for the allmeta nma-meta-reg page against netmeta::netmetareg, including the preregistered corpus, original and fixed page snapshots, R oracle, comparison gate and archive verifier. Supplement to allmeta release <ALLMETA_RELEASE>, DOI <ALLMETA_RELEASE_DOI>.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Ahmad, Mahmood",
+      "orcid": "0000-0001-9107-3704",
+      "affiliation": "Tahir Heart Institute, Rabwah, Pakistan"
+    },
+    {
+      "name": "Agbeshie, Gabriel Kwaku",
+      "orcid": "0009-0009-6135-7111",
+      "affiliation": "TUM School of Medicine and Health, Technical University of Munich, Munich, Germany"
+    },
+    {
+      "name": "Hussain, Qudsia Fatimah",
+      "affiliation": "Barnet Hospital"
+    },
+    {
+      "name": "Kalu, Ann",
+      "orcid": "0009-0001-9412-0198",
+      "affiliation": "UCL Medical School, University College London, London, UK"
+    },
+    {
+      "name": "Woo, Andrew",
+      "affiliation": "City St George's, University of London, London, UK"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "<ALLMETA_RELEASE_DOI>",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
+}

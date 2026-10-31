@@ -1,0 +1,15 @@
+{
+ "LICENSE": "9ef93bba7449dd90d4d56d657049842fc7ff0b073fb669b79daf267d68c1c8c6",
+ "hub/app-style.css": "475254903d40eebe241574975f1ddff13808c8ad478c17137fda449a3952361f",
+ "hub/shared/a11y-landmarks.js": "f7a89f3c72dd80f666d16d52592a7e60f45fba62efc9dfeb4c2faf7fb0e8b5a2",
+ "hub/shared/chart-export-auto.js": "a9c86241bb5b291b42d0a14ba388e952d2126ba5bd9ca747407ac2466543c00d",
+ "hub/shared/results-export.js": "aa484e6bd3cbe2098e677e171b07fdc82ab73027637d56e3b59635aa831b545d",
+ "hub/shared/tests/nma-meta-reg-parity.spec.mjs": "f1aed6b6079e2ce4d4f0fe806b9085463aa0076d634217a13226d0112c416400",
+ "nma-meta-reg/README.md": "15d1dba25ae2176431c63be60a18e38480ec327013fbc01148dbce8e852d82e8",
+ "nma-meta-reg/index.html": "3cb00f254150bbf7ddcd9c30e2e288e64ae62964887180a4b491b3a3479b3f21",
+ "shared/app-flow.js": "733458866c716ed4f3ecefea64e9374c49b12eb33cd56b9ab5ec0e0cf5eb8c77",
+ "shared/autosave.js": "919165910d2b46a674b5ec1c81c01bce4d3c0779a86232ec032c994274980f1c",
+ "shared/citation.js": "a53a0d00d00a3bce289e4972beafb257175f0404782a8ff1f615a047ab5ef07b",
+ "shared/forced-colors.css": "a967581cb9dfe03bcd6158264353dd8c3fff386d2919143587aa507a24e0c39c",
+ "shared/nma-meta-regression.js": "8becf8197d7c8f0baaacc3951cfc3d48d4d83b87d0012d706135234847d754e7"
+}
