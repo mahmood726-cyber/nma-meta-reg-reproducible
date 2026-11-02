@@ -211,8 +211,8 @@ in the configurations each fault bears on; the strata overlap and are not additi
 PM: REML configurations of oracle class FIT. Multi-arm: FIT configurations of inputs
 with at least one retained multi-arm study (`data/row-ledger.csv`). FE/ML: FE and ML
 configurations of class FIT. Refusal: configurations of class REFUSE or REDUCED
-(`results/reference.json`). The footer correction is a textual check, separate from
-the numerical gate.
+(`results/reference.json`). The page footer's parity claim and sign explanation were
+also corrected; that is a textual change with no counted check, so it has no row here.
 
 | Original fault | Fixed behaviour | Original passed / total | Fixed passed / total |
 |---|---|---:|---:|
@@ -220,7 +220,6 @@ the numerical gate.
 | All multi-arm contrasts treated as independent and all used | Study-baseline contrasts with random-effect correlation 0.5 | 582/8616 | 8616/8616 |
 | No FE or ML selection | Explicit REML, ML and FE selector and fitting methods | 568/5436 | 5436/5436 |
 | No oracle-compatible refusal semantics | Refuse disconnected, constant-covariate and non-identifiable models without numeric fits | 270/279 | 279/279 |
-| Footer's false parity claim and misleading sign explanation | States model scope, sign mapping, retained-row mean and sampling-covariance limitation | {{FOOTER_ORIGINAL_PASS}}/{{FOOTER_ORIGINAL_N}} | {{FOOTER_FIXED_PASS}}/{{FOOTER_FIXED_N}} |
 
 ## Limits
 

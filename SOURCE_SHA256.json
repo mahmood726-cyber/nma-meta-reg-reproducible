@@ -1,5 +1,6 @@
 {
   "files": {
+    ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
     ".zenodo.json": "1d96ee2003799a43064f0da926577376d8976f24db2ad62f3eab60f29c3e0a1f",
     "analysis/verify_archive.py": "fe798b5ca2d77311ba378a17e4220d1d58a7e46d65b3e559364db10f3c49038c",
     "app/fixed/app-sha256.json": "86aa5fc77d8751efabe5652ed8fce2235daa4aa03c554603eefcdc23d5200092",
@@ -74,7 +75,7 @@
     "R/selftest.R": "3e9ca447e18bf1c5242c57c74cce4b7286a38359e080719f16cadde4c9adf93a",
     "R/tables.R": "f5950f4d09d363d6b4db079841932e79ffb29edc3fe36ce2773a061e5937716a",
     "R/versions.R": "5b7c98b765d1f42a08e08b065c915a2cc61a7057f17a6a0c87f27200a56fe990",
-    "README.md": "bd4943f2eecebe5bf41781ef5036e690a20dd58c9538f395e007be2d2aceeaf8",
+    "README.md": "26ce8520e81271e14a7d50bcf2bdc0606c5aa0043a3742e3d2956b7b6bcc131d",
     "results/app-fixed.json": "b3c37415a2942e637075d848119f869ebcaac05cd5a39e5862316b720dcd1408",
     "results/app-original.json": "e0c09c609ca68e0c2a99acb71aedff2a627343a25c0bfa8df3581097f3437ec9",
     "results/checks-fixed-defaultcontrol.csv": "53332e7198c463a3952efd5739251ddfdc3915eff2fa09151173c4abd5d70a77",
