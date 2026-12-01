@@ -1,8 +1,8 @@
 {
   "files": {
     ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
-    ".zenodo.json": "1d96ee2003799a43064f0da926577376d8976f24db2ad62f3eab60f29c3e0a1f",
-    "analysis/verify_archive.py": "fe798b5ca2d77311ba378a17e4220d1d58a7e46d65b3e559364db10f3c49038c",
+    ".zenodo.json": "8a3e9354b89cad2807d7e6ba32c989c301d95b830b087b07032e7851e051491f",
+    "analysis/verify_archive.py": "487da05b5cdae9963d3a4ba791a91c95d873a660d007dbda5e7fa060b5040b4a",
     "app/fixed/app-sha256.json": "86aa5fc77d8751efabe5652ed8fce2235daa4aa03c554603eefcdc23d5200092",
     "app/fixed/hub/app-style.css": "475254903d40eebe241574975f1ddff13808c8ad478c17137fda449a3952361f",
     "app/fixed/hub/shared/a11y-landmarks.js": "f7a89f3c72dd80f666d16d52592a7e60f45fba62efc9dfeb4c2faf7fb0e8b5a2",
@@ -31,7 +31,7 @@
     "app/original/shared/citation.js": "a53a0d00d00a3bce289e4972beafb257175f0404782a8ff1f615a047ab5ef07b",
     "app/original/shared/forced-colors.css": "a967581cb9dfe03bcd6158264353dd8c3fff386d2919143587aa507a24e0c39c",
     "app/original/shared/nma-meta-regression.js": "49189ea37620e738a5ccb26307e7caaf802e2bc07821965dc698085d233fff9b",
-    "CITATION.cff": "023d9ed6179d4661831bd2de2f50f40f7c95e2be7b6f24b4486e051f13f77c08",
+    "CITATION.cff": "4fb22d32c9ecfcdb02b24cdbd324b17481cfcea2b5f541417b2b83af139a0f31",
     "data/corpus.json": "4b2bacf8f6eaffe9401acffa668cb389116533df85d314252acebb68f73e571c",
     "data/dataset-ledger.csv": "8aafea1a8963786c94b2548160506fca3da260cb85c12ffeca00876e6ed21ba1",
     "data/row-ledger.csv": "b817f0f4461542e3f23f28386e9dfe741e84b438fbba174116f6d8d6875145d5",
@@ -75,7 +75,7 @@
     "R/selftest.R": "3e9ca447e18bf1c5242c57c74cce4b7286a38359e080719f16cadde4c9adf93a",
     "R/tables.R": "f5950f4d09d363d6b4db079841932e79ffb29edc3fe36ce2773a061e5937716a",
     "R/versions.R": "5b7c98b765d1f42a08e08b065c915a2cc61a7057f17a6a0c87f27200a56fe990",
-    "README.md": "26ce8520e81271e14a7d50bcf2bdc0606c5aa0043a3742e3d2956b7b6bcc131d",
+    "README.md": "c5d8e42910d8a236db9797a7633758d84ccee135f1ddcc7ba7ae9d07a11a0110",
     "results/app-fixed.json": "b3c37415a2942e637075d848119f869ebcaac05cd5a39e5862316b720dcd1408",
     "results/app-original.json": "e0c09c609ca68e0c2a99acb71aedff2a627343a25c0bfa8df3581097f3437ec9",
     "results/checks-fixed-defaultcontrol.csv": "53332e7198c463a3952efd5739251ddfdc3915eff2fa09151173c4abd5d70a77",

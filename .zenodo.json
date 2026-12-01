@@ -1,7 +1,7 @@
 {
   "title": "Network meta-regression in the browser: validation against netmeta::netmetareg",
   "upload_type": "software",
-  "description": "Validation archive for the allmeta nma-meta-reg page against netmeta::netmetareg, including the preregistered corpus, original and fixed page snapshots, R oracle, comparison gate and archive verifier. Supplement to allmeta release <ALLMETA_RELEASE>, DOI <ALLMETA_RELEASE_DOI>.",
+  "description": "Validation archive for the allmeta nma-meta-reg page against netmeta::netmetareg, including the preregistered corpus, original and fixed page snapshots, R oracle, comparison gate and archive verifier. Supplement to allmeta release v1.10.0, DOI 10.5281/zenodo.24515927; the validated page bytes are allmeta commit df7a2fef, an ancestor of v1.10.0 and not byte-identical to v1.10.0.",
   "version": "1.0.0",
   "license": "MIT",
   "creators": [
@@ -31,7 +31,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "<ALLMETA_RELEASE_DOI>",
+      "identifier": "10.5281/zenodo.24515927",
       "relation": "isSupplementTo",
       "scheme": "doi"
     }

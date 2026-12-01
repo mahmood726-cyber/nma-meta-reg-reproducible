@@ -19,7 +19,8 @@ import sys
 
 ROOT = Path(__file__).resolve().parent.parent
 ORIGINAL_COMMIT = '31e48df21ba12b1d69618417387714e5d897811b'
-PLACEHOLDERS = ('<ALLMETA_RELEASE>', '<ALLMETA_RELEASE_DOI>')
+RELEASE = 'v1.10.0'
+RELEASE_DOI = '10.5281/zenodo.24515927'
 
 
 def require(condition, message):
@@ -228,19 +229,21 @@ def check_document(name, failures):
         failures.append('README.md: unfilled {{ tokens: ' +
                         (', '.join(tokens) if tokens else 'malformed token'))
     if name in ('CITATION.cff', '.zenodo.json'):
-        for token in PLACEHOLDERS:
+        if '<ALLMETA' in text:
+            failures.append(name + ': unfilled <ALLMETA placeholder')
+        for token in ((RELEASE, RELEASE_DOI) if name == 'CITATION.cff' else (RELEASE_DOI,)):
             if token not in text:
-                failures.append(name + ': missing placeholder ' + token)
+                failures.append(name + ': missing release value ' + token)
     if name == '.zenodo.json':
         metadata = read_json(ROOT / name)
         require(isinstance(metadata, dict), '.zenodo.json must be an object')
         relations = metadata.get('related_identifiers')
         require(isinstance(relations, list), '.zenodo.json: missing related_identifiers')
         require(any(isinstance(item, dict)
-                    and item.get('identifier') == '<ALLMETA_RELEASE_DOI>'
+                    and item.get('identifier') == RELEASE_DOI
                     and item.get('relation') == 'isSupplementTo'
                     and item.get('scheme') == 'doi' for item in relations),
-                '.zenodo.json: missing isSupplementTo release DOI placeholder')
+                '.zenodo.json: missing isSupplementTo release DOI ' + RELEASE_DOI)
 
 
 def main():

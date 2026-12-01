@@ -28,6 +28,6 @@ references:
     title: allmeta
     authors:
       - name: "allmeta contributors"
-    version: "<ALLMETA_RELEASE>"
-    doi: "<ALLMETA_RELEASE_DOI>"
+    version: "v1.10.0"
+    doi: "10.5281/zenodo.24515927"
     url: "https://github.com/mahmood726-cyber/allmeta"

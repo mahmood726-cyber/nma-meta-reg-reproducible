@@ -5,7 +5,7 @@ Validated page: allmeta `nma-meta-reg` (`nma-meta-reg/index.html` and
 `31e48df21ba12b1d69618417387714e5d897811b`, archived in `app/original/`.
 Fixed: branch `f1000/p28-nma-meta-reg`, commit `df7a2fef9b9b72b01948dadb66977f45f2510e2d`, in `app/fixed/`.
 Upstream: https://github.com/mahmood726-cyber/allmeta.
-Release: `<ALLMETA_RELEASE>`; DOI: `<ALLMETA_RELEASE_DOI>`.
+Release: cites allmeta `v1.10.0` (https://github.com/mahmood726-cyber/allmeta/releases/tag/v1.10.0); DOI: `10.5281/zenodo.24515927`. The validated bytes are allmeta commit `df7a2fef9b9b72b01948dadb66977f45f2510e2d`, an ancestor of v1.10.0 and not byte-identical to v1.10.0; see the paper's refreeze trace (12 Nov 2026).
 
 The protocol is [PREREG.md](PREREG.md), including amendments A1-A5.
 Original: **1251/9312 checks pass**.
